@@ -1,5 +1,41 @@
 [
   {
+    "title": "Intracardiac Echocardiography\u2013Guided Assessment of First-Pass Block Failure During Cavotricuspid Isthmus Ablation with a Dual-Energy Lattice-Tip Catheter",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826006781?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm O2",
+    "date": "Nov 29, 2026",
+    "date_ts": 1795926088.410781,
+    "tags": [
+      "Imaging"
+    ],
+    "hot": false
+  },
+  {
+    "title": "REmimazolam\u2013FEntanyl-only sedation Regimen in Pulsed-Field Ablation for atrial fibrillation (REFER-PFA)",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826006823?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm O2",
+    "date": "Nov 29, 2026",
+    "date_ts": 1795926088.410731,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Exercise capacity improvement by Conduction System Pacing in heArt failure patieNts without compelling CRT inDication: Rationale and design for the ECSPAND randomized controlled trial",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826006835?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm O2",
+    "date": "Nov 29, 2026",
+    "date_ts": 1795926088.410523,
+    "tags": [
+      "Devices"
+    ],
+    "hot": false
+  },
+  {
     "title": "Author's reply to: Too much emphasis on extraction in bacteremia with Staphylococcus aureus without echocardiographic findings on the cardiac implanted electronic device.",
     "link": "https://www.sciencedirect.com/science/article/pii/S1547527126030146?dgcid=rss_sd_all",
     "doi": null,
@@ -6135,42 +6171,6 @@
     "date_ts": 1791601599.846839,
     "tags": [
       "VT"
-    ],
-    "hot": false
-  },
-  {
-    "title": "A Simplified Scoring System to Predict Progression of Clinical Atrial Fibrillation from Atrial High-Rate Episodes",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826005957?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm O2",
-    "date": "Oct 10, 2026",
-    "date_ts": 1791601599.664171,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Guidewire-Assisted 3D Mapping and Ablation of Intramural Premature Ventricular Complexes",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826005969?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm O2",
-    "date": "Oct 10, 2026",
-    "date_ts": 1791601599.664094,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Cardiac Magnetic Resonance-derived Ablation Footprint after Sequential Unipolar Radiofrequency, Focal Pulsed Field, and Bipolar Radiofrequency Ablation of Resistant Left Ventricular Summit VT",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126028596?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 10, 2026",
-    "date_ts": 1791601599.351123,
-    "tags": [
-      "Imaging"
     ],
     "hot": false
   }
