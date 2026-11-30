@@ -36,6 +36,20 @@
     "hot": false
   },
   {
+    "title": "From Multimodality Imaging to Cardiac Digital Twins for Ventricular Tachycardia Ablation",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/pace.70511?af=R",
+    "doi": "10.1111/pace.70511",
+    "journal": "PACE",
+    "date": "Nov 28, 2026",
+    "date_ts": 1795867551.0,
+    "tags": [
+      "VT",
+      "AI"
+    ],
+    "hot": false,
+    "abstract": "ABSTRACT\n                  Catheter ablation is an established treatment for scar\u2010related ventricular tachycardia (VT), but durable rhythm control remains challenging in complex structural heart disease. Late gadolinium enhancement cardiac magnetic resonance (LGE\u2010CMR) and cardiac computed tomography (CT) characterize scar, tissue heterogeneity, ventricular geometry, and adjacent structures; positron emission tomography and echocardiography provide complementary biological, functional, and procedural information. Segmentation converts imaging data into patient\u2010specific three\u2010dimensional models, but threshold choices can alter scar\u2010core and border\u2010zone estimates. Integration with electroanatomic mapping (EAM) introduces a separate uncertainty: global surface alignment does not necessarily establish local target accuracy. Computational electrophysiology models described as cardiac digital twins combine patient\u2010specific anatomy with electrophysiological properties to simulate activation, investigate reentrant circuits, and test candidate ablation strategies. Existing studies support mechanistic plausibility, agreement with invasive electrophysiological findings, and early procedural feasibility, but validation methods and target definitions remain heterogeneous. This review examines the imaging\u2010to\u2010twin workflow for VT ablation, focusing on uncertainties in segmentation, image\u2013EAM registration, and electrophysiological modeling that may affect the transition from structural substrate localization to functional target prediction. Further research is needed to clarify the contribution of these factors to predictive performance, establish consistent target definitions and spatial matching criteria, and determine whether addressing these uncertainties improves target\u2010level accuracy and clinical outcomes."
+  },
+  {
     "title": "Author's reply to: Too much emphasis on extraction in bacteremia with Staphylococcus aureus without echocardiographic findings on the cardiac implanted electronic device.",
     "link": "https://www.sciencedirect.com/science/article/pii/S1547527126030146?dgcid=rss_sd_all",
     "doi": null,
@@ -6157,18 +6171,6 @@
     "journal": "JACC: Clinical EP",
     "date": "Oct 10, 2026",
     "date_ts": 1791601599.846921,
-    "tags": [
-      "VT"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Effects of Dual-Energy Lattice-Tip Catheter Ablation of Ventricular Arrhythmias on Cardiac Implantable Electronic Device Performance",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26008510?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Clinical EP",
-    "date": "Oct 10, 2026",
-    "date_ts": 1791601599.846839,
     "tags": [
       "VT"
     ],
