@@ -1,5 +1,163 @@
 [
   {
+    "title": "Amplified P-Wave Duration Identifies PVI-Only Responders Across Sex-Specific Atrial Remodeling Phenotypes",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126030250?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm",
+    "date": "Dec 02, 2026",
+    "date_ts": 1796237787.002194,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "SGLT2 Inhibitors and Atrial Arrhythmia Recurrence After AF Ablation in Heart Failure: A Meta\u2010Analysis",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/pace.70510?af=R",
+    "doi": "10.1111/pace.70510",
+    "journal": "PACE",
+    "date": "Dec 02, 2026",
+    "date_ts": 1796191915.0,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false,
+    "abstract": "ABSTRACT\n                  \n                    Background\n                    Atrial fibrillation (AF) in patients with heart failure (HF) is associated with recurrence after catheter ablation. Sodium\u2013glucose cotransporter\u20102 inhibitors (SGLT2i) improve HF outcomes and may have anti\u2010arrhythmic effects, but their impact after AF ablation is unclear.\n                  \n                  \n                    Methods\n                    We systematically searched major databases until November 2025 for studies of adults with HF undergoing catheter ablation for AF, comparing SGLT2i therapy with no SGLT2i. We defined the primary outcome as atrial arrhythmia (AA) recurrence from published Kaplan\u2013Meier curves, which we digitized, reconstructed into individual\u2010patient data, and analyzed using Cox models. Secondary outcomes were AA recurrence at last follow\u2010up, early recurrence during the blanking period, HF/AF hospitalizations, and all\u2010cause mortality. Random\u2010effects models were used to pool hazard ratios (HRs) or risk ratios (RRs) with 95% confidence intervals (CIs).\n                  \n                  \n                    Results\n                    Four studies were included. The dichotomous recurrence analysis included 1132 patients (514 SGLT2i and 618 controls). SGLT2i therapy was associated with a lower risk of AA recurrence in the combined reconstructed Cox analysis (HR 0.51, 95% CI 0.41\u20130.64). AA recurrence at last follow\u2010up was also reduced (RR 0.63, 95% CI 0.52\u20130.77), whereas early recurrence during the blanking period did not differ (RR 0.71, 95% CI 0.42\u20131.17). SGLT2i therapy lowered the risk of HF/AF hospitalizations (RR 0.63, 95% CI 0.48\u20130.82), while all\u2010cause mortality was not significantly changed (RR 0.68, 95% CI 0.39\u20131.17). HR analyses favored SGLT2i for recurrence (HR 0.54, 95% CI 0.42\u20130.68), hospitalization (HR 0.64, 95% CI 0.50\u20130.81) and mortality (HR 0.65, 95% CI 0.45\u20130.94).\n                  \n                  \n                    Conclusions\n                    In HF patients undergoing AF ablation, SGLT2i therapy is associated with less recurrent atrial arrhythmia and fewer HF/AF hospitalizations, without a clear effect on early recurrence or mortality. Larger randomised trials are needed to confirm these findings."
+  },
+  {
+    "title": "Conduction System Pacing Versus Biventricular Pacing in Heart Failure: A Meta\u2010Analysis of Randomized Controlled Trials",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/pace.70520?af=R",
+    "doi": "10.1111/pace.70520",
+    "journal": "PACE",
+    "date": "Dec 02, 2026",
+    "date_ts": 1796186656.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false,
+    "abstract": "ABSTRACT\n                  \n                    Background\n                    Conduction system pacing (CSP) has emerged as a physiological alternative to biventricular pacing (BVP) for cardiac resynchronization therapy (CRT), but randomized evidence remains limited and heterogeneous.\n                  \n                  \n                    Objectives\n                    To compare the efficacy, safety, and clinical outcomes of CSP versus BVP in randomized controlled trials (RCTs).\n                  \n                  \n                    Methods\n                    We performed a systematic review and meta\u2010analysis of RCTs comparing CSP (including His bundle pacing and left bundle branch area pacing) with BVP in patients with heart failure (HF) undergoing CRT. Outcomes included changes in LVEF, QRS duration, clinical response, HF hospitalizations, mortality, and composite outcomes.\n                  \n                  \n                    Results\n                    \n                      Twelve eligible reports representing 11 independent randomized cohorts, including 1292 unique patients (CSP\n                      n\n                      = 672, BVP\n                      n\n                      = 620), were analyzed. In the main analysis, CSP was associated with greater QRS narrowing than BVP [MD: \u22126.90\u00a0ms (95% CI: \u221212.23 to \u22121.58);\n                      p\n                      = 0.011], whereas no significant difference was observed in \u0394LVEF at the longest available follow\u2010up [MD: 1.25% (95% CI: \u22121.25 to 3.74);\n                      p\n                      = 0.33]. In time\u2010specific analyses, CSP was associated with greater LVEF improvement at 6 months [MD: 2.40% (95% CI: 0.41 to 4.39); p = 0.018], whereas no significant difference was observed at 12 months [MD: \u22121.50% (95% CI: \u22125.15 to 2.15);\n                      p\n                      = 0.42].\n                    \n                    \n                      No significant differences were observed in responder rate [RR: 1.07 (95% CI: 0.98\u20131.17);\n                      p\n                      = 0.13], super\u2010responder rate [RR: 1.27 (95% CI: 0.93\u20131.72);\n                      p\n                      = 0.13], complications [RR: 0.67 (95% CI: 0.42\u20131.07);\n                      p\n                      = 0.09], HF Hospitalizations [RR: 0.73 (95% CI: 0.39\u20131.36);\n                      p\n                      = 0.32], all\u2010cause death [RR: 1.13 (95% CI: 0.61\u20132.09);\n                      p\n                      = 0.70], Or the Composite of HF Hospitalizations and All\u2010Cause Death [RR: 0.79 (95% CI: 0.46\u20131.36);\n                      p\n                      = 0.40].\n                    \n                  \n                  \n                    Conclusions\n                    CSP was associated with a statistically significant but modest additional QRS narrowing compared with BVP and with greater LVEF improvement at 6 months; however, this functional advantage was not evident in the 12\u2010month or longest\u2010follow\u2010up analyses. No significant differences were observed in other outcomes. The available randomized evidence remains insufficient to establish whether CSP is superior, non\u2010inferior, or equivalent to BVP for reverse remodeling and major clinical outcomes."
+  },
+  {
+    "title": "External Validation of the PADIT Score and Incremental Value of Nutritional\u2013Inflammatory Indices for CIED Infection",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/pace.70516?af=R",
+    "doi": "10.1111/pace.70516",
+    "journal": "PACE",
+    "date": "Dec 02, 2026",
+    "date_ts": 1796186178.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false,
+    "abstract": "ABSTRACT\n                  \n                    Background\n                    The Prevention of Arrhythmia Device Infection Trial (PADIT) score is the most widely validated risk score for cardiac implantable electronic device (CIED) infection, but its components are fixed at the time of the procedure and capture host nutritional and inflammatory status only coarsely. We externally validated the score in a high\u2010risk cohort and tested whether preprocedural nutritional\u2013inflammatory indices add prognostic information.\n                  \n                  \n                    Methods\n                    Retrospective single\u2010center cohort of 1707 consecutive CIED procedures in 1594 patients (median follow\u2010up 2.42 years). The C\u2010reactive protein\u2010to\u2010albumin ratio (CAR), prognostic nutritional index (PNI) and HALP score were prespecified. Endpoints were CIED infection within one year (primary) and over full follow\u2010up (secondary).\n                  \n                  \n                    Results\n                    Infection occurred within one year after 48 procedures (2.81%) and after 89 overall. The PADIT score had a C\u2010statistic of 0.720 (95% confidence interval [CI] 0.638\u20130.803) and ranked risk correctly (calibration slope 1.01) but underestimated absolute risk (observed/expected ratio 2.3); one\u2010year infection rose from 1.33% to 6.67% across its categories, and five\u2010year Kaplan\u2013Meier estimates from 3.8% to 17.8%. After adjustment for PADIT, CAR (odds ratio per standard deviation 1.33, 95% CI 1.13\u20131.55), PNI (0.74, 0.55\u20130.98) and HALP (0.61, 0.42\u20130.90) remained independently associated with one\u2010year infection; CAR and HALP improved reclassification (net reclassification improvement 0.51 and 0.39). Associations persisted over long\u2010term follow\u2010up (adjusted hazard ratios 1.34, 0.68 and 0.64); all three indices predicted mortality.\n                  \n                  \n                    Conclusions\n                    The PADIT score stratified risk within the first year and beyond but requires recalibration in high\u2010risk cohorts. Preprocedural nutritional\u2013inflammatory indices provide independent, potentially modifiable prognostic information beyond the score and merit prospective evaluation."
+  },
+  {
+    "title": "Blood Urea Nitrogen\u2010to\u2010Creatinine Ratio, Ventricular Arrhythmias, and Mortality in Cardiomyopathy",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/pace.70505?af=R",
+    "doi": "10.1111/pace.70505",
+    "journal": "PACE",
+    "date": "Dec 02, 2026",
+    "date_ts": 1796184583.0,
+    "tags": [
+      "VT",
+      "Genetics"
+    ],
+    "hot": false,
+    "abstract": "ABSTRACT\n                  \n                    Background\n                    Patients with cardiomyopathy (CM) admitted to the intensive care unit (ICU) are at high risk of ventricular arrhythmias (VA) and mortality. The blood urea nitrogen\u2010to\u2010creatinine ratio (BCR), a readily available marker reflecting cardiorenal and neurohormonal stress, may have prognostic value in this population, but its associations with VA and mortality remain unclear.\n                  \n                  \n                    Methods\n                    We analyzed ICU patients with ischemic or non\u2010ischemic CM in MIMIC\u2010IV. BCR was derived from the first available blood urea nitrogen and creatinine measurements after ICU admission. Associations of BCR with VA and mortality were examined using multivariable regression analyses. A mortality prediction model was subsequently evaluated in eICU\u2010CRD.\n                  \n                  \n                    Results\n                    The analysis included 3535 patients from MIMIC\u2010IV and 2033 from eICU\u2010CRD. Patients in Q4 had higher odds of VA (OR 1.49, 95% CI 1.19\u20131.87) and in\u2010hospital mortality (OR 1.80, 95% CI 1.27\u20132.53) than those in Q1. Mortality was also higher at 30 days, 90 days, and 1 year with increasing BCR. A J\u2010shaped association was observed for in\u2010hospital mortality. Exploratory mediation analysis indicated that VA accounted for 6.5% of the association between BCR and in\u2010hospital mortality. The final mortality model achieved an AUC of 0.755 (95% CI 0.727\u20130.784) in the external validation cohort.\n                  \n                  \n                    Conclusions\n                    BCR was associated with VA and mortality in critically ill patients with CM and may aid early risk stratification."
+  },
+  {
+    "title": "Tricuspid Valve Entrapment During Left Bundle Branch Area Pacing: Successful Retrieval Using a Snare Technique",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/pace.70519?af=R",
+    "doi": "10.1111/pace.70519",
+    "journal": "PACE",
+    "date": "Dec 02, 2026",
+    "date_ts": 1796184468.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false,
+    "abstract": "ABSTRACT\n                  \n                    Background\n                    Left bundle branch area pacing (LBBP) requires deep septal engagement, but tricuspid valve (TV) entrapment remains rare. We report the first case of an LBBP lead becoming \u201cstuck\u201d due to TV entanglement, successfully retrieved via snare.\n                  \n                  \n                    Case summary\n                    A 77\u2010year\u2010old female with tachycardia\u2010bradycardia syndrome underwent LBBP.\u00a0During repositioning of a lumenless lead using a C315His catheter, the tip became immobilized. Counter\u2010clockwise rotation failed, resulting in lead fracture and a kinked catheter. Using a new sheath and snare, the fractured helix\u2014encased in fibrous tissue\u2014was retrieved. Postoperative echocardiography showed a new TV regurgitant jet, suggesting a septal leaflet tear from valvular entanglement during rotation.\n                  \n                  \n                    Discussion\n                    This case highlights a critical complication where TV entrapment mimics myocardial resistance. It underscores the importance of delivery catheter trajectory and demonstrates snare retrieval as a vital percutaneous bailout strategy.\n                  \n                  \n                    Take\u2010home message\n                    A \u201cstuck\u201d sensation during LBBP may indicate valvular entanglement. Optimizing catheter trajectory and utilizing snare retrieval are essential for management."
+  },
+  {
+    "title": "Safety of Aspirin Versus Intensive Antithrombotic Regimen for 3\u20135Mm Peridevice Leaks After Left Atrial Appendage Closure",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/pace.70436?af=R",
+    "doi": "10.1111/pace.70436",
+    "journal": "PACE",
+    "date": "Dec 02, 2026",
+    "date_ts": 1796183765.0,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false,
+    "abstract": "ABSTRACT\n                  \n                    Peridevice leaks (PDLs) increase the risk of thromboembolic (TE) events. Although patients with large PDLs (&gt;5\u00a0mm) are maintained on OAC or DAPT, the antithrombotic management for patients with moderate PDL (3\u20135\u00a0mm) is evolving. This manuscript assesses the efficacy and safety of long\u2010term single antiplatelet therapy (SAPT) versus dual antiplatelet (DAPT) or oral anticoagulation (OAC) in patients with moderate PDLs (3\u20135\u00a0mm) after left atrial appendage occlusion (LAAO). This retrospective study at The Ohio State Wexner Medical Center included patients with successful Watchman LAAO between 2016 and 2024, moderate PDL identified on imaging between 45\u201390 days after the procedure and completed 12\u2010month of follow\u2010up. After completion of the standard regimen of OAC/DAPT for six months after LAAO, patients were grouped based on antithrombotic regimen of aspirin or clopidogrel (SAPT group) or DAPT or OAC (intensive group). Incidence of TE events and major bleeding episodes was compared between the two groups. Of 162 eligible patients, SAPT was associated with substantially fewer major bleeding events (15%\u00a0vs. 37%;\n                    p\n                    = 0.007) and no excess thromboembolic events (7%\u00a0vs. 11%;\n                    p\n                    = 0.20). Our findings suggest aspirin\u2010based SAPT may be a reasonable bleeding\u2010sparing strategy for such moderate leaks (3\u20135\u00a0mm) and warrant further prospective research."
+  },
+  {
+    "title": "ALKBH5 Promotes Atrial Fibrillation by Stabilizing CAMK2D mRNA",
+    "link": "https://doi.org/10.1093/europace/euag341",
+    "doi": "10.1093/europace/euag341",
+    "journal": "EP Europace",
+    "date": "Dec 02, 2026",
+    "date_ts": 1796169600.0,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false,
+    "abstract": "Abstract\n                  \n                    Aims\n                    AlkB homolog 5 (ALKBH5) plays a crucial role in cardiovascular diseases, whereas its role in atrial fibrillation (AF) remains unclear. This study aims to investigate the association between ALKBH5 and AF in atrial myocytes.\n                  \n                  \n                    Methods and results\n                    The expression level of ALKBH5 was evaluated in left atrial appendages (LAAs) from patients with persistent AF and in left atrial tissues from experimental AF animal models. CaCl2-acetylcholine (ACh)-injected mice were used as AF animal models. AAV9-mediated specific knockdown of ALKBH5 in the myocardium of mice was performed in vivo to assess its role in AF. Patch-clamp recordings were used to examine action potentials, L-type calcium currents and delayed afterdepolarizations (DADs) in primary atrial cardiomyocytes isolated from mice. RNA sequencing was performed to explore the major pathways through which ALKBH5 regulates AF. Methylated RNA immunoprecipitation and RNA immunoprecipitation were conducted to validate the downstream target genes of ALKBH5. We observed significant upregulation of ALKBH5 expression in left atrial appendage tissues from AF patients, as well as in left atrial tissues from mouse models of AF. Functional studies demonstrated that knockdown of ALKBH5 markedly attenuated AF inducibility and duration time in mice. Mechanistically, ALKBH5 promotes AF by affecting intracellular calcium homeostasis. This is through directly regulation of CAMK2D expression in an m6A-dependent manner.\n                  \n                  \n                    Conclusion\n                    Our findings suggest that ALKBH5 contributes to AF pathogenesis and may be explored as a candidate target for therapeutic intervention."
+  },
+  {
+    "title": "Right Atrial Conduction Disorders Are Associated With Mixed Bachmann's Bundle Entry Patterns",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/jce.70580?af=R",
+    "doi": "10.1111/jce.70580",
+    "journal": "J Cardiovasc EP",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796129017.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false,
+    "abstract": "ABSTRACT\n                  \n                    Background\n                    Bachmann's bundle (BB) is the primary interatrial conduction pathway and plays an important role in the initiation and maintenance of arrhythmias. During sinus rhythm, various BB entry patterns have been described, closely linked to impulse propagation in the right atrium (RA).\n                  \n                  \n                    Objective\n                    This study aimed to (1) investigate whether RA conduction abnormalities are associated with variations in BB entry patterns, and (2) evaluate whether RA and BB electrophysiological properties reflect atrial remodeling related to arrhythmias.\n                  \n                  \n                    Methods\n                    \n                      From an existing intra\u2010operative epicardial mapping database, 167 adult patients with either a right\u2010sided BB activation pattern (\n                      N\n                      \u2009=\u200984) or a mixed BB entry pattern (\n                      N\n                      \u2009=\u200983) were included. High\u2010resolution epicardial mapping was performed across both atria. Electrophysiological properties, including local electrogram voltage, conduction block, and electrogram fractionation, were analyzed.\n                    \n                  \n                  \n                    Results\n                    \n                      At the RA, patients with mixed BB entry patterns exhibited lower potential voltages (4.4 [3.4\u20135.4] vs. 5.3 [4.4\u20136.4] mV,\n                      p\n                      \u2009=\u20090.002), more conduction block (3.5 [1.9\u20134.8] vs. 2.2 [0.9\u20133.7] %,\n                      p\n                      \u2009=\u20090.015) and more frequently inferiorly located sinoatrial node exit sites (20 vs. 1%,\n                      p\n                      \u2009&lt;\u20090.001). Similar electrophysiological differences were observed at BB. Patients with mixed BB entry patterns also had a higher prevalence of atrial fibrillation history compared to the right\u2010sided entry group (28 vs. 10%,\n                      p\n                      \u2009=\u20090.003). No significant differences were found at the left atrium.\n                    \n                  \n                  \n                    Conclusions\n                    Mixed BB entry is associated with more extensive electrophysiological abnormalities along the RA\u2010BB conduction pathway and with a higher prevalence of prior AF. These cross\u2010sectional findings support the hypothesis that altered RA activation is related to variation in BB entry patterns."
+  },
+  {
+    "title": "Electrocardiographic Q Waves and Their Relationship to Ventricular Arrhythmias, ICD Implantation, and Cardiac Magnetic Resonance Imaging Findings in Patients With Cardiac Sarcoidosis: A Retrospective Study",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/jce.70582?af=R",
+    "doi": "10.1111/jce.70582",
+    "journal": "J Cardiovasc EP",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796120564.0,
+    "tags": [
+      "VT",
+      "Devices",
+      "Imaging"
+    ],
+    "hot": false,
+    "abstract": "ABSTRACT\n                  \n                    Introduction\n                    Cardiac sarcoidosis (CS) is associated with ventricular arrhythmias (VA), conduction disease, heart failure, and sudden cardiac death. While late gadolinium enhancement (LGE) on cardiac magnetic resonance imaging (CMR) identifies myocardial scar and carries prognostic value, readily available electrocardiographic markers (ECG) of arrhythmic risk remain incompletely defined. In this study, we evaluated the association between pathologic Q waves, which may reflect a pseudoinfarct pattern of regional myocardial scar, and the incidence of ventricular tachycardia (VT), implantable cardioverter\u2010defibrillator (ICD) implantation, and regional LGE distribution on CMR in patients with cardiac sarcoidosis.\n                  \n                  \n                    Methods\n                    We conducted a retrospective cross\u2010sectional study of patients with cardiac sarcoidosis receiving care at the Mount Sinai Morningside cardiology clinic between January 2017 and October 2023. Patients were identified through the electronic medical record and included according to Heart Rhythm Society and Japanese Circulation Society diagnostic criteria. Patients with ventricularly paced rhythms were excluded. Pathologic Q waves were defined as Q waves greater than 0.2\u2009mV in depth or greater than 40\u2009ms in duration in one or more leads. Patients were stratified by Q\u2010wave status. The primary outcome was the combined prevalence of VT and/or ICD implantation. Secondary analyses evaluated Q\u2010wave localization and regional myocardial scar distribution on CMR using the 17\u2010segment model.\n                  \n                  \n                    Results\n                    \n                      Among 16\u2009834 screened patients, 76 met inclusion criteria for cardiac sarcoidosis; 43 had pathologic Q waves and 33 did not. Baseline characteristics did not differ significantly between groups. Patients with Q waves had a significantly higher prevalence of VT and/or ICD implantation compared with patients without Q waves (36/43 [83.7%] vs. 20/33 [60.6%];\n                      \u03c7\n                      2\n                      \u2009=\u20095.0,\n                      p\n                      \u2009=\u20090.025). When examined as individual endpoints, ventricular tachycardia alone also reached statistical significance (60.5% vs. 36.4%,\n                      p\n                      \u2009=\u20090.037), while ICD implantation alone showed a numerically higher rate in the Q\u2010wave group that did not reach significance (79.1% vs. 60.6%,\n                      p\n                      \u2009=\u20090.078). Among 45 patients with analyzable CMR data, LGE was most frequently observed in the basal inferolateral, basal anteroseptal, and basal inferoseptal segments. In patients with Q waves and VT/ICD, septal Q waves were the most common ECG pattern, present in 63.9%, and septal myocardial scar was present on CMR in 90.9% of imaged patients, representing the strongest ECG\u2010CMR regional concordance.\n                    \n                  \n                  \n                    Conclusion\n                    In this retrospective cohort of patients with cardiac sarcoidosis, pathologic Q waves were significantly associated with the combined outcome of VT and/or ICD implantation. Septal Q waves were the most common Q\u2010wave pattern and showed the strongest concordance with MRI\u2010detected myocardial scar. These findings suggest that pathologic Q waves may serve as an accessible electrocardiographic marker of myocardial scar burden and arrhythmic risk in cardiac sarcoidosis, warranting validation in larger prospective studies."
+  },
+  {
+    "title": "Accuracy of Pacemaker\u2010Detected Physical Activity: Correlation to Cardiopulmonary Exercise Testing",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/jce.70581?af=R",
+    "doi": "10.1111/jce.70581",
+    "journal": "J Cardiovasc EP",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796120405.0,
+    "tags": [
+      "Devices"
+    ],
+    "hot": false,
+    "abstract": "ABSTRACT\n                  \n                    Aims\n                    \n                      The association between permanent pacemaker (PPM) detected physical activity and exercise tolerance remains unknown. This study aims to determine whether PPM\u2010detected physical activity is an independent predictor of peak oxygen consumption (VO\n                      2peak\n                      ) measured from cardiopulmonary exercise testing (CPET).\n                    \n                  \n                  \n                    Methods\n                    \n                      Patients aged 18\u201390 years with a pre\u2010existing dual\u2010chamber PPM for sinus node disease were included. Pacemaker\u2010detected physical activity was recorded during interrogation and averaged over the preceding 7 days. Exercise tolerance was calculated as VO\n                      2peak\n                      achieved during CPET. The association between PPM\u2010detected activity and VO\n                      2peak\n                      was assessed using multivariable linear regression. Receiver operating characteristic analysis identified an optimal activity threshold, anchored to VO\n                      2peak\n                      \u2009\u2265\u200916\u2009mL/kg/min. Secondary outcomes included transthoracic echocardiography, quality\u2010of\u2010life, and NT\u2010proBNP.\n                    \n                  \n                  \n                    Results\n                    \n                      In total, 113 patients were included (age 74\u2009\u00b1\u20097 years, 58% male). Pacemaker\u2010detected physical activity was an independent predictor of VO\n                      2peak\n                      , with each additional hour of physical activity associated with a 1.24\u2009mL/kg/min higher VO\n                      2peak\n                      (95% CI 0.72\u20131.76,\n                      p\n                      \u2009&lt;\u20090.001). Receiver operating characteristic analysis identified a threshold of 4.15\u2009h/day (AUC\u2009=\u20090.721) to identify patients with VO\n                      2peak\n                      \u2009\u2265\u200916\u2009mL/kg/min. The high activity group demonstrated favourable left ventricular structural remodelling, and improved quality\u2010of\u2010life (12.3\u2009\u00b1\u200910.7 vs. 23.0\u2009\u00b1\u200918.2 points,\n                      p\n                      \u2009=\u20090.007), but no difference in NT\u2010proBNP. A four\u2010variable prediction model including physical activity, age, sex, and body mass index demonstrated moderate predictive performance (adjusted\n                      R\n                      2\n                      \u2009=\u20090.526).\n                    \n                  \n                  \n                    Conclusion\n                    Pacemaker\u2010detected physical activity is an independent predictor of exercise tolerance. Routinely collected device data, combined with simple clinical variables, may offer a practical tool for assessing exercise tolerance and provide patients and clinicians with objective feedback on habitual physical activity."
+  },
+  {
+    "title": "Internal Jugular Versus Femoral Access for Leadless Pacemaker Implantation: Fluoroscopic Catheter Orientation and High\u2010Threshold Implants",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/jce.70584?af=R",
+    "doi": "10.1111/jce.70584",
+    "journal": "J Cardiovasc EP",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796120290.0,
+    "tags": [
+      "Devices"
+    ],
+    "hot": false,
+    "abstract": "ABSTRACT\n                  \n                    Background\n                    Catheter orientation during leadless pacemaker implantation may influence pacing capture thresholds (PCTs) and battery longevity. However, the impact of delivery catheter orientation during LP implantation via the internal jugular vein (IJV) or femoral approach remains unclear.\n                  \n                  \n                    Objectives\n                    This study aimed to compare electrical parameters and fluoroscopic catheter orientation between the IJV and femoral approaches.\n                  \n                  \n                    Methods\n                    \n                      Among 94 consecutive patients who underwent LP implantation between 2025 and 2026, 93 patients (IJV approach,\n                      n\n                      \u2009=\u200932; femoral approach,\n                      n\n                      \u2009=\u200961) with fluoroscopic images available for catheter orientation assessment were included in the analysis. PCT and fluoroscopic catheter orientation was assessed by measuring the angle between the catheter cup axis and a horizontal reference line in the left anterior oblique projection.\n                    \n                  \n                  \n                    Results\n                    \n                      PCT was significantly lower in the IJV group (0.38 [0.25\u20130.63]\u2009V vs. 0.63 [0.38\u20131.13]\u2009V at 0.24\u2009ms,\n                      p\n                      \u2009&lt;\u20090.001) than in the femoral group, whereas high\u2010PCT occurrence did not differ significantly (0/32 vs. 7/61,\n                      p\n                      \u2009=\u20090.091). The fluoroscopic catheter orientation angle was significantly smaller in the IJV group (12.5\u00b0 [9.0\u201325.5] vs. 34.0\u00b0 [25.0\u201349.0],\n                      p\n                      \u2009&lt;\u20090.001). During follow\u2010up, PCT remained stable in the IJV group, whereas one patient in the femoral group required implantation of an additional pacing system due to increased PCT.\n                    \n                  \n                  \n                    Conclusions\n                    LP implantation via the IJV approach was associated with lower PCT, stable pacing thresholds during follow\u2010up, and a smaller fluoroscopic catheter orientation. Favorable fluoroscopic catheter orientation may contribute to lower pacing thresholds, although this hypothesis requires further investigation."
+  },
+  {
     "title": "A Left Ventricular False Tendon Premature Ventricular Contraction Mimicking a Superior Mitral Annular Origin: Ablation of an Unusual Substrate at the Left Ventricular Outflow Tract: A Case Report",
     "link": "https://onlinelibrary.wiley.com/doi/10.1111/jce.70559?af=R",
     "doi": "10.1111/jce.70559",
@@ -89,6 +247,31 @@
     ],
     "hot": false,
     "abstract": "ABSTRACT\n                  \n                    Background\n                    Pulsed field ablation (PFA) has emerged as a promising therapeutic modality for atrial fibrillation (AF) ablation, owing to its favorable safety profile and inherent tissue selectivity. Nevertheless, the cough reflex\u2014a phenomenon rarely encountered during conventional thermal ablation\u2014has been increasingly recognized as a distinctive procedural occurrence in the context of PFA. The incidence, underlying determinants, and device\u2010specific variability of this response remain insufficiently characterized in the existing literature.\n                  \n                  \n                    Methods\n                    \n                      A total of 105 consecutive patients undergoing pulmonary vein isolation were enrolled across three PFA systems (FARAPULSE,\n                      n\n                      \u2009=\u200930; PulseSelect,\n                      n\n                      \u2009=\u200950; VARIPULSE,\n                      n\n                      \u2009=\u200925). All procedures were performed under deep sedation utilizing propofol, with flunitrazepam administered as clinically indicated. The cough reflex was systematically graded using a 3\u2010point scale (0\u2009=\u2009absence of cough, 1\u2009=\u2009mild cough without appreciable body movement, 2\u2009=\u2009strong cough with significant body movement). Clinical characteristics, procedural parameters, and outcomes were subsequently compared across groups.\n                    \n                  \n                  \n                    Results\n                    \n                      PulseSelect was significantly associated with a more pronounced cough reflex relative to FARAPULSE (\n                      p\n                      \u2009=\u20090.006), with mean cough scores of 1.0 and 0.6, respectively. The incidence of strong cough was 64% with PulseSelect, 33% with FARAPULSE, and 44% with VARIPULSE. Severe coughing was significantly associated with male sex (94% vs. 63%,\n                      p\n                      \u2009&lt;\u20090.001), younger age (58\u2009\u00b1\u200912 vs. 66\u2009\u00b1\u20099.5 years,\n                      p\n                      \u2009&lt;\u20090.001), and elevated body mass index (25\u2009\u00b1\u20093.5 vs. 23\u2009\u00b1\u20093.4\u2009kg/m\n                      2\n                      ,\n                      p\n                      \u2009=\u20090.005). No significant association was identified between severe coughing and AF recurrence or total procedural duration. The incidence of asymptomatic cerebral infarction did not differ significantly among the three groups.\n                    \n                  \n                  \n                    Conclusions\n                    The cough reflex observed during PFA is most pronounced in patients treated with PulseSelect. Patient\u2010specific characteristics, including male sex, younger age, and elevated body mass index, were found to be significantly associated with severe coughing. These findings may provide valuable guidance for device selection and the optimization of sedation strategies aimed at enhancing procedural stability."
+  },
+  {
+    "title": "A Sympathetic Approach to Unmappable Ventricular Tachycardia",
+    "link": "https://doi.org/10.1016/j.hrcr.2026.11.028",
+    "doi": "10.1016/j.hrcr.2026.11.028",
+    "journal": "Heart Rhythm Case Rep",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "VT"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Quinidine Toxicity in Pediatric Brugada Syndrome Due to Medication Error",
+    "link": "https://doi.org/10.1016/j.hrcr.2026.11.029",
+    "doi": "10.1016/j.hrcr.2026.11.029",
+    "journal": "Heart Rhythm Case Rep",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "Genetics"
+    ],
+    "hot": false,
+    "abstract": "Brugada syndrome (BrS) is a genetic cardiac channelopathy marked by distinctive ECG findings at rest and an increased risk of hazardous arrhythmias, such as ventricular tachycardia (VT) and ventricular fibrillation (VF), which may cause sudden cardiac death1. It is most often inherited in an autosomal dominant pattern. Although loss-of-function SCN5A variants are frequently identified as causative of BrS, the disease is considered oligogenic, and a minority of BrS patients are found to have pathogenic SCN5A variants2,3."
   },
   {
     "title": "Relationship of desmoglein-2 variants and clinical phenotypes in arrhythmogenic cardiomyopathy",
@@ -6001,183 +6184,6 @@
     "journal": "JACC: Clinical EP",
     "date": "Oct 12, 2026",
     "date_ts": 1791774155.483581,
-    "tags": [
-      "VT"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Multichannel Dysfunction Associated With a Dominant-Negative\n                    <i>KCNH2</i>\n                    Missense Variant, p.G604S, Results in Action Potential Duration Prolongation and Early Afterdepolarizations in a Patient-Specific, Reengineered Cardiomyocyte Model of Type 2 Long-QT Syndrome",
-    "link": "https://doi.org/10.1161/circep.126.014919",
-    "doi": "10.1161/circep.126.014919",
-    "journal": "Circ: Arrhythmia & EP",
-    "date": "Oct 12, 2026",
-    "date_ts": 1791763200.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false,
-    "abstract": "BACKGROUND:\n                    \n                      Type 2 long-QT syndrome results from\n                      KCNH2\n                      -encoded Kv11.1 loss-of-function, but whether secondary inward-current dysfunction amplifies dysfunction remains unclear.\n                    \n                  \n                  \n                    METHODS:\n                    \n                      We characterized sodium (\n                      SCN5A\n                      , I\n                      Na\n                      ) and L-type calcium channel (\n                      CACNA1C\n                      , I\n                      Ca\n                      ) function in KCNH2-G604S and variant-corrected isogenic control induced pluripotent stem cell\u2013derived cardiomyocytes (iPSC-CMs). Whole-cell patch-clamp measured action potential duration at 90% repolarization (APD90), and potassium (I\n                      Kr\n                      ), sodium (I\n                      Na\n                      ), and calcium (I\n                      Ca, L\n                      ) currents. Fluo-4 imaging quantified calcium transients. A modified Kernik-Clancy iPSC-CM model incorporated experimentally measured persistent I\n                      Na,L\n                      and I\n                      Ca,L\n                      fractions and simulated isolated and combined current defects.\n                    \n                  \n                  \n                    RESULTS:\n                    \n                      KCNH2-G604S caused severe I\n                      Kr\n                      loss-of-function (72.5% reduction). APD90 was prolonged in G604S-iPSC-CMs (765\u00b158 ms) compared with isogenic controls (368\u00b137 ms;\n                      P\n                      &lt;0.005), with early afterdepolarizations in 50% of G604S cells. Nifedipine, verapamil, and mexiletine successfully shortened APD90 and abolished early afterdepolarizations. Compared with isogenic control, I\n                      Na,L\n                      (0.60\u00b10.1% versus 0.26\u00b10.06%;\n                      P\n                      &lt;0.01), persistent I\n                      Ca,L\n                      (2.88\u00b10.55% versus 1.26\u00b10.35%;\n                      P\n                      &lt;0.05), and calcium transient decay times (\n                      P\n                      &lt;0.0001) were greater in G604S iPSC-CMs. Increased persistent I\n                      Ca,L\n                      was phenocopied by E-4031 in isogenic controls and reduced by nifedipine in G604S iPSC-CMs. In silico modeling revealed that the I\n                      Kr\n                      defect alone prolonged APD90 to only 620 ms. The addition of the observed I\n                      Na,L\n                      defect had a small additive effect (+20 ms); however, incorporating persistent I\n                      Ca,L\n                      synergistically extended APD90 to 758 ms, replicating the experimental phenotype. Flux dynamics analysis indicated that this persistent Ca\n                      2+\n                      entry suppresses the forward-mode sodium-calcium exchanger, forcing a compensatory reliance on sarcoplasmic-endoplasmic reticulum Ca-ATPase that primes for calcium instability.\n                    \n                  \n                  \n                    CONCLUSIONS:\n                    \n                      The KCNH2-G604S variant drives a severe multihit phenotype via primary I\n                      Kr\n                      loss-of-function and secondary state-dependent gain-of-function in persistent I\n                      Ca,L\n                      . These comprehensive validations demonstrate that the remodeled persistent I\n                      Ca,L\n                      acts as the essential amplifier driving extreme action potential duration prolongation and Ca\n                      2+\n                      mishandling."
-  },
-  {
-    "title": "Left Atrial Appendage Closure Versus Oral Anticoagulation for Prevention of Stroke or Systemic Embolism in Patients With Atrial Fibrillation: An Updated Meta\u2010Analysis of 7004 Patients Across Six Randomized Trials",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1111/jce.70523?af=R",
-    "doi": "10.1111/jce.70523",
-    "journal": "J Cardiovasc EP",
-    "date": "Oct 11, 2026",
-    "date_ts": 1791738447.0,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Introduction\n                    Left atrial appendage closure (LAAC) is an emerging alternative for stroke prevention in patients with atrial fibrillation (AF) who are unsuitable for long\u2010term oral anticoagulants (OACs). However, its efficacy and safety relative to OACs remain uncertain.\n                  \n                  \n                    Methods\n                    Three databases were searched up to April 7, 2026, for randomized controlled trials comparing LAAC with OAC in patients with AF. Risk ratios with 95% confidence intervals were pooled using a random\u2010effects model.\n                  \n                  \n                    Results\n                    \n                      Six RCTs (\n                      n\n                      \u2009=\u20097004 patients) were analyzed. The risk of stroke or systemic embolism (SSE) did not differ significantly between the LAAC and OAC groups (RR: 1.10 [0.87\u20131.39];\n                      p\n                      \u2009=\u20090.42). The risk of ischemic SSE was significantly increased with LAAC (RR: 1.41 [1.07\u20131.85];\n                      p\n                      \u2009=\u20090.02) compared with OAC. No significant differences were observed in all\u2010cause mortality (RR: 0.94 [0.81\u20131.09]), cardiovascular mortality (RR: 0.91 [0.69\u20131.21]), non\u2010cardiovascular mortality (RR: 0.91 [0.75\u20131.12]), or hemorrhagic stroke (RR: 0.58 [0.29\u20131.17]). LAAC was associated with a similar risk of overall major bleeding (RR: 0.92 [0.77\u20131.09]) and low risk of non\u2010procedural bleeding (RR: 0.61 [0.52\u20130.73];\n                      p\n                      \u2009&lt;\u20090.001) compared with OAC. Upon sensitivity analysis comparing LAAC with DOACs, the findings remained consistent across most clinical outcomes.\n                    \n                  \n                  \n                    Conclusion\n                    LAAC demonstrates comparable risks of SSE and major bleeding to OACs, but is associated with a higher risk of ischemic SSE\u00a0and reduced non\u2010procedural bleeding, supporting its use in selected patients at high risk for long\u2010term bleeding while emphasizing individualized shared decision\u2010making."
-  },
-  {
-    "title": "Development and Validation of a Novel Contact Force\u2010Integrated Pulsed Field Quantization Index for Pulmonary Vein Isolation in a Porcine Model",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1111/jce.70527?af=R",
-    "doi": "10.1111/jce.70527",
-    "journal": "J Cardiovasc EP",
-    "date": "Oct 11, 2026",
-    "date_ts": 1791738371.0,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Introduction\n                    There is no bipolar\u2010specific quantitative ablation index currently available to guide pulsed field ablation (PFA). We aimed to develop and validate a novel contact force (CF)\u2010integrated pulsed field quantization index (PFQI) for real\u2010time lesion depth prediction during bipolar PFA.\n                  \n                  \n                    Methods and Results\n                    \n                      In total, 27 healthy Yorkshire swine were included in a two\u2010phase preclinical study. In Phase I, a nonlinear multivariable model was developed to derive a novel PFQI incorporating real\u2010time CF, pulse train number, delivery voltage, and impedance variation. In Phase II, the PFQI was prospectively validated by comparing predicted with actual lesion depth, followed by PFQI\u2010guided circumferential pulmonary vein isolation (PVI). Acute procedural success, 30\u2010day PVI durability, and extracardiac safety were evaluated using serial electroanatomic mapping and blinded histopathological examination. Lesion depth was strongly associated with CF, pulse train number, voltage, and impedance change. The PFQI predicted actual depth with high accuracy (\n                      R\n                      \u2009=\u20090.94,\n                      R\n                      2\n                      \u2009=\u20090.88; validation\n                      R\n                      2\n                      \u2009=\u20090.82, slope\u2009=\u20091.014). In the validation cohort, 92% of predicted depths fell within \u00b10.75\u2009mm of measured values. PFQI\u2010guided PVI achieved 100% (6/6) acute isolation and 100% 30\u2010day durable electrical isolation, with contiguous transmural fibrosis on histology. No collateral phrenic nerve, esophageal, or pulmonary vein injury occurred, and phrenic capture thresholds remained unchanged.\n                    \n                  \n                  \n                    Conclusion\n                    The PFQI is the first bipolar\u2010specific, CF\u2010integrated quantitative metric for PFA, enabling accurate, real\u2010time lesion depth prediction. PFQI\u2010guided PVI achieved consistent, durable, and safe PVI in a porcine model, providing a promising operator\u2010independent quantitative strategy to optimize clinical bipolar PFA for atrial fibrillation."
-  },
-  {
-    "title": "Procedural Outcomes of Leadless Pacemaker Extraction and Retrieval: A Systematic Review and Meta\u2010Analysis With Descriptive Synthesis of Post\u2010Implant Management",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1111/jce.70531?af=R",
-    "doi": "10.1111/jce.70531",
-    "journal": "J Cardiovasc EP",
-    "date": "Oct 11, 2026",
-    "date_ts": 1791738283.0,
-    "tags": [
-      "Devices"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Introduction\n                    Leadless pacemakers reduce lead\u2010 and pocket\u2010related complications, but pooled evidence on the procedural outcomes of their extraction and retrieval remains limited.\n                  \n                  \n                    Methods and Results\n                    A systematic review and meta\u2010analysis (PROSPERO CRD420261397097) evaluated leadless pacemaker extraction or retrieval. The primary analysis pooled independent full\u2010text studies reporting at least three attempted removals using a random\u2010effects binomial\u2010normal generalized linear mixed model. Outcomes were procedural success and major retrieval\u2010related procedural events. Eight studies contributed 303 removal attempts to the primary success analysis, and six studies contributed 293 subjects or procedures to the safety analysis. Pooled procedural success was 89.1% (95% CI, 85.1% to 92.2%), and major retrieval\u2010related procedural events occurred in 3.8% (95% CI, 2.1% to 6.7%); between\u2010study heterogeneity was not detected for either outcome. Sensitivity estimates for major events ranged from 3.3% to 4.1%. Reported dwell time before removal ranged from intraprocedural retrieval to 9 years. A secondary descriptive synthesis of 96 clinical publications and five cohorts with complete denominators characterized post\u2010implant management without cross\u2010study pooling.\n                  \n                  \n                    Conclusion\n                    Leadless pacemaker removal was successful in approximately nine of 10 attempts, while qualifying major retrieval\u2010related events occurred in approximately four of 100 safety denominators. The certainty of evidence was very low. Post\u2010implant management patterns varied across cohorts and could not be pooled."
-  },
-  {
-    "title": "Changes in Lead Parameters of Cardiac Implantable Electronic Devices After VT/VF Ablation Using a Dual\u2010Energy Lattice\u2010Tip Catheter",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1111/jce.70528?af=R",
-    "doi": "10.1111/jce.70528",
-    "journal": "J Cardiovasc EP",
-    "date": "Oct 11, 2026",
-    "date_ts": 1791736905.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Background\n                    Interactions between cardiac implantable electronic devices (CIEDs) and pulsed field ablation (PFA) have been studied mainly in the context of atrial ablation, whereas the effects of ventricular ablation using a dual\u2010energy lattice\u2010tip catheter on ventricular leads remain unclear.\n                  \n                  \n                    Methods\n                    This retrospective study involved 79 patients (mean age 60.9\u2009\u00b1\u200913.6 years) with an implantable cardioverter\u2010defibrillator or cardiac resynchronization therapy defibrillator who underwent ventricular ablation using a lattice\u2010tip catheter between February 2024 and November 2025. Pacing thresholds were assessed before, immediately after, and 3 months after ablation and standardized to a pulse width of 0.4\u2009ms using the Lapicque\u2013Weiss model. Marked acute threshold elevation was defined as an increase in pacing threshold of \u2265\u20091.0\u2009V immediately after ablation. The anatomical relationship between ablation sites and ventricular lead locations was assessed based on the American Heart Association 17\u2010segment model of the left ventricle and classified as corresponding when ablation involved the same or opposing ventricular region as the lead location, adjacent when ablation involved a directly adjacent region, and remote otherwise.\n                  \n                  \n                    Results\n                    Marked acute pacing\u2010threshold elevation occurred in 5 of 79 right ventricular (RV) leads (6.3%) and 2 of 22 evaluable left ventricular (LV) leads (9.1%). For RV leads, marked threshold elevation occurred in 4 of 14 patients (28.6%) in the corresponding group, 1 of 19 (5.3%) in the adjacent group, and none of 46 (0%) in the remote group. When threshold change was analyzed as a continuous variable, the acute increase was significantly greater in the corresponding group (+\u20090.74\u2009V; 95%CI 0.465\u20131.018) than in the adjacent (+\u20090.31\u2009V; 95%CI 0.076\u20130.550) and remote (+\u20090.007\u2009V; 95%CI\u2009\u2212\u20090.145\u20130.160) groups. For LV leads, the pacing threshold increased significantly after ablation involving the corresponding segment (+\u20090.71\u2009V; 95%CI 0.167\u20131.245), although the overall association between anatomical relationship and threshold change was not significant. At 3 months, pacing thresholds in the corresponding groups were not significantly different from baseline for either RV or LV leads.\n                  \n                  \n                    Conclusion\n                    Marked acute pacing\u2010threshold elevation was observed in both RV and LV leads after ventricular arrhythmia ablation using a dual\u2010energy lattice\u2010tip catheter. However, both RV and LV thresholds were no longer significantly different from baseline at 3 months. These findings suggest the importance of considering the anatomical relationship between ablation sites and CIED leads and of careful peri\u2010procedural assessment of lead function during ventricular ablation."
-  },
-  {
-    "title": "Electrical Alternans With Alternating Left Ventricular Apical Ballooning Mimicking Takotsubo Cardiomyopathy in a Patient With Extreme QT Prolongation",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1111/jce.70501?af=R",
-    "doi": "10.1111/jce.70501",
-    "journal": "J Cardiovasc EP",
-    "date": "Oct 11, 2026",
-    "date_ts": 1791736830.0,
-    "tags": [
-      "Genetics"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Introduction\n                    We report unique and rare findings of coupled electrical and mechanical alternans in a patient with extreme QT prolongation.\n                  \n                  \n                    Methods\n                    A 5\u2010year\u2010old girl with congenital long QT syndrome type 3 developed alternate left ventricular apical ballooning precipitated by mycoplasma pneumonia and azithromycin exposure.\n                  \n                  \n                    Results\n                    During atrial pacing, electrocardiography showed beat\u2010to\u2010beat alternation not only in T\u2010wave morphology but also in QRS configuration, ST segment, and QT interval. These electrical changes were tightly associated with mechanical alternans: beats with markedly prolonged QT intervals showed normal left ventricular (LV) contraction, whereas beats with shorter QT intervals and ST elevation exhibited LV apical ballooning. Treatment with mexiletine shortened the QT interval, abolished both electrical and mechanical alternans, and restored normal LV function.\n                  \n                  \n                    Conclusions\n                    Alternate LV apical ballooning mimicking Takosubo cardiomyopathy can be seen in a patient with extreme QT prolongation. These findings probably reflected a functional intraventricular conduction block due to marked spatial heterogeneity of repolarization between the LV base and apex."
-  },
-  {
-    "title": "Pulmonary Artery Approach for Radiofrequency Catheter Ablation of Atrial Tachycardia Originating From Left Atrial Post Wall: A Case Report",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1111/jce.70480?af=R",
-    "doi": "10.1111/jce.70480",
-    "journal": "J Cardiovasc EP",
-    "date": "Oct 11, 2026",
-    "date_ts": 1791731649.0,
-    "tags": [
-      "AFib",
-      "SVT"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Introduction\n                    Due to limitations in ablation energy delivery and myocardial wall thickness, endocardial ablation of atrial tachycardia can sometimes be challenging.\n                  \n                  \n                    Methods and Results\n                    In this case, ablation of the left atrial posterior wall shifted the earliest endocardial breakthrough site from the posterior wall to the roof, suggesting a potential epicardial origin near left atrial roof. The atrial arrhythmia was successfully eliminated via a right pulmonary artery approach.\n                  \n                  \n                    Conclusion\n                    The right pulmonary artery approach may be an effective strategy for ablating epicardial atrial arrhythmias, particularly those originating from the left atrial posterior roof."
-  },
-  {
-    "title": "Chronic Impact of Cavo-tricuspid Isthmus Ablation on the Adjacent Right Coronary Artery: Pulsed-Field vs Radiofrequency vs No Ablation in the IMPACT-CTI Study",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26009497?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Clinical EP",
-    "date": "Oct 11, 2026",
-    "date_ts": 1791686316.106119,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Real-World Performance and Diagnostic Yield Gains of a Next Generation Patch-Based 14-day Uninterrupted Ambulatory ECG Monitor",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826005970?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm O2",
-    "date": "Oct 11, 2026",
-    "date_ts": 1791686316.002975,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Impact of Atrial Fibrillation on Clinical Outcome in Patients with Peripartum Cardiomyopathy",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826005982?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm O2",
-    "date": "Oct 11, 2026",
-    "date_ts": 1791686316.002913,
-    "tags": [
-      "AFib",
-      "Genetics"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Substrate Comprising Fibrosis and Epicardial Adipose Tissue-Associated Electrophysiological Remodeling Can Sustain Atrial Fibrillation Drivers: Insights from Image-Personalized Computational Simulations",
-    "link": "https://www.sciencedirect.com/science/article/pii/S154752712602864X?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 11, 2026",
-    "date_ts": 1791686315.893477,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Conduction System Recovery After Pulsed Field Ablation of a Para-Hisian PVC",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126028651?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 11, 2026",
-    "date_ts": 1791686315.893443,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Nuclear magnetic resonance-derived lipoprotein profile and risk of atrial tachyarrhythmia recurrence after catheter ablation: a case-cohort design within the PREDIMAR trial",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126028626?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 11, 2026",
-    "date_ts": 1791686315.893398,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Clinical Characteristics and Transplacental Treatment of Fetal Ventricular Tachycardia: A Nationwide Survey in Japan",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126028663?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 11, 2026",
-    "date_ts": 1791686315.893346,
     "tags": [
       "VT"
     ],
