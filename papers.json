@@ -1,5 +1,159 @@
 [
   {
+    "title": "Goodness, Gracious, Great Balls of Fire: CIEDs and Lattice-Tip Catheters in the Ventricle",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26010455?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Clinical EP",
+    "date": "Dec 04, 2026",
+    "date_ts": 1796385248.615148,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Long-Term Outcome and Arrhythmic Risk Stratification in Genotyped Patients With Left Ventricular Ring-Like Scar: Data From the Fellowship of the Ring Network",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26010443?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Clinical EP",
+    "date": "Dec 04, 2026",
+    "date_ts": 1796385248.615104,
+    "tags": [
+      "SCD"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Ventricular Tachycardia Mapping and Ablation in Active Inflammatory Cardiomyopathy: Lessons From Multimodality Imaging Integration",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26009679?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Clinical EP",
+    "date": "Dec 04, 2026",
+    "date_ts": 1796385248.615072,
+    "tags": [
+      "VT",
+      "Genetics"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Durability of Linear Lesions Following Monopolar Focal Pulsed Field Ablation in Complex Atrial Arrhythmias: Insights From Repeat Procedures",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26009758?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Clinical EP",
+    "date": "Dec 04, 2026",
+    "date_ts": 1796385248.614897,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Safety and Efficacy of Continuous Dragging Ablation Derived From Ablation Index in Pulmonary Vein Isolation",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/pace.70523?af=R",
+    "doi": "10.1111/pace.70523",
+    "journal": "PACE",
+    "date": "Dec 04, 2026",
+    "date_ts": 1796354646.0,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false,
+    "abstract": "ABSTRACT\n                  \n                    Background and Aim\n                    Ablation index (AI)\u2010guided interrupted high\u2010power short\u2010duration (HPSD) ablation is widely used for pulmonary vein isolation (PVI). Continuous HPSD dragging ablation may improve lesion continuity and procedural efficiency, but its clinical outcomes remain unclear. This study investigated the efficacy and safety of continuous HPSD dragging ablation derived from AI.\n                  \n                  \n                    Methods\n                    A total of 300 patients with atrial fibrillation (AF) who underwent first\u2010time PVI were retrospectively included and divided into two groups. Group I underwent an interrupted HPSD protocol at 50\u00a0W with target AI values of 400 at the posterior wall, 500 at the anterior wall, and 450 at other sites. Group II underwent a continuous HPSD dragging protocol using fixed ablation durations and prespecified contact\u2010force ranges: 10\u00a0s with 7\u2010\u00a0g at the posterior wall, 15\u00a0s with 12\u201320\u00a0g at the anterior wall, and 12\u00a0s with 9\u201317\u00a0g at other sites.\n                  \n                  \n                    Results\n                    \n                      In Group II, the deduced AI ranges were approximately 380\u2013420, 480\u2013520, and 430\u2013470, respectively, which were comparable to the corresponding target AI values in Group I. Mean RF application time was significantly shorter in Group II than in Group I (24.0 vs. 37.5\u00a0min,\n                      P\n                      \u00a0&lt;\u00a00.001). Total procedure time was also shorter in the continuous group (130.0 vs. 146.0\u00a0min). Fluoroscopy time and radiation dose were lower in Group II (14.5 vs. 17.0\u00a0min,\n                      P\n                      \u00a0&lt;\u00a00.001; 12.0 vs. 13.0\u00a0mGy,\n                      P\n                      \u00a0=\u00a00.004). During follow\u2010up, atrial arrhythmia recurrence was less frequent in Group II than in Group I (14.0% vs. 25.3%,\n                      P\n                      \u00a0=\u00a00.014).\n                    \n                  \n                  \n                    Conclusion\n                    A continuous HPSD dragging strategy derived from AI was associated with shorter RF application time, shorter overall procedure duration, reduced fluoroscopy exposure, and a lower total atrial arrhythmia recurrence rate compared with traditional interrupted HPSD ablation."
+  },
+  {
+    "title": "The need to explore country-level heterogeneity in pediatric electrophysiology services across ESC countries: Insights from the EHRA ATLAS",
+    "link": "https://doi.org/10.1093/europace/euag350",
+    "doi": "10.1093/europace/euag350",
+    "journal": "EP Europace",
+    "date": "Dec 04, 2026",
+    "date_ts": 1796342400.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Incremental Prognostic Value of Myocardial Deformation in Patients with Non-Ischemic Dilated Cardiomyopathy: A Feature-Tracking Cardiac Magnetic Resonance Study",
+    "link": "https://doi.org/10.1093/europace/euag345",
+    "doi": "10.1093/europace/euag345",
+    "journal": "EP Europace",
+    "date": "Dec 04, 2026",
+    "date_ts": 1796342400.0,
+    "tags": [
+      "Genetics",
+      "Imaging"
+    ],
+    "hot": false,
+    "abstract": "Abstract\n                  \n                    Background\n                    Myocardial deformation imaging using cardiac magnetic resonance feature-tracking (CMR-FT) provides prognostic information in patients with non-ischemic dilated cardiomyopathy (NIDCM). However, little is known about its value in predicting life-threatening ventricular arrhythmic events and refining the selection of candidates for primary prevention implantable cardioverter-defibrillator implantation (ICD). The aim of the present study was to assess the long-term prognostic value of CMR-FT derived global longitudinal strain (GLS) and mechanical dispersion (MD) in risk stratification of sudden cardiac death (SCD) and VA in a large cohort of NIDCM patients.\n                  \n                  \n                    Methods\n                    This retrospective multicenter observational study included 399 NIDCM patients who underwent contrast-enhanced CMR. The endpoint was time to the composite outcome of SCD, resuscitated cardiac arrest due to ventricular fibrillation or hemodynamically unstable ventricular tachycardia, or appropriate ICD shocks.\n                  \n                  \n                    Results\n                    After a median follow-up of 51 (34-70) months, 40 (10%) patients experienced a composite outcome. After multivariable adjustment, presence of late gadolinium enhancement (LGE: HR 1.43, 95% CI 1.06-7.39, p=0.02), GLS (HR 1.14, 95% CI 1.01-1.30, p=0.02) and MD (HR 1.16, 95% CI 1.08-1.43, p&amp;lt;0.001) were independently associated with the outcome event. The addition of GLS and MD to a risk model based on LVEF and LGE alone resulted in a significant improvement of the discriminatory power (C-statistics 0.83 to 0.89; p=0.003 and 0.83 to 0.93; p&amp;lt;0.001) with a continuous net reclassification improvement (NRI) of 0.78 and 1.49, respectively. The discriminatory power of the model based on MD was higher compared to the model containing GLS (p=0.02), having a continuous NRI of 1.41.\n                  \n                  \n                    Conclusions\n                    In this retrospective multicenter observational NIDCM cohort, CMR-FT-derived GLS and MD were associated with major ventricular arrhythmic events and improved in-sample discrimination beyond LVEF and LGE. These findings require independent prospective validation before informing ICD decisions."
+  },
+  {
+    "title": "Beyond surgical technique: the role of hemodynamic deterioration in late Fontan arrhythmias",
+    "link": "https://doi.org/10.1093/europace/euag347",
+    "doi": "10.1093/europace/euag347",
+    "journal": "EP Europace",
+    "date": "Dec 04, 2026",
+    "date_ts": 1796342400.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Effects of lifestyle and risk factor management on new-onset or recurrent atrial fibrillation - A Meta-analysis by the EHRA Scientific Initiatives Committee -",
+    "link": "https://doi.org/10.1093/europace/euag346",
+    "doi": "10.1093/europace/euag346",
+    "journal": "EP Europace",
+    "date": "Dec 04, 2026",
+    "date_ts": 1796342400.0,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false,
+    "abstract": "Abstract\n                  \n                    Background\n                    Lifestyle and risk-factor management (LRFM) has emerged as an important pillar of atrial fibrillation (AF) management. However, the impact of their collective effect has not been quantified.\n                  \n                  \n                    Objectives\n                    To quantify the effect of LRFM on new-onset and recurrent AF (primary outcome), and on cardiovascular outcomes, quality of life, and the targeted risk-factors (secondary outcomes).\n                  \n                  \n                    Methods\n                    We systematically searched PubMed and Embase for randomised controlled trials (RCTs) targeting the HEAD2TOES risk-factors (heart failure, exercise, arterial hypertension, diabetes, tobacco, obesity, ethanol, sleep apnoea) for the primary or secondary prevention of AF. Secondary prevention studies were further stratified by the presence of catheter ablation in the study design. Hazard ratios (HR) were pooled using random effects models with restricted maximum likelihood estimation and Knapp\u2013Hartung adjustment (PROSPERO CRD420261450670).\n                  \n                  \n                    Results\n                    Sixty-one trials comprising 153,210 patients were included, of which 53 contributed to the quantitative synthesis. In primary prevention, LRFM reduced new-onset AF (HR 0.85, 95%-CI 0.77\u20130.94), driven by pharmacological treatment of heart failure and arterial hypertension. In secondary prevention, AF recurrence was reduced in non-ablation RCTs (HR 0.84, 95%-CI 0.73\u20130.96) and when LRFM was added to ablation (HR 0.66, 95%-CI 0.59\u20130.75; I\u00b2 = 0%), with both lifestyle/comprehensive and pharmacological/device-based interventions being effective. Stroke or transient ischaemic attack was unaffected (HR 0.92, 95%-CI 0.70\u20131.22).\n                  \n                  \n                    Conclusion\n                    LRFM reduced both new-onset and recurrent AF, and further reduced AF recurrence beyond catheter ablation alone. Whether LRFM affects cardiovascular endpoints requires further investigation."
+  },
+  {
+    "title": "Extravascular Implantable Cardioverter Defibrillator in patients with Hypertrophic Cardiomyopathy Feasibility and mid-term follow up of a multicenter experience",
+    "link": "https://doi.org/10.1093/europace/euag343",
+    "doi": "10.1093/europace/euag343",
+    "journal": "EP Europace",
+    "date": "Dec 04, 2026",
+    "date_ts": 1796342400.0,
+    "tags": [
+      "Devices",
+      "Genetics"
+    ],
+    "hot": false,
+    "abstract": "Abstract\n                  \n                    Background\n                    The extravascular (EV) implantable cardioverter defibrillator (ICD) is a novel device that combines many of the advantages of both subcutaneous and transvenous ICDs. Its effectiveness in patients with hypertrophic cardiomyopathy (HCM) is unknown.\n                  \n                  \n                    Objectives\n                    To report real-world data on the effectiveness of EV-ICD in patients with HCM\n                  \n                  \n                    Methods\n                    Patients with HCM undergoing EV-ICD placement from 9 institutions were enrolled in the study. Baseline, procedural characteristics, and device-related outcomes (cardioversion rate during defibrillation testing (DFT), appropriate shocks, and inappropriate shocks) were collected and reported.\n                  \n                  \n                    Results\n                    57 patients with HCM (43.4\u00b116.3 years, 54.5% male) underwent attempted EV-ICD placement. Procedural time was 71 [60-90] mins. Fifty-four patients underwent DFT. During first DFT, the rate of successful cardioversion was 85.2% (46/54). Of the 8 patients failing initial DFT, 7 achieved cardioversion after increase in output (n=5), inversion in polarity (n=1) or lead repositioning (n=1). Overall, DFT cardioversion rate was 98.2%. One patient with severe septal hypertrophy failed multiple DFTs and instead underwent subcutaneous ICD placement (overall success for EV-ICD in 56/57 pts). During 10.0 [7.1\u201314.5] months of follow-up after EV-ICD implantation, 9 appropriate therapies (n=3 ATP only; n=6 ATP + Shock) were observed. ICD interventions resolved all arrhythmic events. One inappropriate shock was observed, due to P-wave oversensing.\n                  \n                  \n                    Conclusions\n                    This real-world data reports high cardioversion rates during DFT and from appropriate therapies in HCM patients undergoing EV-ICD, supporting the role of EV-ICD for prevention of sudden death in this population."
+  },
+  {
+    "title": "Effects of Septal Scar on the Clinical Outcomes of LBBAP in Nonischemic Cardiomyopathy",
+    "link": "https://doi.org/10.1161/circep.125.014367",
+    "doi": "10.1161/circep.125.014367",
+    "journal": "Circ: Arrhythmia & EP",
+    "date": "Dec 04, 2026",
+    "date_ts": 1796342400.0,
+    "tags": [
+      "Devices",
+      "Genetics"
+    ],
+    "hot": false,
+    "abstract": "BACKGROUND:\n                    Left bundle branch area pacing is an emerging alternative for cardiac resynchronization therapy. The objective of this study was to determine the impact of scar distribution, cause, and role of conduction system capture (CSC) on clinical outcomes of patients with nonischemic cardiomyopathy undergoing left bundle branch area pacing.\n                  \n                  \n                    METHODS:\n                    Patients with nonischemic cardiomyopathy (left ventricular ejection fraction &lt;35% and left bundle branch block) who underwent cardiac magnetic resonance imaging were included. Echocardiographic response was defined as a &gt;10% improvement in left ventricular ejection fraction at 6 months. The primary end point was a composite of heart failure hospitalization and ventricular arrhythmias during follow-up. Secondary end points included echocardiographic response, loss and complete loss of CSC.\n                  \n                  \n                    RESULTS:\n                    \n                      Among 96 patients (mean age, 61.1\u00b18.3 years) 61% were male. Mean follow-up was 33.6\u00b16.7 months. Septal scar was present in 22 (22.9%, Group I), with an average septal late gadolinium enhancement of 8.8\u00b14.2%. Patients without a septal scar (77.1%, Group II) had a narrower paced QRS duration (109.8\u00b115.6 versus 119.9\u00b119.6 ms;\n                      P\n                      =0.029) and higher echocardiographic response (77.0% versus 54.5%;\n                      P\n                      =0.031) at 6 months. Heart failure hospitalization/ventricular arrhythmias were significantly more frequent in Group I versus Group II (27.3% versus 2.7%;\n                      P\n                      =0.001). Loss and complete loss of CSC (18.2% versus 4.1%;\n                      P\n                      =0.033) and (4.5% versus 0%;\n                      P\n                      =0.068), respectively, were high in Group I. Patients with transmural septal scars had a higher incidence of the primary end point (62.5% versus 14.3%;\n                      P\n                      =0.006), lower echocardiographic response (25% versus 71.4%;\n                      P\n                      =0.040), and increased loss of CSC (50% versus 0%;\n                      P\n                      =0.004) compared with those with mid-myocardial/endocardial scars. Higher scar burden (&gt;10% late gadolinium enhancement) was also noted in 8 Group I patients (36.4%). Causes of scar included cardiac sarcoidosis (35%), idiopathic (25%), genetic cardiomyopathies (25%), and cardiac tuberculosis (15%).\n                    \n                  \n                  \n                    CONCLUSIONS:\n                    Presence of a septal scar is associated with worse clinical outcomes and increased loss of CSC in nonischemic cardiomyopathy. Transmural scars and higher scar burden (&gt;10% late gadolinium enhancement) were linked to reduced echocardiographic improvement. These results highlight the need for detailed scar assessment to better predict response and guide therapy in this population."
+  },
+  {
+    "title": "Preoperative Prediction of Postoperative Junctional Ectopic Tachycardia: Calcium-Handling Proteins With ECG Correlates in Tetralogy of Fallot",
+    "link": "https://doi.org/10.1161/circep.126.015297",
+    "doi": "10.1161/circep.126.015297",
+    "journal": "Circ: Arrhythmia & EP",
+    "date": "Dec 04, 2026",
+    "date_ts": 1796342400.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false,
+    "abstract": "BACKGROUND:\n                    Junctional ectopic tachycardia (JET) is the most frequent postoperative arrhythmia after Tetralogy of Fallot repair, associated with significant morbidity. Disruptions in intracellular calcium handling may correlate to postoperative JET. This study\u2019s objectives were to assess the utility of preoperative serum calcium-handling protein levels in predicting postoperative JET/accelerated junctional rhythm (AJR) and to explore associated ECG waveforms.\n                  \n                  \n                    METHODS:\n                    This case-control study included 37 infants (&lt;6 months) undergoing Tetralogy of Fallot surgical repair. Preoperative serum expression levels of selected calcium-handling proteins available in the Olink Explore proteomics panel were quantified. Protein levels and preoperative ECGs were compared between patients developing JET/AJR and controls, with predictive performance of protein levels assessed via receiver operating characteristic curves.\n                  \n                  \n                    RESULTS:\n                    \n                      Seven patients developed JET/AJR and 30 were used as controls. A predictive panel of 4 proteins (CASQ2 [calsequestrin-2], PMCA3 [plasma membrane calcium-transporting ATPase 3], FGF12 [fibroblast growth factor 12], and FGF19 [fibroblast growth factor 19]) demonstrated good discrimination for JET/AJR susceptibility (area under the curve, 0.89). Patients with this high-risk biomarker profile exhibited distinct preoperative ECG differences, notably inverted T-waves in lead V1 (lower signed peak amplitude,\n                      P\n                      =0.017) and higher amplitude T-waves with increased kurtosis in V5.\n                    \n                  \n                  \n                    CONCLUSIONS:\n                    In our pilot study preoperative serum levels of specific calcium-handling proteins identified infants at high risk for postoperative JET/AJR following Tetralogy of Fallot repair. Associated preoperative ECG correlates offer a potential readily available, noninvasive screening tool to guide personalized perioperative management."
+  },
+  {
     "title": "Closed Loop Stimulation Is Independently Associated with a Lower Heart Rate Score in a Real-World Dual-Chamber Pacemaker Population",
     "link": "https://www.sciencedirect.com/science/article/pii/S2666501826006914?dgcid=rss_sd_all",
     "doi": null,
@@ -6032,157 +6186,6 @@
     "tags": [
       "AFib",
       "AI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Can a Wrist-Worn Stimulator Improve the Results of an AF Ablation?",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126028766?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 17, 2026",
-    "date_ts": 1792202109.823731,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "First use of empagliflozin to treat a patient with congenital long QT syndrome type III.",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126028687?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 17, 2026",
-    "date_ts": 1792202109.823546,
-    "tags": [
-      "Genetics"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Cellular consequences of non-ablative radiotherapy, a novel approach to ventricular tachycardias",
-    "link": "https://doi.org/10.1093/europace/euag282",
-    "doi": "10.1093/europace/euag282",
-    "journal": "EP Europace",
-    "date": "Oct 17, 2026",
-    "date_ts": 1792195200.0,
-    "tags": [
-      "VT"
-    ],
-    "hot": false,
-    "abstract": "Abstract\n                  \n                    Background and aims\n                    Radiotherapy (RT) with a single application of ionizing radiation (STAR) has been suggested as a non-invasive alternative to radiofrequency in ablating ventricular tachycardia (VT). Emerging data reveal that STAR may suppress VT without substrate destruction, by enhancing impulse conduction instead, through increased expression of NaV1.5 channels and connexin 43. The study aims to investigate electrophysiology and intracellular Ca2+ dynamics in cardiomyocytes (CMs) from mice subjected to in-vivo RT. The emerging data led us to evaluate biochemical changes potentially linking electrophysiological response to ionizing irradiation.\n                  \n                  \n                    Methods\n                    CMs isolated 2 weeks after RT with low-dose (15\u2005Gy) or high-dose (25\u2005Gy) were compared to those of sham-treated mice (CTRL). We evaluated: i) the properties of the transient (INaT) and sustained (INasus) components of INa; ii) AP parameters, including the prevalence of Early After-Depolarizations (EADs); iii) intracellular Ca2+ dynamics; iv) CaMKII phosphorylation and v) ROS content.\n                  \n                  \n                    Results\n                    25\u2005Gy RT i) increased INaT and, to a larger extent, INasus (increased INasus/INaT ratio); ii) increased AP amplitude, +dV/dtMAX and duration (APD) and facilitated EADs; iii) depressed intracellular Ca2+ dynamics. 15\u2005Gy RT had similar but smaller effects (dose-dependency). 25\u2005Gy RT reduced CaMKII phosphorylation but increased cell ROS content, thus providing a mechanism for the late component of INa (INaL) enhancement.\n                  \n                  \n                    Conclusions\n                    The results support the view that STAR may supress VT by increasing conduction velocity, with APD prolongation providing an additional mechanism. On the other hand, INasus enhancement and Ca2+ handling depression may impair electrical stability and contractility in the irradiated region."
-  },
-  {
-    "title": "Coexistance of Carotid Sinus Hypersensitivity and Orthostatic Hypotension in Patients with Unexplained Syncope",
-    "link": "https://doi.org/10.1093/europace/euag295",
-    "doi": "10.1093/europace/euag295",
-    "journal": "EP Europace",
-    "date": "Oct 16, 2026",
-    "date_ts": 1792108800.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false,
-    "abstract": "Abstract\n                  \n                    Background\n                    Carotid sinus hypersensitivity (CSH) and orthostatic hypotension (OH) are established causes of syncope but are often considered separate entities. However, evidence suggests that CSH and OH may coexist and jointly contribute to syncope. This study investigates the relationship between CSH and OH in patients with unexplained syncope.\n                  \n                  \n                    Methods\n                    A total of 1,908 patients aged \u226540 years (age, 63.7\u2009\u00b1\u200913.0 years; men, 45.3%) with unexplained syncope underwent carotid sinus massage (CSM) and head-up tilt testing (HUT). Occurrence of CSH in classical and delayed OH, including asystolic CSM responses was analysed.\n                  \n                  \n                    Results\n                    Six-hundred-and-eighteen patients (32.4%, 68.9\u2009\u00b1\u200911.3 years) had OH, while CSH was present in 320 patients (16.8%, 72.2\u2009\u00b1\u20099.9 years), and was more common in patients with OH than without OH (24.1% vs. 13.3%, p\u2009&amp;lt;\u20090.001). Among patients with CSH, 46.6% also had OH. CSH occurred equally in both classical OH (62/275, 22.5%) and delayed OH (87/345, 25.2%). Among OH patients, CSH was associated with older age, male sex, lower supine diastolic blood pressure, hypertension, and syncope-related hospital admission. An asystolic CSM response was observed more often in OH patients (n\u2009=\u200942; 6.8%) compared with non-OH patients (n\u2009=\u200944, 3.4%, p\u2009&amp;lt;\u20090.001) and was associated with older age and lower resting heart rate.\n                  \n                  \n                    Conclusions\n                    CSH and OH frequently coexist in adults over 40 years evaluated for syncope. CSM may reveal a clinically relevant cardioinhibitory reflex in a subgroup of OH patients, supporting comprehensive cardiovascular autonomic testing in unexplained syncope."
-  },
-  {
-    "title": "Safety and Outcomes of Percutaneous Vegetation Aspiration During Transvenous Lead Extraction: A Multicenter Experience",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1111/jce.70530?af=R",
-    "doi": "10.1111/jce.70530",
-    "journal": "J Cardiovasc EP",
-    "date": "Oct 15, 2026",
-    "date_ts": 1792071148.0,
-    "tags": [
-      "Devices"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Background\n                    Transvenous lead extraction (TLE) for cardiac implantable electronic device infection has high procedural success, but with a 1\u2010year mortality approaching 25%. Potential mechanisms include septic embolization and persistent infected lead casts or \u201cghosts.\u201d Percutaneous mechanical aspiration of lead\u2010related vegetations during TLE is a potential strategy to reduce vegetation burden, but safety and outcomes data are limited.\n                  \n                  \n                    Objectives\n                    To describe a multicenter experience utilizing percutaneous vegetation aspiration during TLE, including vegetation characteristics, procedural techniques, complications, and outcomes.\n                  \n                  \n                    Methods\n                    A retrospective multicenter registry included patients undergoing aspiration of lead\u2010related masses at the time of TLE between 2016 and 2024 across six institutions. Clinical, microbiologic, and procedural data were collected. Vegetation size and outcomes were assessed using transesophageal or intracardiac echocardiography.\n                  \n                  \n                    Results\n                    Fifty\u2010three patients (62\u2009\u00b1\u200914 years, 28% female) underwent aspiration of 63 vegetations during extraction of 114 leads (mean dwell time 9.0\u2009\u00b1\u20098.2 years). Indications included bacteremia in 44 (83%), fungemia in 4 (8%), fever of unknown origin in 1 (2%), and aseptic thrombus debulking in 4 (8%). Mean vegetation size was 2.8\u2009\u00b1\u20091.8\u2009cm. Aspiration devices included Penumbra Indigo (34%), Inari FlowTriever (30%), and AngioVac (36%). Complete aspiration occurred in 40 patients (75%). TLE achieved complete success in 49 (92%) and clinical success in 52 (98%). Major complications related to aspiration occurred in 2 patients (4%). After a median follow\u2010up of 139 days, 10 patients (19%) died.\n                  \n                  \n                    Conclusions\n                    Percutaneous vegetation aspiration during TLE appears feasible and generally safe. However, mortality following extraction for device\u2010related infection remains substantial, and the impact of adjunctive aspiration on outcomes requires further study."
-  },
-  {
-    "title": "Open\u2010Irrigated Versus Non\u2010Irrigated Catheters in SVT Ablation: Substrate\u2010Specific Outcomes in AVRT and AVNRT",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1111/pace.70471?af=R",
-    "doi": "10.1111/pace.70471",
-    "journal": "PACE",
-    "date": "Oct 15, 2026",
-    "date_ts": 1792046665.0,
-    "tags": [
-      "VT",
-      "SVT"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Background\n                    Open\u2010irrigated catheters (OIC) provide improved cooling, deeper lesion formation, and enhanced safety during radiofrequency catheter ablation (RFCA). However, comparative evidence regarding substrate\u2010specific outcomes with OIC versus non\u2010irrigated catheters (NIC) for supraventricular tachycardia (SVT) remains limited. This study compared acute ablation success (AAS) and recurrence after first\u2010time RFCA using OIC versus NIC, with particular emphasis on differential outcomes in atrioventricular re\u2010entrant tachycardia (AVRT) and atrioventricular re\u2010entrant tachycardia (AVNRT).\n                  \n                  \n                    Methods\n                    A retrospective cohort of consecutive patients undergoing first\u2010time RFCA for AVNRT or AVRT between 2017 and 2023 was analyzed. Patients were categorized by catheter type (OIC vs. NIC). Primary outcomes were AAS and SVT recurrence during 24\u2010month follow\u2010up. Multivariate logistic regression and Cox proportional hazards models were used for adjusted analyses. Subgroup analyses were performed for AVNRT and AVRT.\n                  \n                  \n                    Results\n                    \n                      Among 302 procedures, OIC were used in 113 (37.4%). Overall AAS was achieved in 85.4% of cases (92.0% OIC vs. 81.5% NIC;\n                      p\n                      = 0.012). Recurrence occurred in 17.9% (7.1% OIC vs. 24.3% NIC;\n                      p\n                      &lt; 0.001). In multivariable analyses, OIC use was independently associated with higher AAS (adjusted RR 1.12; 95% CI 1.05\u20131.20;\n                      p\n                      = 0.001) and lower recurrence (adjusted HR 0.24; 95% CI 0.12\u20130.52;\n                      p\n                      &lt; 0.001). In the AVRT subgroup, OIC use was associated with higher AAS (89.9%\u00a0vs. 76.6%;\n                      p\n                      = 0.014) and lower recurrence (adjusted HR 0.25; 95% CI 0.11\u20130.57;\n                      p\n                      &lt; 0.001), whereas no significant differences were observed in AVNRT.\n                    \n                  \n                  \n                    Conclusions\n                    In this cohort, OIC use was associated with higher AAS and lower recurrence, with the favorable association primarily observed in AVRT rather than AVNRT. These findings support further evaluation of substrate\u2010specific catheter selection, particularly for accessory pathway ablation."
-  },
-  {
-    "title": "Pulsed Field Versus Radiofrequency Ablation of Atrial Fibrillation: Esophageal Lesions and Suspected Gastroparesis",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1111/pace.70472?af=R",
-    "doi": "10.1111/pace.70472",
-    "journal": "PACE",
-    "date": "Oct 15, 2026",
-    "date_ts": 1792038344.0,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Background\n                    Esophageal mucosal injury and gastroparesis are clinically important complications of radiofrequency ablation (RFA) of atrial fibrillation (AF). Pulsed\u2010field ablation (PFA) is a non\u2010thermal modality that may spare these complications due to its myocardial tissue selectivity.\n                  \n                  \n                    Objectives\n                    We aimed to compare the incidence of endoscopically detected esophageal lesions (EDELs) and suspected gastroparesis between RFA and PFA as the primary endpoints. Secondary endpoints included perioperative complications, procedural parameters, and 365\u2010day clinical outcomes.\n                  \n                  \n                    Methods\n                    Between July 2023 and July 2025, patients undergoing a first\u2010time AF ablation with RFA or PFA were enrolled. RFA was performed using either a QDOT MICRO catheter (Biosense Webster, Inc., Irvine, CA, USA) or a TactiFlex Ablation Catheter, Sensor Enabled (Abbott, Abbott Park, IL, USA), while PFA was performed using the FARAPULSE system or the PulseSelect system. All patients underwent upper gastrointestinal endoscopy on the day after ablation. An EDEL was defined as esophageal erythema, erosion, ulcer, or atrio\u2010esophageal fistula. Suspected gastroparesis was defined as gastric food residue after &gt; 12 h of overnight fasting. Clinical follow\u2010up was performed with 12\u2010lead or Holter electrocardiography.\n                  \n                  \n                    Results\n                    \n                      A total of 84 patients were included (RFA:\n                      n\n                      = 43; PFA:\n                      n\n                      = 41). Esophageal erosion was observed in 2 patients in the RFA group (4.7%) and in none in the PFA group (\n                      p\n                      = 0.49). Suspected gastroparesis occurred in 15 patients treated with RFA (34.9%) and in none treated with PFA (\n                      P\n                      &lt;0.001). All patients were asymptomatic during endoscopy. No other procedural complications were observed in either group. The total procedure time was significantly shorter with PFA (158.5 \u00b1 40.8\u00a0vs. 193.8 \u00b1 38.3\u00a0min,\n                      p\n                      &lt; 0.001), while the fluoroscopy time was longer. At 365 days, atrial arrhythmia recurrence rates were comparable between the two groups (\n                      p\n                      = 0.47).\n                    \n                  \n                  \n                    Conclusions\n                    In this single\u2010center cohort, PFA was associated with a significantly lower incidence of suspected gastroparesis than RFA, and no EDELs were observed in the PFA group. PFA may reduce gastrointestinal injury associated with AF ablation. Further studies are needed to confirm these findings and clarify their clinical significance."
-  },
-  {
-    "title": "Remifentanil-Based Conscious Sedation for Pulsed Field Ablation of Atrial Fibrillation",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826006008?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm O2",
-    "date": "Oct 15, 2026",
-    "date_ts": 1792030215.649913,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Procedural Time Predictability with Pulsed Field Ablation Compared with Thermal Ablation: Real-World Evidence in Paroxysmal and Persistent Atrial Fibrillation.",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826005945?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm O2",
-    "date": "Oct 15, 2026",
-    "date_ts": 1792030215.649867,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Combined Cardiac and Autonomic remodeling facilitates Torsade de Pointes arrhythmias in anesthetized, chronic AV-block dogs",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826005994?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm O2",
-    "date": "Oct 15, 2026",
-    "date_ts": 1792030215.64966,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Leadless Pacemakers After Transcatheter Aortic Valve Replacement: A Meta\u2010analysis With Time\u2010to\u2010Event Analysis",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1111/pace.70468?af=R",
-    "doi": "10.1111/pace.70468",
-    "journal": "PACE",
-    "date": "Oct 14, 2026",
-    "date_ts": 1791992193.0,
-    "tags": [
-      "Devices"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Background\n                    Permanent pacemaker implantation is a common complication after transcatheter aortic valve replacement (TAVR). Leadless pacemakers (LPs) may reduce lead\u2010 and pocket\u2010related complications, but their clinical outcomes after TAVR remain uncertain. This systematic review and meta\u2010analysis evaluated the safety and effectiveness of LPs compared with transvenous pacemakers (TVPs).\n                  \n                  \n                    Methods\n                    PubMed, Scopus, and ScienceDirect were searched from inception to June 10, 2026. Randomized and observational studies were included. Random\u2010effects meta\u2010analyses pooled proportions, risk ratios (RRs), and mean differences (MDs). Reconstructed Kaplan\u2013Meier data were used to estimate hazard ratios (HRs).\n                  \n                  \n                    Results\n                    Ten studies involving 10,809 patients (1030 LP and 9779 TVP recipients) were included. The pooled procedural success rate of LP implantation was 98% (95% CI 95%\u201399%). Implantation success was comparable between LP and TVP (RR 1.00, 95% CI 0.98\u20131.02). Sensitivity analysis demonstrated a shorter hospital stay with LP (MD \u22121.37 days, 95% CI \u22122.33 to \u22120.41) and a lower risk of heart failure hospitalization (RR 0.37, 95% CI 0.14\u20130.96). Overall survival did not differ between groups (HR 1.05, 95% CI 0.44\u20131.23), although reconstructed survival curves showed late separation favoring LP. Device\u2010related and vascular complications were comparable between LP and TVP.\n                  \n                  \n                    Conclusions\n                    LP implantation after TAVR demonstrates excellent procedural success and clinical outcomes comparable to TVPs. LPs may reduce hospital stay and heart failure hospitalization, supporting their use as an alternative pacing strategy in appropriately selected patients."
-  },
-  {
-    "title": "Issue Information",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1111/jce.70533?af=R",
-    "doi": "10.1111/jce.70533",
-    "journal": "J Cardiovasc EP",
-    "date": "Oct 14, 2026",
-    "date_ts": 1791949258.0,
-    "tags": [
-      "Other"
     ],
     "hot": false
   }
