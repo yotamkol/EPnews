@@ -1,5 +1,79 @@
 [
   {
+    "title": "Avoiding the second encounter: interpreting the safety advantage of concomitant ablation and left atrial appendage occlusion",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126030365?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm",
+    "date": "Dec 05, 2026",
+    "date_ts": 1796446753.371022,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false
+  },
+  {
+    "title": "In Vivo Lesion Formation With a Next-Generation Variable-Loop Pulsed Field Ablation System: Effects of Tissue Contact and Repeat Dosing",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126030298?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm",
+    "date": "Dec 05, 2026",
+    "date_ts": 1796446753.370992,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Evaluating Structural and Functional Implications of RFA Scar Homogenization Treatment in a Swine Model of Ischemic Ventricular Tachycardia (VT) Using Native T1-weighted (NT1) and Late Gadolinium Enhancement (LGE) MRI",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126030353?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm",
+    "date": "Dec 05, 2026",
+    "date_ts": 1796446753.370958,
+    "tags": [
+      "VT",
+      "Imaging"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Interpatient Variability of Cardiac Conduction System Anatomy and Cardiac Orientation: A Computed Tomography Mapping Study of 1,323 Patients",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126030286?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm",
+    "date": "Dec 05, 2026",
+    "date_ts": 1796446753.370922,
+    "tags": [
+      "Imaging"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Fatal Adverse Events and Arrhythmia-Related Deaths Following Pulsed Field Ablation Compared to Thermal Ablation for Atrial Fibrillation: Insights from the TiFFANY Study",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126030316?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm",
+    "date": "Dec 05, 2026",
+    "date_ts": 1796446753.370883,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Benchmarking Ventricular Fibrillation Detection Across Implantable Cardioverter Defibrillators Using Human Signal Injection",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126030328?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm",
+    "date": "Dec 05, 2026",
+    "date_ts": 1796446753.370686,
+    "tags": [
+      "VT",
+      "Devices"
+    ],
+    "hot": false
+  },
+  {
     "title": "Goodness, Gracious, Great Balls of Fire: CIEDs and Lattice-Tip Catheters in the Ventricle",
     "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26010455?dgcid=rss_sd_all",
     "doi": null,
@@ -6112,80 +6186,6 @@
     "date_ts": 1792202110.049502,
     "tags": [
       "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Durability and Safety of Superior Vena Cava Isolation With a Lattice-Tip Pulsed Field Ablation Catheter: Focal Versus Circumferential Lesion Sets",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26008686?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Clinical EP",
-    "date": "Oct 17, 2026",
-    "date_ts": 1792202110.049462,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Arrhythmic Risk in Titin Cardiomyopathy: More Than a Question of Phenotype",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26008716?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Clinical EP",
-    "date": "Oct 17, 2026",
-    "date_ts": 1792202110.049428,
-    "tags": [
-      "Genetics"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Ventricular Tachycardia Ablation in Nonischemic Cardiomyopathy: The Importance of Ring-Like Scar Architecture",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26008480?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Clinical EP",
-    "date": "Oct 17, 2026",
-    "date_ts": 1792202110.049391,
-    "tags": [
-      "VT",
-      "Genetics"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Silencing the Storm Lazarus, Come Forth! We Found the Purkinje Potentials",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26008741?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Clinical EP",
-    "date": "Oct 17, 2026",
-    "date_ts": 1792202110.049354,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Targeting Transmural Substrate: Noninvasive Radioablation for Refractory Chagasic VT",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26008595?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Clinical EP",
-    "date": "Oct 17, 2026",
-    "date_ts": 1792202110.049311,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Machine Learning Integration of Ablation Quality Metrics for Predicting Atrial Fibrillation Recurrence: A Multicenter Study",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26008649?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Clinical EP",
-    "date": "Oct 17, 2026",
-    "date_ts": 1792202110.04924,
-    "tags": [
-      "AFib",
-      "AI"
     ],
     "hot": false
   }
