@@ -1,5 +1,66 @@
 [
   {
+    "title": "One arrest, two substrates: sudden cardiac arrest in an adolescent with Wolff-Parkinson-White syndrome and RBM20 p.Arg636Ser",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826006938?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm O2",
+    "date": "Dec 06, 2026",
+    "date_ts": 1796532007.850451,
+    "tags": [
+      "SCD",
+      "SVT"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Testosterone Attenuates Neural and Electrophysiological Remodeling in Heart Failure with Preserved Ejection Fraction",
+    "link": "https://www.sciencedirect.com/science/article/pii/S154752712603033X?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm",
+    "date": "Dec 06, 2026",
+    "date_ts": 1796532007.775352,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Association of MAFLD and MASLD with Bradyarrhythmia: a prospective cohort study",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126030341?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm",
+    "date": "Dec 06, 2026",
+    "date_ts": 1796532007.775321,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "A Pulsed Field Ablation Safety Signal?",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126030407?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm",
+    "date": "Dec 06, 2026",
+    "date_ts": 1796532007.775291,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Hunting for a Type 1 Brugada ECG after a positive drug challenge: How far should we go?",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126030730?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm",
+    "date": "Dec 06, 2026",
+    "date_ts": 1796532007.775134,
+    "tags": [
+      "Genetics"
+    ],
+    "hot": false
+  },
+  {
     "title": "Avoiding the second encounter: interpreting the safety advantage of concomitant ablation and left atrial appendage occlusion",
     "link": "https://www.sciencedirect.com/science/article/pii/S1547527126030365?dgcid=rss_sd_all",
     "doi": null,
@@ -72,6 +133,32 @@
       "Devices"
     ],
     "hot": false
+  },
+  {
+    "title": "Age-Specific Outcomes of Edoxaban Monotherapy Versus Dual Antithrombotic Therapy in Patients with Atrial Fibrillation and Stable Coronary Artery Disease: A Secondary Analysis of the EPIC-CAD Randomized Controlled Trial",
+    "link": "https://doi.org/10.1093/europace/euag332",
+    "doi": "10.1093/europace/euag332",
+    "journal": "EP Europace",
+    "date": "Dec 05, 2026",
+    "date_ts": 1796428800.0,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false,
+    "abstract": "Abstract\n                  \n                    Aims\n                    Selecting an appropriate antithrombotic regimen for older patients with atrial fibrillation (AF) and coronary artery disease (CAD) is challenging owing to an increased risk of bleeding. To assess age-related differences in clinical outcomes between edoxaban monotherapy and dual antithrombotic therapy in patients with AF and stable CAD.\n                  \n                  \n                    Methods and Results\n                    This secondary analysis of the EPIC-CAD randomized clinical trial compared edoxaban monotherapy with dual antithrombotic therapy in patients with AF and stable CAD according to age category. The trial was conducted at 18 centers across South Korea between May 2019 and September 2022. Participants were stratified by age (&amp;lt; 65 years, 65\u201374 years, and \u2265 75 years), and outcomes were evaluated within each age group. Standard-dose edoxaban monotherapy (60 mg once daily or 30 mg with dose-reduction criteria) vs dual antithrombotic therapy (standard-dose edoxaban plus a single antiplatelet agent, either aspirin or a P2Y12 inhibitor). The primary outcome was net adverse clinical events, defined as a composite of all-cause death, myocardial infarction, stroke, systemic embolism, unplanned urgent revascularization, and major or clinically relevant nonmajor bleeding at 12 months. A total of 1,040 patients (mean [SD] age, 72.1 [8.2] years; 238 women [22.9%]; mean CHA\u2082DS\u2082-VASc score, 4.3) were included. The risk of the primary outcome with edoxaban monotherapy compared with dual therapy was lower across all age subgroups, with a trend toward greater risk reduction in older patients: adjusted hazard ratio (aHR), 0.79 (95% confidence interval [CI], 0.31\u20132.00) for patients younger than 65 years, 0.51 (95% CI, 0.29\u20130.90) among those aged 65\u00ad\u00ad to 74 years, and 0.30 (95% CI, 0.16\u20130.57) among those aged 75 years or older (P for interaction = .21). This association was primarily driven by lower bleeding rates with increasing age, whereas ischemic event rates were similar between treatment groups across age strata.\n                  \n                  \n                    Conclusions\n                    Among patients with AF and stable CAD, edoxaban monotherapy was associated with a lower risk of net adverse clinical events than dual antithrombotic therapy regardless of age. These findings underscore the importance of age-specific risk\u2013benefit considerations when selecting optimal antithrombotic strategies in elderly patients."
+  },
+  {
+    "title": "Diagnosis-to-Ablation Time and Outcomes After Atrial Fibrillation Ablation: A Systematic Review and Meta-Analysis",
+    "link": "https://doi.org/10.1093/europace/euag316",
+    "doi": "10.1093/europace/euag316",
+    "journal": "EP Europace",
+    "date": "Dec 05, 2026",
+    "date_ts": 1796428800.0,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false,
+    "abstract": "Abstract\n                  \n                    Background and Aims\n                    Diagnosis-to-ablation time (DAT) may influence outcomes after catheter ablation for atrial fibrillation (AF), but relevant thresholds and effects across clinical endpoints remain uncertain.\n                  \n                  \n                    Methods\n                    Major databases were systematically searched through February 10, 2026, for studies of adults undergoing first AF catheter ablation reporting outcomes by DAT categories. The primary outcome was AF or atrial tachyarrhythmia (ATA) recurrence after the blanking period. Secondary outcomes included all-cause mortality, cardiovascular mortality, stroke, heart failure hospitalization, cardiovascular hospitalization, and all-cause hospitalization. Hazard ratios and odds ratios for longer versus shorter DAT were pooled using inverse variance methods.\n                  \n                  \n                    Results\n                    Forty-one studies including 78,880 patients were analyzed. Longer DAT groups had greater AF burden and duration. Longer DAT was associated with higher AF/ATA recurrence across all thresholds: beyond 6 months vs within 6 months (HR 1.63, 95% CI 1.22\u20132.17), beyond 1 year vs within 1 year (HR 1.46, 95% CI 1.33\u20131.61; OR 1.76, 95% CI 1.54\u20132.02), beyond 2 years vs within 2 years (HR 1.38, 95% CI 1.14\u20131.67), beyond 3 years vs within 1 year (HR 1.38, 95% CI 1.29\u20131.49; OR 1.68, 95% CI 1.37\u20132.07), and beyond 5 years vs within 1 year (HR 1.38, 95% CI 1.24\u20131.55). Longer DAT was associated with increased all-cause mortality, stroke, heart failure hospitalization, and cardiovascular hospitalization.\n                  \n                  \n                    Conclusion\n                    Longer DAT is associated with higher risks of arrhythmia recurrence, heart failure hospitalization, stroke, and all-cause mortality. These findings support timely consideration of ablation, while further evidence is needed to define the optimal DAT threshold."
   },
   {
     "title": "Goodness, Gracious, Great Balls of Fire: CIEDs and Lattice-Tip Catheters in the Ventricle",
@@ -487,6 +574,42 @@
     ],
     "hot": false,
     "abstract": "ABSTRACT\n                  \n                    Background\n                    Pulsed field ablation (PFA) has emerged as a promising therapeutic modality for atrial fibrillation (AF) ablation, owing to its favorable safety profile and inherent tissue selectivity. Nevertheless, the cough reflex\u2014a phenomenon rarely encountered during conventional thermal ablation\u2014has been increasingly recognized as a distinctive procedural occurrence in the context of PFA. The incidence, underlying determinants, and device\u2010specific variability of this response remain insufficiently characterized in the existing literature.\n                  \n                  \n                    Methods\n                    \n                      A total of 105 consecutive patients undergoing pulmonary vein isolation were enrolled across three PFA systems (FARAPULSE,\n                      n\n                      \u2009=\u200930; PulseSelect,\n                      n\n                      \u2009=\u200950; VARIPULSE,\n                      n\n                      \u2009=\u200925). All procedures were performed under deep sedation utilizing propofol, with flunitrazepam administered as clinically indicated. The cough reflex was systematically graded using a 3\u2010point scale (0\u2009=\u2009absence of cough, 1\u2009=\u2009mild cough without appreciable body movement, 2\u2009=\u2009strong cough with significant body movement). Clinical characteristics, procedural parameters, and outcomes were subsequently compared across groups.\n                    \n                  \n                  \n                    Results\n                    \n                      PulseSelect was significantly associated with a more pronounced cough reflex relative to FARAPULSE (\n                      p\n                      \u2009=\u20090.006), with mean cough scores of 1.0 and 0.6, respectively. The incidence of strong cough was 64% with PulseSelect, 33% with FARAPULSE, and 44% with VARIPULSE. Severe coughing was significantly associated with male sex (94% vs. 63%,\n                      p\n                      \u2009&lt;\u20090.001), younger age (58\u2009\u00b1\u200912 vs. 66\u2009\u00b1\u20099.5 years,\n                      p\n                      \u2009&lt;\u20090.001), and elevated body mass index (25\u2009\u00b1\u20093.5 vs. 23\u2009\u00b1\u20093.4\u2009kg/m\n                      2\n                      ,\n                      p\n                      \u2009=\u20090.005). No significant association was identified between severe coughing and AF recurrence or total procedural duration. The incidence of asymptomatic cerebral infarction did not differ significantly among the three groups.\n                    \n                  \n                  \n                    Conclusions\n                    The cough reflex observed during PFA is most pronounced in patients treated with PulseSelect. Patient\u2010specific characteristics, including male sex, younger age, and elevated body mass index, were found to be significantly associated with severe coughing. These findings may provide valuable guidance for device selection and the optimization of sedation strategies aimed at enhancing procedural stability."
+  },
+  {
+    "title": "Limitations on cardiac contractility assessment using a right atrial lead-embedded accelerometer in patients with atrial dysfunction.",
+    "link": "https://doi.org/10.1016/j.hrcr.2026.11.034",
+    "doi": "10.1016/j.hrcr.2026.11.034",
+    "journal": "Heart Rhythm Case Rep",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Hiking gear: a new source of concern for CIED patients?",
+    "link": "https://doi.org/10.1016/j.hrcr.2026.11.033",
+    "doi": "10.1016/j.hrcr.2026.11.033",
+    "journal": "Heart Rhythm Case Rep",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Cathodal Unipolar Ring Pacing Unmasks Sequential Right- and Left-Sided Activation Contributions During Left Bundle Branch Area Pacing",
+    "link": "https://doi.org/10.1016/j.hrcr.2026.11.035",
+    "doi": "10.1016/j.hrcr.2026.11.035",
+    "journal": "Heart Rhythm Case Rep",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
   },
   {
     "title": "Helping each other: drugs, devices, and interventions act synergistically for the treatment of heart failure with or without arrhythmias or valvular heart disease",
@@ -6064,128 +6187,6 @@
     "date_ts": 1792288463.190812,
     "tags": [
       "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Association of Air Pollution Exposure and Risk of Incident Atrial Fibrillation: The Multi-Ethnic Study of Atherosclerosis",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126028742?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 18, 2026",
-    "date_ts": 1792288463.190779,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Practical Approaches to Coronary Venous Ethanol Ablation for Refractory Ventricular Arrhythmias: Technique Selection and Clinical Outcomes",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126028730?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 18, 2026",
-    "date_ts": 1792288463.190744,
-    "tags": [
-      "VT"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Latent class analysis-derived patterns of comorbidities in patients with atrial fibrillation, adherence to integrated care and impact on long-term outcomes: an analysis from a prospective cohort",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126028729?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 18, 2026",
-    "date_ts": 1792288463.190707,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Myocardial Fibrosis as an Arrhythmogenic Substrate: Integrating Genetics, Imaging and Invasive Electrophysiology for Sudden Death Risk Stratification",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126028717?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 18, 2026",
-    "date_ts": 1792288463.190543,
-    "tags": [
-      "SCD",
-      "Genetics"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Left Bundle Branch Pacing or Left Bundle Branch Area Pacing: Is It Time to Abandon the \u201cArea\u201d?",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26008662?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Clinical EP",
-    "date": "Oct 17, 2026",
-    "date_ts": 1792202110.04967,
-    "tags": [
-      "Devices"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Electrophysiological Manifestations of Suspected Bachmann's Bundle Infarction Due to Occlusion of the Right Sinus Node Artery",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26008558?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Clinical EP",
-    "date": "Oct 17, 2026",
-    "date_ts": 1792202110.049635,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Psychosocial Vulnerability and Immediate Emotional Triggers Preceding Sudden Cardiac Arrest",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26008674?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Clinical EP",
-    "date": "Oct 17, 2026",
-    "date_ts": 1792202110.049601,
-    "tags": [
-      "SCD"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Computed Tomography to Assist in Evaluation of Retrievability of Leadless Pacemakers: To the Moon and Back",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X2600873X?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Clinical EP",
-    "date": "Oct 17, 2026",
-    "date_ts": 1792202110.049566,
-    "tags": [
-      "Devices",
-      "Imaging"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Oscillatory Epicardial Delayed Potentials and Associated Unipolar Voltage Gradients in Brugada Syndrome",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26008753?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Clinical EP",
-    "date": "Oct 17, 2026",
-    "date_ts": 1792202110.049532,
-    "tags": [
-      "Genetics"
-    ],
-    "hot": false
-  },
-  {
-    "title": "A Thousand Lesions Before We Understood",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26008728?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Clinical EP",
-    "date": "Oct 17, 2026",
-    "date_ts": 1792202110.049502,
-    "tags": [
-      "Other"
     ],
     "hot": false
   }
