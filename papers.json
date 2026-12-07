@@ -1,5 +1,29 @@
 [
   {
+    "title": "Preprocedural MRI- and CT-Guided Ablation for Scar-Related Ventricular Tachycardia in Patients With Structural Heart Disease: A Systematic Review and Bayesian Network Meta-Analysis",
+    "link": "https://www.sciencedirect.com/science/article/pii/S266650182600694X?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm O2",
+    "date": "Dec 07, 2026",
+    "date_ts": 1796619484.310465,
+    "tags": [
+      "VT"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Intercaval Bundle-Related Epicardial Interatrial Connections: An Overlooked Substrate for Interatrial Conduction",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126030729?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm",
+    "date": "Dec 07, 2026",
+    "date_ts": 1796619484.232039,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
     "title": "One arrest, two substrates: sudden cardiac arrest in an adolescent with Wolff-Parkinson-White syndrome and RBM20 p.Arg636Ser",
     "link": "https://www.sciencedirect.com/science/article/pii/S2666501826006938?dgcid=rss_sd_all",
     "doi": null,
@@ -57,6 +81,43 @@
     "date_ts": 1796532007.775134,
     "tags": [
       "Genetics"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Electrogram characteristics associated with acute ablation response in unmappable Fontan-related atrial tachycardia",
+    "link": "https://doi.org/10.1093/europace/euag353",
+    "doi": "10.1093/europace/euag353",
+    "journal": "EP Europace",
+    "date": "Dec 06, 2026",
+    "date_ts": 1796515200.0,
+    "tags": [
+      "AFib",
+      "SVT"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Left ventricular lateral wall delay can be assessed non-invasively from surface electrocardiogram leads V6\u2013V8 in cardiac resynchronization therapy candidates",
+    "link": "https://doi.org/10.1093/europace/euag351",
+    "doi": "10.1093/europace/euag351",
+    "journal": "EP Europace",
+    "date": "Dec 06, 2026",
+    "date_ts": 1796515200.0,
+    "tags": [
+      "Devices"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Persistent sex differences in catheter ablation use among patients with atrial fibrillation",
+    "link": "https://doi.org/10.1093/europace/euag352",
+    "doi": "10.1093/europace/euag352",
+    "journal": "EP Europace",
+    "date": "Dec 06, 2026",
+    "date_ts": 1796515200.0,
+    "tags": [
+      "AFib"
     ],
     "hot": false
   },
@@ -6127,66 +6188,6 @@
     "date_ts": 1792463181.716325,
     "tags": [
       "Devices"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Corrigendum to \u201cDesign and rationale of pulsed field ablation for postinfarction ventricular tachycardia: The ASCEND-VT pilot study\u201d, <em>Heart Rhythm O</em><sup><em>2</em></sup>, Volume 7, Issue 8 (2026) p1564-1572",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826005933?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm O2",
-    "date": "Oct 18, 2026",
-    "date_ts": 1792288463.276415,
-    "tags": [
-      "VT"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Steatotic liver disease phenotypes and stroke risk in patients with atrial fibrillation: A nationwide population-based cohort study",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126028778?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 18, 2026",
-    "date_ts": 1792288463.190895,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Unipolar Electrograms at the Pulmonary Vein Antrum: Spatial and Directional Heterogeneity with Distinct Postablation Morphologies",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126028808?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 18, 2026",
-    "date_ts": 1792288463.190866,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Evolution of Tined Leadless Pacemaker Implantation: Patient Selection, Implant Volume, Center Characteristics, and Safety Trends",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126028754?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 18, 2026",
-    "date_ts": 1792288463.190839,
-    "tags": [
-      "Devices"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Stroke Risk-Based Anticoagulation After Atrial Fibrillation Ablation: ALONE-AF Post-Hoc Analysis",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126028705?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 18, 2026",
-    "date_ts": 1792288463.190812,
-    "tags": [
-      "AFib"
     ],
     "hot": false
   }
