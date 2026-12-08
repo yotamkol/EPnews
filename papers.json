@@ -1,5 +1,17 @@
 [
   {
+    "title": "Symptoms Preceding Sudden Cardiac Arrest: A Mixed-Methods Study of Survivors After Hospital Discharge",
+    "link": "https://doi.org/10.1161/circulationaha.126.081389",
+    "doi": "10.1161/circulationaha.126.081389",
+    "journal": "Circulation",
+    "date": "Dec 08, 2026",
+    "date_ts": 1796688000.0,
+    "tags": [
+      "SCD"
+    ],
+    "hot": false
+  },
+  {
     "title": "Preprocedural MRI- and CT-Guided Ablation for Scar-Related Ventricular Tachycardia in Patients With Structural Heart Disease: A Systematic Review and Bayesian Network Meta-Analysis",
     "link": "https://www.sciencedirect.com/science/article/pii/S266650182600694X?dgcid=rss_sd_all",
     "doi": null,
@@ -22,6 +34,46 @@
       "Other"
     ],
     "hot": false
+  },
+  {
+    "title": "Intra-Atrial Electrograms Depend on Catheter Design, Wave Dynamics, and Wall Thickness: A Digital Twin Study of Persistent Atrial Fibrillation",
+    "link": "https://doi.org/10.1161/circep.126.015408",
+    "doi": "10.1161/circep.126.015408",
+    "journal": "Circ: Arrhythmia & EP",
+    "date": "Dec 07, 2026",
+    "date_ts": 1796601600.0,
+    "tags": [
+      "AFib",
+      "AI"
+    ],
+    "hot": false,
+    "abstract": "BACKGROUND:\n                    Since pulmonary vein isolation is often inadequate for persistent atrial fibrillation, intra-atrial electrograms (EGMs) have been used for extra-pulmonary vein isolation substrate assessment. Although reduced bipolar voltage (BV) relates to abnormal myocardium, recent studies have suggested AF-specific BV thresholds for low voltage. Furthermore, BV recordings are influenced by not only wave dynamics but also catheter design, catheter-wall contact, and atrial wall thickness. Therefore, optimal methods for BV interpretation and thresholding remain uncertain. Following recent advancements in heart digital twins, we aimed to clarify EGM characteristics differences under various recording and substrate conditions.\n                  \n                  \n                    METHODS:\n                    Personalized digital twins were generated from 46 persistent atrial fibrillation LGE-MRIs. After virtual pulmonary vein isolation, locations attracting reentries (LRs) were identified by pacing at 40 biatrial sites, and bipolar EGMs of clinically used catheter electrode geometries were calculated. The effects of wave dynamics (sustained reentries or stable planar waves), recording location (LRs or adjacent locations), catheter design (HD-Grid, PentaRay, OCTARAY, and SmartTouch SF), catheter\u2013wall contact quality, atrial wall thickness (1.875, 2.5, or 3.125 mm target), and local fibrosis burden on bipolar EGMs were investigated.\n                  \n                  \n                    RESULTS:\n                    Among 303 identified LRs, both BV and max dV/dt differed significantly among catheter designs, with OCTARAY 3-3-3\u2013geometry consistently exhibiting the highest BVs. Compared with adjacent locations, median BVs at LRs were reduced by up to 55%. Compared with stable planar waves, sustained reentries reduced median BVs by up to 37% across catheter designs. Even slightly poor contact reduced proximal-pair BVs by up to 87%. Thin-wall digital twins exhibited significantly lower BVs during sustained reentries. Both fibrosis burden and atrial wall thickness were independently associated with BVs during reentries, whereas fibrosis burden alone remained independently associated with BVs during planar waves.\n                  \n                  \n                    CONCLUSIONS:\n                    Bipolar EGM characteristics reflect multiple electrophysiological, anatomic, and technical factors. Our findings underscore important limitations of BV-based substrate assessment and ablation targeting and may facilitate more appropriate threshold selection."
+  },
+  {
+    "title": "Thromboembolic Risk and Bleeding Outcomes After Discontinuation of Oral Anticoagulation Therapy After Catheter Ablation for Atrial Fibrillation\u2014A Systematic Review, Meta\u2010Analysis, and Meta\u2010Regression",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/jce.70578?af=R",
+    "doi": "10.1111/jce.70578",
+    "journal": "J Cardiovasc EP",
+    "date": "Dec 06, 2026",
+    "date_ts": 1796580715.0,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false,
+    "abstract": "ABSTRACT\n                  \n                    Importance\n                    The optimal anticoagulation strategy after atrial fibrillation (AF) ablation remains uncertain; prior evidence has been largely from nonrandomized studies, but newer randomized studies are emerging.\n                  \n                  \n                    Objective\n                    To compare thromboembolic (TE) and major bleeding events (MBE) after successful AF ablation among patients who discontinued oral anticoagulation (OFF\u2010OAC) vs. continued oral anticoagulation (ON\u2010OAC).\n                  \n                  \n                    Data Sources\n                    \n                      PubMed, Embase, Cochrane Library, Scopus, and Web of Science were searched from 1990 through November 2025, supplemented by\n                      ClinicalTrials.gov\n                      and WHO ICTRP.\n                    \n                  \n                  \n                    Study Selection\n                    Randomized controlled trials (RCTs) and nonrandomized studies of adults undergoing AF ablation reporting extractable OFF\u2010 vs. ON\u2010OAC outcomes beyond a\u2009\u2265\u20093\u2010month post\u2010ablation period were included. Abstracts, conference proceedings, non\u2013AF ablation studies, and studies without extractable comparative data were excluded.\n                  \n                  \n                    Data Extraction and Synthesis\n                    \n                      Data were extracted in duplicate using PRISMA guidance. Risk of bias was assessed using ROBINS\u2010I v2 and RoB 2. Outcomes were pooled as incidence rate ratios (IRRs) using inverse\u2010variance random\u2010effects meta\u2010analysis (DerSimonian\u2013Laird), with heterogeneity assessed using\n                      \u03c4\n                      2\n                      , and\n                      I\n                      2\n                      .\n                    \n                  \n                  \n                    Main Outcomes and Measures\n                    TE (ischemic stroke, transient ischemic attack, and/or systemic embolism) and MBE, as defined by individual studies.\n                  \n                  \n                    Results\n                    \n                      TE was reported in 27 studies (25 nonrandomized; 2 RCTs), including 250\u2009605 patients (OFF\u2010OAC 86\u2009021; ON\u2010OAC 164\u2009584) and 2757 TE events. Overall, TE did not differ between OFF\u2010OAC and ON\u2010OAC (IRR 0.88 [95% CI 0.66\u20131.18];\n                      I\n                      2\n                      \u2009=\u200956.3%). In RCTs, TE risk was numerically higher with OFF\u2010OAC, although the difference was not statistically significant (IRR 1.66 [0.72\u20133.83]). In propensity score\u2010matched cohorts, TE risk was significantly higher with discontinuation (IRR 2.19 [1.39\u20133.46]), whereas no significant difference was observed in unmatched cohorts (IRR 0.79 [0.54\u20131.15]). CHADS\n                      2\n                      \u2265\u20093 subgroup showed higher TE risk (IRR 1.82 [1.24\u20132.68]). Certainty of evidence was very low for non\u2010RCTs and moderate for RCTs. Meta\u2010regression showed no effect modification, including prior stroke/TIA. MBE was reported in 23 studies (247\u2009950 patients; 2602 events) and was lower with OFF\u2010OAC (IRR 0.35 [0.25\u20130.49];\n                      I\n                      2\n                      \u2009=\u200952.9%), with similar trends in RCTs and non\u2010RCTs.\n                    \n                  \n                  \n                    Conclusions and Relevance\n                    \n                      OAC discontinuation was associated with fewer major bleeds and no overall difference in TE. However, in patients with a higher risk (CHADS\n                      2\n                      \u2265\u20093), discontinuation appears to be associated with a higher TE risk, supporting individualized decisions in these patients."
+  },
+  {
+    "title": "Effects of Transvenous Lead Extraction on Tricuspid Regurgitation and Right Ventricular Function Assessed by Echocardiography: A Cohort Study",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/jce.70586?af=R",
+    "doi": "10.1111/jce.70586",
+    "journal": "J Cardiovasc EP",
+    "date": "Dec 06, 2026",
+    "date_ts": 1796580507.0,
+    "tags": [
+      "Devices"
+    ],
+    "hot": false,
+    "abstract": "ABSTRACT\n                  \n                    Background\n                    Transvenous lead extraction (TLE) in patients with cardiac implantable electronic devices (CIED) may be associated with tricuspid valve damage. Data on tricuspid regurgitation (TR) after TLE are limited and discordant. Furthermore, the effects of TLE on right ventricular (RV) contractility are unknown.\n                  \n                  \n                    Methods and Results\n                    \n                      Our aim was to investigate variations in TR degree and RV function in a cohort of CIED patients undergoing TLE at Karolinska University Hospital. Fifty\u2010free consecutive CIED patients (69\u2009\u00b1\u200916\u2009yr, 77% men) assessed by 2D transthoracic echocardiography and speckle tracking strain imaging before and after non\u2010laser pacemaker or defibrillation lead TLE were enrolled. TR degree and maximal velocity, RV fractional area change (FAC), tricuspid annular plane systolic excursion (TAPSE), RV global and free wall strain were evaluated. On average, TR degree remained unchanged post TLE (1.2\u2009\u00b1\u20090.8 both pre and post TLE;\n                      p\n                      \u2009=\u20090.85). However, 4 patients (8%) experienced an increase of at least one TR grade, resulting in moderate or greater TR post TLE. Baseline FAC slightly increased after TLE (\n                      p\n                      \u2009=\u20090.02), whereas TAPSE was unchanged. RV global and free wall strain improved after TLE (\n                      p\n                      \u2009=\u20090.01 and\n                      p\n                      \u2009=\u20090.005, respectively), and pulmonary artery systolic pressure decreased (\n                      p\n                      \u2009=\u20090.03).\n                    \n                  \n                  \n                    Conclusion\n                    Following TLE, most CIED patients showed improved RV systolic function and mechanics and lower pulmonary artery systolic pressure on 2D echocardiography. TR remained stable in most patients, but 8% of patients developed at least moderate TR."
   },
   {
     "title": "One arrest, two substrates: sudden cardiac arrest in an adolescent with Wolff-Parkinson-White syndrome and RBM20 p.Arg636Ser",
@@ -6140,54 +6192,6 @@
     "date_ts": 1792454400.0,
     "tags": [
       "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "A Puzzling Supraventricular Rhythm: A Diagnostic and Therapeutic Challenge",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1111/jce.70537?af=R",
-    "doi": "10.1111/jce.70537",
-    "journal": "J Cardiovasc EP",
-    "date": "Oct 20, 2026",
-    "date_ts": 1792520469.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Performing Catheter Ablation for Atrial Fibrillation Without On\u2010Site Cardiothoracic Surgery: Time to Step on the Pedal or Pump the Brakes?",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1111/jce.70534?af=R",
-    "doi": "10.1111/jce.70534",
-    "journal": "J Cardiovasc EP",
-    "date": "Oct 20, 2026",
-    "date_ts": 1792519904.0,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Cardioneuroablation in Cardioinhibitory Vasovagal Syncope: Insights From Iodine-123 Metaiodobenzylguanidine Imaging and Heart Rate Variability",
-    "link": "https://www.sciencedirect.com/science/article/pii/S266650182600601X?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm O2",
-    "date": "Oct 20, 2026",
-    "date_ts": 1792463181.716536,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Real-World Experience with Combined Leadless Pacemaker and Subcutaneous Implantable Cardioverter-Defibrillator Therapy: A Multicenter Study in Japan",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826006021?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm O2",
-    "date": "Oct 20, 2026",
-    "date_ts": 1792463181.716325,
-    "tags": [
-      "Devices"
     ],
     "hot": false
   }
