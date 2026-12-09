@@ -1,5 +1,41 @@
 [
   {
+    "title": "Risk of Stroke and TIA With Pulsed Field Compared With Radiofrequency Ablation for Atrial Fibrillation",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0735109726104495?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC",
+    "date": "Dec 09, 2026",
+    "date_ts": 1796804431.249991,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Cardiac Implantable Electronic Devices in the Middle East and North Africa: A Structured Review of Utilisation, Access Gaps, and Priorities",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826006926?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm O2",
+    "date": "Dec 09, 2026",
+    "date_ts": 1796804430.443755,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Inferior vena cava\u2013tricuspid valve alignment and difficult tricuspid valve crossing during transfemoral leadless pacemaker implantation",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826006975?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm O2",
+    "date": "Dec 09, 2026",
+    "date_ts": 1796804430.443591,
+    "tags": [
+      "Devices"
+    ],
+    "hot": false
+  },
+  {
     "title": "Symptoms Preceding Sudden Cardiac Arrest: A Mixed-Methods Study of Survivors After Hospital Discharge",
     "link": "https://doi.org/10.1161/circulationaha.126.081389",
     "doi": "10.1161/circulationaha.126.081389",
@@ -687,6 +723,55 @@
     ],
     "hot": false,
     "abstract": "ABSTRACT\n                  \n                    Background\n                    Pulsed field ablation (PFA) has emerged as a promising therapeutic modality for atrial fibrillation (AF) ablation, owing to its favorable safety profile and inherent tissue selectivity. Nevertheless, the cough reflex\u2014a phenomenon rarely encountered during conventional thermal ablation\u2014has been increasingly recognized as a distinctive procedural occurrence in the context of PFA. The incidence, underlying determinants, and device\u2010specific variability of this response remain insufficiently characterized in the existing literature.\n                  \n                  \n                    Methods\n                    \n                      A total of 105 consecutive patients undergoing pulmonary vein isolation were enrolled across three PFA systems (FARAPULSE,\n                      n\n                      \u2009=\u200930; PulseSelect,\n                      n\n                      \u2009=\u200950; VARIPULSE,\n                      n\n                      \u2009=\u200925). All procedures were performed under deep sedation utilizing propofol, with flunitrazepam administered as clinically indicated. The cough reflex was systematically graded using a 3\u2010point scale (0\u2009=\u2009absence of cough, 1\u2009=\u2009mild cough without appreciable body movement, 2\u2009=\u2009strong cough with significant body movement). Clinical characteristics, procedural parameters, and outcomes were subsequently compared across groups.\n                    \n                  \n                  \n                    Results\n                    \n                      PulseSelect was significantly associated with a more pronounced cough reflex relative to FARAPULSE (\n                      p\n                      \u2009=\u20090.006), with mean cough scores of 1.0 and 0.6, respectively. The incidence of strong cough was 64% with PulseSelect, 33% with FARAPULSE, and 44% with VARIPULSE. Severe coughing was significantly associated with male sex (94% vs. 63%,\n                      p\n                      \u2009&lt;\u20090.001), younger age (58\u2009\u00b1\u200912 vs. 66\u2009\u00b1\u20099.5 years,\n                      p\n                      \u2009&lt;\u20090.001), and elevated body mass index (25\u2009\u00b1\u20093.5 vs. 23\u2009\u00b1\u20093.4\u2009kg/m\n                      2\n                      ,\n                      p\n                      \u2009=\u20090.005). No significant association was identified between severe coughing and AF recurrence or total procedural duration. The incidence of asymptomatic cerebral infarction did not differ significantly among the three groups.\n                    \n                  \n                  \n                    Conclusions\n                    The cough reflex observed during PFA is most pronounced in patients treated with PulseSelect. Patient\u2010specific characteristics, including male sex, younger age, and elevated body mass index, were found to be significantly associated with severe coughing. These findings may provide valuable guidance for device selection and the optimization of sedation strategies aimed at enhancing procedural stability."
+  },
+  {
+    "title": "Ventricular Fibrillation Revealing Wild-Type Transthyretin Amyloid Cardiomyopathy Despite Preserved Ejection Fraction",
+    "link": "https://doi.org/10.1016/j.hrcr.2026.12.003",
+    "doi": "10.1016/j.hrcr.2026.12.003",
+    "journal": "Heart Rhythm Case Rep",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "VT",
+      "Genetics"
+    ],
+    "hot": false
+  },
+  {
+    "title": "LAT Scanning for Delineation of the Atrioventricular Annulus and Localization of Accessory Pathways",
+    "link": "https://doi.org/10.1016/j.hrcr.2026.12.004",
+    "doi": "10.1016/j.hrcr.2026.12.004",
+    "journal": "Heart Rhythm Case Rep",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "SVT"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Letter to the editor - Steam pops during radiofrequency ablation of the cavotricuspid isthmus with the lattice-tip catheter: the role of interlesion distance and lesion stacking",
+    "link": "https://doi.org/10.1016/j.hrcr.2026.10.027",
+    "doi": "10.1016/j.hrcr.2026.10.027",
+    "journal": "Heart Rhythm Case Rep",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Novel Retrieval of Dislodged Left Atrial Appendage Occlusion Device",
+    "link": "https://doi.org/10.1016/j.hrcr.2026.12.007",
+    "doi": "10.1016/j.hrcr.2026.12.007",
+    "journal": "Heart Rhythm Case Rep",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false
   },
   {
     "title": "Limitations on cardiac contractility assessment using a right atrial lead-embedded accelerometer in patients with atrial dysfunction.",
@@ -6106,90 +6191,6 @@
     "journal": "EP Europace",
     "date": "Oct 22, 2026",
     "date_ts": 1792627200.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Twenty Years at the Crossroads: Is Clinical Cardiac Electrophysiology Science, Procedure, or Both?",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26008856?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Clinical EP",
-    "date": "Oct 21, 2026",
-    "date_ts": 1792549209.819191,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Temporal Changes in LGE-CMR Enhancement After Monopolar Biphasic Focal Pulsed Field Ablation for Pulmonary Vein Isolation",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126028833?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 21, 2026",
-    "date_ts": 1792549209.550591,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "High-Frequency Electrograms Abolition as a Valuable Target for Remap During Ventricular Tachycardia Ablation. The HF REMAP Study",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126028821?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 21, 2026",
-    "date_ts": 1792549209.550453,
-    "tags": [
-      "VT"
-    ],
-    "hot": false
-  },
-  {
-    "title": "First-tier copy-number variant analysis in inherited cardiomyopathy: reconsidering the case for second-tier triage",
-    "link": "https://doi.org/10.1093/europace/euag291",
-    "doi": "10.1093/europace/euag291",
-    "journal": "EP Europace",
-    "date": "Oct 21, 2026",
-    "date_ts": 1792540800.0,
-    "tags": [
-      "Genetics"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Nationwide assessment of early hospitalizations and mortality after pulsed field ablation",
-    "link": "https://doi.org/10.1093/europace/euag300",
-    "doi": "10.1093/europace/euag300",
-    "journal": "EP Europace",
-    "date": "Oct 21, 2026",
-    "date_ts": 1792540800.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Letter by Fauchier et al Regarding Article, \u201cPolycystic Ovarian Syndrome and the Long-Term Risk of Arrhythmias\u201d",
-    "link": "https://doi.org/10.1161/circulationaha.126.080602",
-    "doi": "10.1161/circulationaha.126.080602",
-    "journal": "Circulation",
-    "date": "Oct 20, 2026",
-    "date_ts": 1792454400.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Response by Reinert and Havers-Borgersen to Letter Regarding Article, \u201cPolycystic Ovarian Syndrome and the Long-Term Risk of Arrhythmias\u201d",
-    "link": "https://doi.org/10.1161/circulationaha.126.081468",
-    "doi": "10.1161/circulationaha.126.081468",
-    "journal": "Circulation",
-    "date": "Oct 20, 2026",
-    "date_ts": 1792454400.0,
     "tags": [
       "Other"
     ],
