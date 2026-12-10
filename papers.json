@@ -1,5 +1,162 @@
 [
   {
+    "title": "Reading the Blank Signature: Can CMR Channels Foretell Appropriate ICD Therapies in Structural Heart Disease?",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26010509?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Clinical EP",
+    "date": "Dec 10, 2026",
+    "date_ts": 1796903614.662795,
+    "tags": [
+      "Devices"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Ventricular Arrhythmia Recurrence After Severe Arrhythmic Presentation in Acute Myocarditis: Implications for Defibrillator Strategy",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X2601056X?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Clinical EP",
+    "date": "Dec 10, 2026",
+    "date_ts": 1796903614.66276,
+    "tags": [
+      "VT"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Premature Battery Depletion in Subcutaneous Implantable Cardioverter-Defibrillators",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26010534?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Clinical EP",
+    "date": "Dec 10, 2026",
+    "date_ts": 1796903614.66273,
+    "tags": [
+      "Devices"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Long-Term Outcomes of Left Bundle Branch Pacing in Bradycardia: A Propensity-Weighted Emulated Clinical Trial",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26010674?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Clinical EP",
+    "date": "Dec 10, 2026",
+    "date_ts": 1796903614.662696,
+    "tags": [
+      "Devices"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Catheter or Calendar? Defining Value in a New Era of AF Ablation",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26010637?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Clinical EP",
+    "date": "Dec 10, 2026",
+    "date_ts": 1796903614.662665,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Impact of Genotype on Peri-Aortic Ventricular Tachycardia Ablation Outcomes",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26010522?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Clinical EP",
+    "date": "Dec 10, 2026",
+    "date_ts": 1796903614.662629,
+    "tags": [
+      "VT"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Incidence, Management and Outcomes of Pericardial Effusion Complicating Electrophysiology Procedures: A Multicenter Experience",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26010613?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Clinical EP",
+    "date": "Dec 10, 2026",
+    "date_ts": 1796903614.662592,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Beyond the Scar: Epicardial Adipose Tissue and Lipomatous Metaplasia in VT Ablation and Arrhythmia Recurrence",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26010583?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Clinical EP",
+    "date": "Dec 10, 2026",
+    "date_ts": 1796903614.662553,
+    "tags": [
+      "VT"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Atrial Tachycardia Originating From an Occluded Left Atrial Appendage: Lessons in Diagnosis and Catheter Ablation",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26010649?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Clinical EP",
+    "date": "Dec 10, 2026",
+    "date_ts": 1796903614.662483,
+    "tags": [
+      "AFib",
+      "SVT"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Safety and Feasibility of Cardioversion During or Within 30 Days of Left Atrial Appendage Occlusion",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826006951?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm O2",
+    "date": "Dec 10, 2026",
+    "date_ts": 1796903614.543581,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Safety and Efficacy of Ablation for Premature Ventricular Contractions Arising from the Aortic Sinus of Valsalva: A Clinical and Anatomical Evaluation",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826006999?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm O2",
+    "date": "Dec 10, 2026",
+    "date_ts": 1796903614.543537,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Sex Differences in Outcomes After Concomitant Atrial Fibrillation Ablation and Left Atrial Appendage Occlusion in a Propensity Score Matched Study",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826006987?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm O2",
+    "date": "Dec 10, 2026",
+    "date_ts": 1796903614.54349,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Sex differences in electrophysiological characteristics of left bundle branch area pacing",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826006963?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm O2",
+    "date": "Dec 10, 2026",
+    "date_ts": 1796903614.543265,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
     "title": "Risk of Stroke and TIA With Pulsed Field Compared With Radiofrequency Ablation for Atrial Fibrillation",
     "link": "https://www.sciencedirect.com/science/article/pii/S0735109726104495?dgcid=rss_sd_all",
     "doi": null,
@@ -10,6 +167,46 @@
       "AFib"
     ],
     "hot": false
+  },
+  {
+    "title": "Atrial Fibrillation Burden\u2014A New Metric to Evaluate Genetic Risk",
+    "link": "https://doi.org/10.1001/jamacardio.2026.5694",
+    "doi": "10.1001/jamacardio.2026.5694",
+    "journal": "JAMA Cardiology",
+    "date": "Dec 09, 2026",
+    "date_ts": 1796774400.0,
+    "tags": [
+      "AFib",
+      "Genetics"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Atrial Fibrillation Burden According to Genetic Risk",
+    "link": "https://doi.org/10.1001/jamacardio.2026.5570",
+    "doi": "10.1001/jamacardio.2026.5570",
+    "journal": "JAMA Cardiology",
+    "date": "Dec 09, 2026",
+    "date_ts": 1796774400.0,
+    "tags": [
+      "AFib",
+      "Genetics"
+    ],
+    "hot": false,
+    "abstract": "Importance\n                    Polygenic risk scores (PRSs) for atrial fibrillation (AF) are well established, but how genetic risk influences AF burden remains unclear.\n                  \n                  \n                    Objective\n                    To assess the association of AF-PRS with AF burden and 24-hour AF episodes.\n                  \n                  \n                    Design, Setting, and Participants\n                    This was a post hoc analysis of the Atrial Fibrillation Detected by Continuous Electrocardiogram Monitoring Using Implantable Loop Recorder to Prevent Stroke in High-Risk Individuals (LOOP) multicenter randomized clinical trial conducted in Denmark between 2014 and 2020 in which people with stroke risk factors were randomized 1:3 to implantable loop recorder (ILR) screening for AF or usual care. The current study included measurements of AF burden and genetic data, which were analyzed from October 2025 to March 2026. This study included individuals with available genetic data who were  monitored by ILR.\n                  \n                  \n                    Exposure\n                    Genetic predisposition to AF assessed by AF-PRS.\n                  \n                  \n                    Main Outcomes and Measures\n                    AF burden was defined as cumulative AF duration divided by total monitoring time and was also categorized as 0%, less than 0.05%, 0.05% to less than 0.5%, 0.5% to 5%, or greater than 5%. Twenty-four\u2013hour AF episodes were defined as at least 1 episode lasting 24 hours or longer.\n                  \n                  \n                    Results\n                    \n                      This post hoc analysis included 1340 participants (median [IQR] age, 73.1 [71.6-76.8] years; 720 male [54%]), corresponding to 89% of all participants randomized to ILR, with a median (IQR) monitoring time of 39.3 (36.7-41.5) months. Adjudicated AF occurred in 415 individuals with a median (IQR) AF burden of 0.13% (0.03%-1.03%). Among individuals with AF (n\u2009=\u2009415), a 1-SD increase in AF-PRS was associated with a 1.6-fold higher AF burden (B\u2009=\u20091.58; 95% CI, 1.24-2.02;\n                      P\n                      \u2009&amp;amp;lt;\u2009.001) and with higher rates of 24-hour AF episodes (hazard ratio,\u20091.53; 95% CI, 1.21-1.94;\n                      P\n                      \u2009&amp;amp;lt;\u2009.001). In the full cohort (N\u2009=\u20091340), each 1-SD increase in AF-PRS was associated with higher odds of being in a higher AF burden category (odds ratio, 1.50; 95% CI, 1.33-1.70;\n                      P\n                      \u2009&amp;amp;lt;\u2009.001).\n                    \n                  \n                  \n                    Conclusions and Relevance\n                    In this post hoc analysis of the LOOP randomized clinical trial, an increase in AF-PRS was associated with higher AF burden and 24-hour AF episodes. These exploratory findings suggest that genetic risk could aid in identifying individuals at risk of more sustained forms of AF.\n                  \n                  \n                    Trial Registration\n                    \n                      ClinicalTrials.gov Identifier:\n                      NCT02036450"
+  },
+  {
+    "title": "Manufacturer\u2010Specific Interaction Between Sphere\u20109TM Lattice\u2010Tip Radiofrequency Ablation and Biotronik Implantable Cardioverter\u2010Defibrillators: MAUDE/Literature Safety Analysis With an Illustrative Case",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/jce.70553?af=R",
+    "doi": "10.1111/jce.70553",
+    "journal": "J Cardiovasc EP",
+    "date": "Dec 09, 2026",
+    "date_ts": 1796841569.0,
+    "tags": [
+      "Devices"
+    ],
+    "hot": false,
+    "abstract": "ABSTRACT\n                  \n                    Introduction\n                    The Sphere\u20109\u2122 lattice\u2010tip catheter is a dual\u2010energy ablation platform that can deliver both radiofrequency (RF) and pulsed field ablation (PFA). Recent reports have described ventricular tachycardia (VT) or ventricular fibrillation (VF) during lattice\u2010tip RF delivery in patients with transvenous implantable cardioverter\u2010defibrillators (ICDs), specifically Biotronik systems.\n                  \n                  \n                    Methods and Results\n                    To better characterize this interaction, we reviewed the published literature and the Manufacturer and User Facility Device Experience (MAUDE) database through July 31, 2026. The review identified 46 procedure\u2010level VT/VF entries from 45 individual patients, including 24 involving confirmed Biotronik systems and 22 involving ICD or cardiac resynchronization therapy\u2010defibrillator systems reported as non\u2010Medtronic but without manufacturer verification. Events occurred during definite or likely cavotricuspid isthmus (CTI) ablation in 26 entries, right ventricular ablation in 7, and left ventricular ablation in 13. Across reports, VT/VF often began immediately when RF was delivered near an ICD lead or coil. The arrhythmia frequently did not recur after the catheter was moved farther from the lead, PFA was substituted, or a different RF catheter was used. We also present the case of a 75\u2010year\u2010old man with a Biotronik ICD. In our case, left atrial ablation with PFA was completed without complications. However, the first CTI RF application immediately triggered sustained polymorphic VT. External cardioversion restored sinus rhythm, and device parameters remained unchanged on postprocedure interrogation.\n                  \n                  \n                    Conclusion\n                    These findings support a manufacturer\u2010specific interaction between lattice\u2010tip RF and Biotronik ICD circuitry and warrant caution when RF is delivered near ICD hardware. Awareness of this interaction may help guide procedural planning and energy selection in patients with ICDs."
   },
   {
     "title": "Cardiac Implantable Electronic Devices in the Middle East and North Africa: A Structured Review of Utilisation, Access Gaps, and Priorities",
@@ -48,6 +245,43 @@
     "hot": false
   },
   {
+    "title": "Issue Information",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/pace.70522?af=R",
+    "doi": "10.1111/pace.70522",
+    "journal": "PACE",
+    "date": "Dec 08, 2026",
+    "date_ts": 1796737058.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "State-of-the-Art Review: Artificial Intelligence for Electrocardiography in Arrhythmia Care, Electrophysiology, and General Cardiology: Current Status and Perspectives",
+    "link": "https://doi.org/10.1093/europace/euag349",
+    "doi": "10.1093/europace/euag349",
+    "journal": "EP Europace",
+    "date": "Dec 08, 2026",
+    "date_ts": 1796688000.0,
+    "tags": [
+      "AI"
+    ],
+    "hot": false,
+    "abstract": "Abstract\n                  Artificial intelligence (AI) is increasing the role of electrocardiogram (ECG) from conventional rhythm interpretation toward disease detection, risk prediction, and clinical decision support. Modern dep-learning approaches can identify complex electrocardiographic patterns that may not be visible to the human eye and nor being evaluated in prospective studies and incorporated into the clinic.\n                  This review focuses on AI based ECG analysis across three different areas in cardiology: arrhythmia detection and atrial fibrillation (AF) screening, electrophysiology (EP), and broader cardiovascular medicine. In arrhythmia detection, AI models have shown cardiologist level rhythm classification. AI analysis of sinus rhythm ECGs can also identify individuals at increased risk of future AF, where prospective study has demonstrated that AI can be used to guide AF screening. In EP, AI is currently being investigated to predict AF recurrence, identify ablation targets, ventricular tachycardia substrate categorization, sudden cardiac death risk stratification and digital twins. However, in EP, the use of AI is less mature and have limited prospective validation. In general cardiology, AI based ECG models has been used to detect reduced ventricular function, cardiomyopathies and predict future cardiovascular events. This suggests that the ECG could function as a broader cardiovascular biomarker.\n                  Future development will involve multimodal AI integrating ECG with imaging, wearable data, biomarkers, genetics and electronic health records. Although AI ECG has considerable potential, widespread clinical adoption will require external and prospective validation, transparent reporting and evidence that AI guided strategies also improve meaningful clinical outcomes."
+  },
+  {
+    "title": "Follow up beyond 10 years of implanted Medtronic Sprint Fidelis\u00ae leads",
+    "link": "https://doi.org/10.1093/europace/euag358",
+    "doi": "10.1093/europace/euag358",
+    "journal": "EP Europace",
+    "date": "Dec 08, 2026",
+    "date_ts": 1796688000.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
     "title": "Preprocedural MRI- and CT-Guided Ablation for Scar-Related Ventricular Tachycardia in Patients With Structural Heart Disease: A Systematic Review and Bayesian Network Meta-Analysis",
     "link": "https://www.sciencedirect.com/science/article/pii/S266650182600694X?dgcid=rss_sd_all",
     "doi": null,
@@ -70,6 +304,32 @@
       "Other"
     ],
     "hot": false
+  },
+  {
+    "title": "Etripamil \u2013 a multichannel modulator to suppress atrial arrhythmopathy",
+    "link": "https://doi.org/10.1093/europace/euag340",
+    "doi": "10.1093/europace/euag340",
+    "journal": "EP Europace",
+    "date": "Dec 07, 2026",
+    "date_ts": 1796601600.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false,
+    "abstract": "Abstract\n                  \n                    Background and aims\n                    Etripamil is a phenylalkylamine calcium channel inhibitor initially developed for intranasal application in out-of-hospital settings to terminate atrioventricular-nodal-dependent supraventricular tachycardias. However, its atrial ion channel modulation profile remains largely unexplored. Here, we analyse etripamil\u2019s antiarrhythmic effects on multiple scales to assess its ability to suppress atrial fibrillation.\n                  \n                  \n                    Methods\n                    Ion channel screening in Xenopus laevis oocytes identified atrial ion channel targets of etripamil. Patch-clamp electrophysiology in isolated human atrial cardiomyocytes stratified by rhythm status and left ventricular function assessed action potential responses and inhibition of outward potassium and inward sodium channels. Additionally, bulk RNA-sequencing characterised ion channel expression profiles in patient-derived atrial tissue samples. Finally, computational modelling was employed to evaluate the ability of etripamil to achieve cardioversion of atrial fibrillation at the tissue level.\n                  \n                  \n                    Results\n                    In addition to the L-type Ca2+ channel inhibition (31% \u00b1 2.9%), etripamil emerged as a broad-spectrum atrial ion channel blocker, potently inhibiting multiple atrial K+ channels, including KV1.5 (74% \u00b1 4.3%), KCNQ1/KCNE1 (71% \u00b1 2.0%), TASK-1 (70% \u00b1 2.3%) and Kir3.1/3.4 (59% \u00b1 3.5%), as well as NaV1.5 (59% \u00b1 8.5%). In cardiomyocytes isolated from right atrial appendages of patients with atrial fibrillation and normal ejection fraction (\u2265 50%), patch-clamp recordings confirmed potent ITASK-1 inhibition, demonstrated by sequential application of TASK-1-specific blocker A293 producing minimal additional effect. Moreover, etripamil reduced peak INa, revealing additional dual class I and III antiarrhythmic effects. This combined action translated into marked dose-dependent prolongation of action potential duration at 90% repolarisation and suppression of cellular excitability. Tissue-level computational simulations confirmed that this multi-channel inhibition profile may acutely terminate reentrant activity.\n                  \n                  \n                    Conclusion\n                    Etripamil exhibits class I and III antiarrhythmic effects in addition to L-type Ca2+ channel inhibition in atrial cardiomyocytes and may efficiently suppress atrial arrhythmias at the tissue level."
+  },
+  {
+    "title": "Sex Differences in the Early Diagnosis of Cardiac Syncope",
+    "link": "https://doi.org/10.1093/europace/euag344",
+    "doi": "10.1093/europace/euag344",
+    "journal": "EP Europace",
+    "date": "Dec 07, 2026",
+    "date_ts": 1796601600.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false,
+    "abstract": "Abstract\n                  \n                    Background and Aims\n                    Sex-specific aspects of syncope remain poorly characterized, and it is unclear whether differences in clinical presentation can improve risk stratification in the emergency department. We examined sex-specific differences in diagnosis, management, and outcomes in syncope.\n                  \n                  \n                    Methods\n                    Thirty-one prospectively recorded syncope characteristics and 25 clinical high-risk features were assessed in women and men presenting with syncope in an international multicentre study. The final diagnosis of cardiac syncope was centrally adjudicated by two independent experts. Sex-specific differences in positive likelihood ratios (pLRs) of syncope characteristics and high-risk features for cardiac syncope at index-event, initial management and major adverse cardiovascular events (MACE) during one-year follow-up were assessed. Incidence, management and outcome findings were further examined in an independent US cohort.\n                  \n                  \n                    Results\n                    Of 1,115 women and 1,588 men, women were older (median age 73 vs. 70 years), had less cardiac disease, and more prodromal symptoms. PLRs were comparable between sexes for 30/31 (97%) syncope characteristics and 24/25 (96%) high-risk features. However, syncope triggered by a hot environment (interaction p = 0.01) and first/second-degree atrioventricular block (interaction p = 0.04) were less predictive in women versus men. Women had less adjudicated cardiac syncope (14.7% versus 18.1%, p = 0.024), were hospitalised less frequently, had lower rates of device implantations and underwent fewer diagnostic investigations. During follow-up, women experienced fewer MACE (adjusted hazard ratio 0.78, 95% CI 0.62-0.99, p=0.04). External validation in 1,000 women and 1,085 men confirmed findings, women had lower 30-day event rates.\n                  \n                  \n                    Conclusion\n                    Differences in the sex-specific diagnostic performance of syncope characteristics are small. Women less often had cardiac syncope, underwent fewer diagnostics, and experienced fewer MACE."
   },
   {
     "title": "Intra-Atrial Electrograms Depend on Catheter Design, Wave Dynamics, and Wall Thickness: A Digital Twin Study of Persistent Atrial Fibrillation",
@@ -723,6 +983,46 @@
     ],
     "hot": false,
     "abstract": "ABSTRACT\n                  \n                    Background\n                    Pulsed field ablation (PFA) has emerged as a promising therapeutic modality for atrial fibrillation (AF) ablation, owing to its favorable safety profile and inherent tissue selectivity. Nevertheless, the cough reflex\u2014a phenomenon rarely encountered during conventional thermal ablation\u2014has been increasingly recognized as a distinctive procedural occurrence in the context of PFA. The incidence, underlying determinants, and device\u2010specific variability of this response remain insufficiently characterized in the existing literature.\n                  \n                  \n                    Methods\n                    \n                      A total of 105 consecutive patients undergoing pulmonary vein isolation were enrolled across three PFA systems (FARAPULSE,\n                      n\n                      \u2009=\u200930; PulseSelect,\n                      n\n                      \u2009=\u200950; VARIPULSE,\n                      n\n                      \u2009=\u200925). All procedures were performed under deep sedation utilizing propofol, with flunitrazepam administered as clinically indicated. The cough reflex was systematically graded using a 3\u2010point scale (0\u2009=\u2009absence of cough, 1\u2009=\u2009mild cough without appreciable body movement, 2\u2009=\u2009strong cough with significant body movement). Clinical characteristics, procedural parameters, and outcomes were subsequently compared across groups.\n                    \n                  \n                  \n                    Results\n                    \n                      PulseSelect was significantly associated with a more pronounced cough reflex relative to FARAPULSE (\n                      p\n                      \u2009=\u20090.006), with mean cough scores of 1.0 and 0.6, respectively. The incidence of strong cough was 64% with PulseSelect, 33% with FARAPULSE, and 44% with VARIPULSE. Severe coughing was significantly associated with male sex (94% vs. 63%,\n                      p\n                      \u2009&lt;\u20090.001), younger age (58\u2009\u00b1\u200912 vs. 66\u2009\u00b1\u20099.5 years,\n                      p\n                      \u2009&lt;\u20090.001), and elevated body mass index (25\u2009\u00b1\u20093.5 vs. 23\u2009\u00b1\u20093.4\u2009kg/m\n                      2\n                      ,\n                      p\n                      \u2009=\u20090.005). No significant association was identified between severe coughing and AF recurrence or total procedural duration. The incidence of asymptomatic cerebral infarction did not differ significantly among the three groups.\n                    \n                  \n                  \n                    Conclusions\n                    The cough reflex observed during PFA is most pronounced in patients treated with PulseSelect. Patient\u2010specific characteristics, including male sex, younger age, and elevated body mass index, were found to be significantly associated with severe coughing. These findings may provide valuable guidance for device selection and the optimization of sedation strategies aimed at enhancing procedural stability."
+  },
+  {
+    "title": "Polymorphic Ventricular Tachycardia During Valsalva Maneuver in a Young Woman With Typical Atrioventricular Nodal Reentrant Tachycardia",
+    "link": "https://doi.org/10.1016/j.hrcr.2026.12.002",
+    "doi": "10.1016/j.hrcr.2026.12.002",
+    "journal": "Heart Rhythm Case Rep",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "VT",
+      "SVT"
+    ],
+    "hot": false,
+    "abstract": "Typical atrioventricular nodal reentrant tachycardia (AVNRT) is the most common regular supraventricular tachycardia encountered in young adults and is generally considered a benign arrhythmia with an excellent prognosis following catheter ablation. Although ventricular arrhythmias have been described during supraventricular tachycardias, the occurrence of polymorphic ventricular tachycardia (PMVT) in patients with structurally normal hearts is distinctly uncommon."
+  },
+  {
+    "title": "Quinidine-Exacerbated Rate-Dependent Right Bundle Branch Block Causing Inappropriate Subcutaneous Implantable Cardioverter-Defibrillator Shocks in Brugada Syndrome",
+    "link": "https://doi.org/10.1016/j.hrcr.2026.12.006",
+    "doi": "10.1016/j.hrcr.2026.12.006",
+    "journal": "Heart Rhythm Case Rep",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "Devices",
+      "Genetics"
+    ],
+    "hot": false,
+    "abstract": "Brugada syndrome (BrS) is an inherited arrhythmogenic disease associated with increased risk of ventricular fibrillation (VF) and sudden cardiac death. Implantable cardioverter-defibrillator (ICD) therapy is an established treatment for symptomatic patients with BrS. Because transvenous ICDs are associated with substantial complication rates in patients with BrS, subcutaneous ICD (S-ICD) is an appealing alternative."
+  },
+  {
+    "title": "Zero-Fluoroscopy Ablation of Challenging Right-Sided Non-RVOT Premature Ventricular Complexes in a Resource-Limited Setting",
+    "link": "https://doi.org/10.1016/j.hrcr.2026.12.005",
+    "doi": "10.1016/j.hrcr.2026.12.005",
+    "journal": "Heart Rhythm Case Rep",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
   },
   {
     "title": "Ventricular Fibrillation Revealing Wild-Type Transthyretin Amyloid Cardiomyopathy Despite Preserved Ejection Fraction",
@@ -5898,301 +6198,6 @@
     "date_ts": 1792808322.699468,
     "tags": [
       "VT"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Leadless Atrial Pacing Targeting Bachmann Bundle for Atrial Resynchronization: A Single Center Registry",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126028924?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 24, 2026",
-    "date_ts": 1792808322.69943,
-    "tags": [
-      "Devices"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Interventricular septal LGE predicts response trajectories and clinical prognosis in heart failure patients undergoing left bundle branch area pacing",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126029073?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 24, 2026",
-    "date_ts": 1792808322.69939,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Three ablation strategies using very high-power short-duration catheter in paroxysmal atrial fibrillation: The Q-INDEX randomized trial",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126028110?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 24, 2026",
-    "date_ts": 1792808322.699344,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Procedural Success, Predictors of Failure, and Clinical Outcomes of Conduction System Pacing in Korea: The Korean Conduction System Pacing (K-CSP) Registry",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126028948?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 24, 2026",
-    "date_ts": 1792808322.699292,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Non-Invasive Stimulation of the Median Nerve: Neuromodulation to Reduce Atrial Arrhythmias in Paroxysmal Atrial Fibrillation (The Randomized <em>BEAT-AF</em> Pilot Study)",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126029024?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 24, 2026",
-    "date_ts": 1792808322.699077,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Pulsed Field Ablation for Persistent Atrial Fibrillation",
-    "link": "https://www.nejm.org/doi/full/10.1056/NEJMc2610073?af=R&rss=currentIssue",
-    "doi": "10.1056/NEJMc2610073",
-    "journal": "NEJM",
-    "date": "Oct 23, 2026",
-    "date_ts": 1792722051.988013,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false,
-    "abstract": "To the Editor: In the AVANT GUARD trial, Wazni et al. (June 25 issue) 1 report that pulsed field ablation (PFA) was superior to antiarrhythmic drugs as the initial treatment for persistent atrial fibrillation (hazard ratio for composite treatment failure, 0.46). However, safety related to this approach requires scrutiny. The trial was paused after six procedure-related strokes occurred. Before the trial pause, stroke occurred in 3.3% of the patients (6 of 183) assigned to the PFA group, a far greater percentage than the 0 to 0.1% observed in previous studies. 2,3 After resumption of the trial, the protocol excluded patients with a . . ."
-  },
-  {
-    "title": "Severe Atrial Compression Detected During Electroanatomical Mapping",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26009576?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Clinical EP",
-    "date": "Oct 23, 2026",
-    "date_ts": 1792722050.877784,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Zero-Exchange Pulsed Field Ablation Using a Variable Loop Circular Catheter Without a Dedicated Mapping Catheter: An Interim Analysis From the Real-AF Registry",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826006100?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm O2",
-    "date": "Oct 23, 2026",
-    "date_ts": 1792722050.768173,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Phenotype-Dependent Outcomes after Percutaneous Left Atrial Appendage Occlusion: A Single Health-System Retrospective Cohort Study",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826006045?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm O2",
-    "date": "Oct 23, 2026",
-    "date_ts": 1792722050.768097,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Incidence, Modifiable Risk Factors, and Management of Cardiomyopathy After Ventricular Leadless Pacemaker Implantation",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126028845?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 23, 2026",
-    "date_ts": 1792722050.668425,
-    "tags": [
-      "Devices",
-      "Genetics"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Impact of Surrounding Fluid Impedance on Contact Sensing Vulnerabilities and Staining Depth During Pulsed Field Ablation",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126028882?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 23, 2026",
-    "date_ts": 1792722050.66838,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Pulmonary Vein Isolation With Contact-Force-Sensing Large-Tip Focal Pulsed Field Ablation Catheter With 3D Mapping for Paroxysmal Atrial Fibrillation: Omny-IRE 12-month Results",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126028699?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 23, 2026",
-    "date_ts": 1792722050.668293,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Mitral Valve Prolapse and Ventricular Arrhythmia Risk in TTN-Mediated Cardiomyopathy: A Single Center Experience",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126029127?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 23, 2026",
-    "date_ts": 1792722050.668248,
-    "tags": [
-      "VT",
-      "Genetics"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Undiagnosed Arrhythmogenic Cardiomyopathy Hidden in Explanted Hearts: Insights from a Single Tertiary Center",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126029115?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 23, 2026",
-    "date_ts": 1792722050.668203,
-    "tags": [
-      "Genetics"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Zero-fluoroscopy approach to left atrial appendage closure using intracardiac echo guidance",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126028961?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 23, 2026",
-    "date_ts": 1792722050.667991,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Safety, Efficacy and Cost of Same-Day Discharge after Pulsed Field Ablation for Atrial Fibrillation: A Sub-study of the Multicentre SENTINEL Registry",
-    "link": "https://doi.org/10.1093/europace/euag298",
-    "doi": "10.1093/europace/euag298",
-    "journal": "EP Europace",
-    "date": "Oct 23, 2026",
-    "date_ts": 1792713600.0,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Concomitant Balloon-in-Basket Pulsed Field Ablation and Next-Generation Left Atrial Appendage Occlusion: Acute Procedural Success and Early Safety and Effectiveness results from the Prospective Multicenter CLEAR Study",
-    "link": "https://doi.org/10.1093/europace/euag299",
-    "doi": "10.1093/europace/euag299",
-    "journal": "EP Europace",
-    "date": "Oct 23, 2026",
-    "date_ts": 1792713600.0,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Atrial Cardiomyopathy in Hypertrophic Cardiomyopathy: From Compensation to Atrial Fibrillation",
-    "link": "https://www.sciencedirect.com/science/article/pii/S0735109726077041?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC",
-    "date": "Oct 22, 2026",
-    "date_ts": 1792635301.697804,
-    "tags": [
-      "AFib",
-      "Genetics"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Frequent Premature Ventricular Complexes and Catheter Ablation for Atrial Fibrillation",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1111/jce.70539?af=R",
-    "doi": "10.1111/jce.70539",
-    "journal": "J Cardiovasc EP",
-    "date": "Oct 22, 2026",
-    "date_ts": 1792692867.0,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Background and Aims\n                    Frequent premature ventricular complexes (PVCs) are often observed in patients undergoing ablation of atrial fibrillation (AF). However, the relationship between AF ablation and PVCs is uncertain. The purpose of this study was to examine the prevalence of frequent PVCs before and after catheter ablation of AF.\n                  \n                  \n                    Methods\n                    This was a retrospective cohort study of patients undergoing ablation of AF at two tertiary centers. All patients undergoing initial or repeat ablation of AF were eligible. Patients were followed in AF clinics before and after ablation with routine ambulatory ECG monitoring.\n                  \n                  \n                    Results\n                    The cohort consisted of 421 patients (mean 63 years, 33% female, 57% paroxysmal). At baseline, 18.4% and 4.7% had \u2265\u20091% and \u2265\u20095% PVCs respectively. In the 179 days post\u2010ablation, 9.0% developed new onset \u2265\u20091% PVCs, whereas 10.9% of patients had regression from \u2265\u20091% to &lt;\u20091% PVCs. In the total follow up period of 2 years, there was a significant increase in the proportion of patients with \u2265\u20091% PVCs. Multivariable modeling revealed baseline PVC burden and hypertension as the only predictors of an increasing PVC burden in the post\u2010ablation period.\n                  \n                  \n                    Conclusion\n                    Frequent PVCs are highly prevalent among patients undergoing AF ablation. However, there was no signal of an increase in frequent PVCs in the immediate post\u2010ablation period."
-  },
-  {
-    "title": "Running to a Type 1 \u2013 Exercise-Provoked Brugada",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26008650?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Clinical EP",
-    "date": "Oct 22, 2026",
-    "date_ts": 1792635300.654339,
-    "tags": [
-      "Genetics"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Durability of a Posterior Mitral Line after Pulsed-Field Ablation with a Pentaspline Catheter: Insight from Redo Procedures",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826006082?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm O2",
-    "date": "Oct 22, 2026",
-    "date_ts": 1792635300.543363,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Non-Sustained Ventricular Tachycardia on Long Term Ambulatory ECG Monitoring in the Pediatric Population Without Prior Cardiac Diagnosis",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826006070?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm O2",
-    "date": "Oct 22, 2026",
-    "date_ts": 1792635300.543318,
-    "tags": [
-      "VT"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Radiofrequency Catheter Ablation for Paroxysmal Atrial Fibrillation and Supraventricular Tachycardia in Non-Fluoroscopic Versus Traditional DSA Catheterization Laboratories: Design and Rationale of the FREE-DSA Trial",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826006057?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm O2",
-    "date": "Oct 22, 2026",
-    "date_ts": 1792635300.543126,
-    "tags": [
-      "AFib",
-      "VT",
-      "SVT"
-    ],
-    "hot": false
-  },
-  {
-    "title": "First Multicentre Experience With the Seq2 Sequence of the Variable Loop Circular Catheter: Insights from VARIPURE",
-    "link": "https://doi.org/10.1093/europace/euag297",
-    "doi": "10.1093/europace/euag297",
-    "journal": "EP Europace",
-    "date": "Oct 22, 2026",
-    "date_ts": 1792627200.0,
-    "tags": [
-      "Other"
     ],
     "hot": false
   }
