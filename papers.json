@@ -1,5 +1,178 @@
 [
   {
+    "title": "What comes AFTER risk prediction? From mortality estimation to safe discharge in atrial fibrillation",
+    "link": "https://doi.org/10.1093/eurheartj/ehag834",
+    "doi": "10.1093/eurheartj/ehag834",
+    "journal": "European Heart Journal",
+    "date": "Dec 11, 2026",
+    "date_ts": 1796947200.0,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Left atrial appendage closure and oral anticoagulation in atrial fibrillation",
+    "link": "https://doi.org/10.1093/eurheartj/ehag925",
+    "doi": "10.1093/eurheartj/ehag925",
+    "journal": "European Heart Journal",
+    "date": "Dec 11, 2026",
+    "date_ts": 1796947200.0,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false,
+    "abstract": "Abstract\n                  Oral anticoagulation (OAC), particularly with direct oral anticoagulants, is the pharmacological standard for prevention of stroke and systemic embolism in atrial fibrillation. However, its long-term use may be limited by bleeding risk, inability to sustain treatment, or patient preference. Transcatheter left atrial appendage closure (LAAC) provides a device-based strategy to reduce left atrial appendage\u2013mediated thromboembolic risk, but its clinical role varies across therapeutic settings. It may be considered as an alternative when long-term OAC is feasible but undesirable or difficult to sustain, as a need when long-term OAC is contraindicated, and as a potential adjunct in patients with residual thromboembolic risk despite adequate anticoagulation. Randomized evidence has evolved from warfarin-controlled trials to contemporary comparisons with direct oral anticoagulant therapy. Pooled randomized data, largely in patients eligible for long-term OAC, indicate similar rates of any stroke and major bleeding with LAAC and medical therapy, while showing lower rates of non-procedural major bleeding but increased risk of ischaemic stroke with LAAC, leaving the overall clinical trade-off uncertain in this population. In contrast, randomized evidence remains limited and inconclusive in patients with a contraindication to long-term OAC, whereas adjunctive transcatheter LAAC is still investigational. Current procedural risk is overall low, but procedural complications and early post-implant antithrombotic therapy warrant consideration, especially in frail patients. This review critically reappraises these distinct therapeutic roles and examines how the indication for LAAC, the strength of supporting evidence, and the balance between ischaemic and bleeding outcomes should guide patient selection."
+  },
+  {
+    "title": "Atrial fibrillation in the emergency room: validation of the AFTER risk prediction tool",
+    "link": "https://doi.org/10.1093/eurheartj/ehag763",
+    "doi": "10.1093/eurheartj/ehag763",
+    "journal": "European Heart Journal",
+    "date": "Dec 11, 2026",
+    "date_ts": 1796947200.0,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false,
+    "abstract": "Abstract\n                  \n                    Background and Aims\n                    Many patients with atrial fibrillation (AF) present to an emergency department when they experience symptoms such as palpitations or chest pain. Hospital admission rates for these patients vary dramatically across hospitals, regions, and countries. The Atrial Fibrillation in the Emergency Room (AFTER) risk prediction instrument was derived to estimate the risk of 30-day mortality for these patients. The aim of this study was to prospectively validate AFTER.\n                  \n                  \n                    Methods\n                    A multi-centre, prospective validation of adult patients seen at nine emergency departments in Ontario, Canada, was performed. All patients had a primary emergency department diagnosis of AF. AFTER tool data and physician-estimated risk were collected, and the discrimination of each was assessed using the concordance statistic (c-statistic).\n                  \n                  \n                    Results\n                    Between 2018 and 2022, 877 eligible patients were enrolled. Median age was 71 years and 50.5% were female. Mortality at 30 days was 1.4%. There were no deaths in the lowest four risk strata of the AFTER tool, while 4.6% of those in the 5th (highest-risk) strata died within 30 days. The AFTER tool had excellent discrimination [c-statistic 0.93; 95% confidence interval (CI) 0.90\u20130.96]. While the physician-estimated risk had very good discrimination (c-statistic 0.88; 95% CI 0.81\u20130.95), physicians overestimated risk relative to the AFTER tool in the first four risk strata.\n                  \n                  \n                    Conclusions\n                    Under prospective validation, the AFTER risk prediction instrument demonstrated excellent discrimination. Compared to AFTER, physicians overestimated the risk in all but the highest-risk group. The AFTER tool could aid in identifying a large proportion of AF patients for discharge from the emergency department."
+  },
+  {
+    "title": "Distribution and Determinants of Late Pulmonary Vein Reconnection in Patients with Atrial Fibrillation Who Underwent Pulmonary Vein Isolation Using a Variable-Loop Circular Catheter",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826007026?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm O2",
+    "date": "Dec 11, 2026",
+    "date_ts": 1796992635.961337,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false
+  },
+  {
+    "title": "VT Ablation Outcomes in Patients with Idiopathic Isolated Myocardial <sup>18</sup>FDG Avidity",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826007051?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm O2",
+    "date": "Dec 11, 2026",
+    "date_ts": 1796992635.961302,
+    "tags": [
+      "VT"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Prospective Assessment of Hemolysis, Creatinine Changes, and Oliguria Meeting KDIGO Urine-Output Criteria After Pulsed Field Ablation for Atrial Fibrillation: Impact of Additional Saline Infusion.",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826007038?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm O2",
+    "date": "Dec 11, 2026",
+    "date_ts": 1796992635.961255,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Stabilising Left Bundle Branch Area Pacing Success: Initial Experience with a Novel Stylet-Driven Fixed-Helix Lead",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826007063?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm O2",
+    "date": "Dec 11, 2026",
+    "date_ts": 1796992635.961182,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Dronedarone, amiodarone and direct oral anticoagulants: assessing clinical relevance of potential drug interactions in the era of antithrombotic stewardship",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126030377?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm",
+    "date": "Dec 11, 2026",
+    "date_ts": 1796992635.845289,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Author's reply to Dronedarone, amiodarone and direct oral anticoagulants: assessing clinical relevance of potential drug interactions in the era of antithrombotic stewardship.",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126030389?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm",
+    "date": "Dec 11, 2026",
+    "date_ts": 1796992635.84524,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Comparative Thermal Effects of Single Shot Pulsed Field Ablation Systems using a Thermochromic Hydrogel",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126030304?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm",
+    "date": "Dec 11, 2026",
+    "date_ts": 1796992635.845195,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "One-year Outcomes of Dapagliflozin on Recurrence After Catheter Ablation for Atrial Fibrillation: Extended Follow-Up of the DARE-AF Trial",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126030274?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm",
+    "date": "Dec 11, 2026",
+    "date_ts": 1796992635.844953,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Severity and Phenotype of Intra\u2010Procedural Vagal Reactions During Pulmonary Vein Isolation",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/pace.70521?af=R",
+    "doi": "10.1111/pace.70521",
+    "journal": "PACE",
+    "date": "Dec 11, 2026",
+    "date_ts": 1796958844.0,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false,
+    "abstract": "ABSTRACT\n                  \n                    Background\n                    Intra\u2010procedural vagal reactions (VR)\u2014sinus arrest, sinus bradycardia, and atrioventricular block (AVB)\u2014are a recognized phenomenon during pulmonary vein isolation (PVI), but whether their incidence, severity, and phenotype differ between energy sources (cryoballoon vs. radiofrequency [RF]) remains undefined.\n                  \n                  \n                    Methods\n                    \n                      In a prospective observational cohort, consecutive patients undergoing first PVI at the Department of Cardiac Pacing and Electrophysiology, First Affiliated Hospital of Xinjiang Medical University (September 2023\u2013December 2024) were assigned by two operators of one team, according to clinical preference, to cryoballoon (\n                      n\n                      \u00a0=\u00a0182) or RF (\n                      n\n                      \u00a0=\u00a0168). VR was adjudicated from intra\u2010procedural records by two investigators. Prolonged VR (\u2273\u00a010\u00a0s) was operationalized by protocolized rescue atropine (bradycardia persisting &gt;\u223c\u00a010\u00a0s despite temporary pacing at 50 beats/min \u2192 intravenous atropine 1\u00a0mg); prophylactic atropine (given for low baseline heart rate without VR) was recorded separately. Outcomes: VR incidence (primary), prolonged VR and VR phenotype (secondary), recurrence of atrial arrhythmia at 3/6/12 months (exploratory).\n                    \n                  \n                  \n                    Results\n                    \n                      Overall VR incidence was similar (cryoballoon 30.8%\u00a0vs. RF 35.1%; odds ratio [OR] 0.82, 95% CI 0.53\u20131.28;\n                      p\n                      \u00a0=\u00a00.426; adjusted OR 0.78). Among VR+ patients, prolonged VR was substantially more frequent with cryoballoon (60.7%\u00a0vs. 5.1%; OR 28.8, 8.0\u2013103.7;\n                      p\n                      \u00a0&lt;\u00a00.001; adjusted OR 29.5; Firth penalized adjusted OR 22.3, 7.2\u201392.9; propensity\u2010score and inverse\u2010probability\u2010weighted analyses concordant). Phenotypes diverged: cryoballoon VR was sino\u2010atrial (bradycardia 64.3%\u00a0vs. 42.4%; OR 2.45) and RF VR was AV\u2010nodal (AVB 49.2%\u00a0vs. 17.9%; OR 0.22), although the AVB difference attenuated after adjustment for AF type. All 56 cryoballoon VR localized to the left superior pulmonary vein (LSPV) rewarming phase. Prophylactic atropine was cryoballoon\u2010exclusive (11.0%\u00a0vs. 0%;\n                      p\n                      \u00a0&lt;\u00a00.001). In exploratory analysis, VR status and VR severity were unrelated to recurrence in the pooled cohort at 3\u201312 months (pooled 12\u2010month OR 1.20, 0.67\u20132.16); after Benjamini\u2013Hochberg FDR correction no comparison remained significant except a single fragile 9\u2010patient cryoballoon persistent\u2010AF subgroup at 3 months that did not persist at later timepoints.\n                    \n                  \n                  \n                    Conclusions\n                    Cryoballoon and RF PVI provoke VR at similar overall rates, but cryoballoon VR is far more often prolonged and sino\u2010atrial, anchored to LSPV rewarming; in pooled exploratory analysis neither the occurrence nor the severity of VR was associated with a rhythm benefit. These findings inform periprocedural atropine and pacing preparedness and argue against using VR as a surrogate of therapeutically sufficient denervation."
+  },
+  {
+    "title": "Accelerated Battery Depletion in Leadless Pacemakers: A Multicenter Case Series With Retrieval & Replacement Strategies",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/pace.70525?af=R",
+    "doi": "10.1111/pace.70525",
+    "journal": "PACE",
+    "date": "Dec 11, 2026",
+    "date_ts": 1796957518.0,
+    "tags": [
+      "Devices"
+    ],
+    "hot": false,
+    "abstract": "ABSTRACT\n                  \n                    Aims\n                    Premature battery depletion of contemporary leadless pacemakers is uncommon but clinically important because it may require unexpectedly early reintervention even when sensing, impedance, and capture thresholds remain satisfactory. We sought to characterize the clinical presentation, longitudinal device behavior, manufacturer findings, and management strategies of accelerated battery depletion in AVEIR leadless pacemakers across three international centers.\n                  \n                  \n                    Methods and Results\n                    This retrospective descriptive case series includes three patients treated in the United Arab Emirates, United States, and Italy. The UAE index patient had an AVEIR VR implanted for permanent atrial fibrillation with slow ventricular response. Estimated longevity fell from 12.2 years to 5.2 years, then 2.3 years, and finally recommended replacement time (RRT) at approximately 29 months despite stable electrical parameters. During device extraction, femoral large\u2010bore access was limited by fibrosis; and the device was successfully retrieved through the right internal jugular vein and replaced with a Micra AV2. Extracted device analysis identified a metallic anomaly in the internal circuit assembly associated with elevated current leakage. The US patient received an AVEIR AR for sinus node dysfunction; after a 2\u2010week estimate of 15.2 years, sudden depletion progressed to end of service. The atrial device was explanted and replaced, and engineering review described premature depletion consistent with an anomaly in the hybrid circuitry. The Italian patient had an AVEIR VR implanted after extraction of an infected transvenous system. Longevity had exceeded 11 years at prior follow\u2010up but RRT was unexpectedly reached by May 2026, with preserved threshold, sensing, and impedance. A Micra AV2 was implanted first, followed by successful femoral AVEIR retrieval without acute or subacute complication.\n                  \n                  \n                    Conclusion\n                    Across different AVEIR models, pacing indications, and pacing burdens, accelerated depletion could occur while conventional electrical performance remained reassuring. Serial battery trends therefore deserve independent attention. Early manufacturer review and individualized replacement planning are essential. When removal is selected, chronic AVEIR retrieval can be feasible through either femoral or alternative superior venous access in experienced centers."
+  },
+  {
+    "title": "Sleep apnoea and atrial fibrillation occurrence in hypertrophic cardiomyopathy: a prospective observational study",
+    "link": "https://doi.org/10.1093/europace/euag355",
+    "doi": "10.1093/europace/euag355",
+    "journal": "EP Europace",
+    "date": "Dec 11, 2026",
+    "date_ts": 1796947200.0,
+    "tags": [
+      "AFib",
+      "Genetics"
+    ],
+    "hot": false
+  },
+  {
     "title": "Reading the Blank Signature: Can CMR Channels Foretell Appropriate ICD Therapies in Structural Heart Disease?",
     "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26010509?dgcid=rss_sd_all",
     "doi": null,
@@ -6028,176 +6201,6 @@
     "date_ts": 1792808322.788886,
     "tags": [
       "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Pulmonary vein narrowing after voltage-guided adjunctive pulmonary vein sleeve pulsed field ablation",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126028912?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 24, 2026",
-    "date_ts": 1792808322.699942,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "CATHETER ABLATION VERSUS SHAM FOR SYMPTOMATIC ATRIAL FIBRILLATION: A SYSTEMATIC REVIEW AND BAYESIAN META-ANALYSIS OF RANDOMIZED TRIALS",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126029036?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 24, 2026",
-    "date_ts": 1792808322.699908,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Left Atrial Reservoir Strain To Identify Advanced Atrial Cardiomyopathy in Patients With Atrial Fibrillation",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126028985?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 24, 2026",
-    "date_ts": 1792808322.699874,
-    "tags": [
-      "AFib",
-      "Genetics"
-    ],
-    "hot": false
-  },
-  {
-    "title": "A Technique for Slack Formation During Proximal Left Bundle Branch Pacing With a Lumenless Defibrillation Lead",
-    "link": "https://www.sciencedirect.com/science/article/pii/S154752712602905X?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 24, 2026",
-    "date_ts": 1792808322.699838,
-    "tags": [
-      "Devices"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Epicardial Closure for Peridevice Leaks from Endocardial Left Atrial Appendage Closure \u2013 Early LARIAT-4-PDL Registry Results",
-    "link": "https://www.sciencedirect.com/science/article/pii/S154752712602895X?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 24, 2026",
-    "date_ts": 1792808322.699797,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Day\u2013Night Patterns of Wearable-Derived Electrocardiographic Age and Left Atrial Remodeling in Atrial Fibrillation\u2013Na\u00efve Individuals",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126029000?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 24, 2026",
-    "date_ts": 1792808322.699754,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Sex-based differences in bi-atrial voltage in atrial fibrillation: a multimodal and digital twin approach to distinguish physiological variation from pathological remodelling",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126029103?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 24, 2026",
-    "date_ts": 1792808322.699717,
-    "tags": [
-      "AFib",
-      "AI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Atrial Fibrillation Pattern and Outcomes After Contemporary Left Atrial Appendage Occlusion",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126028997?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 24, 2026",
-    "date_ts": 1792808322.699684,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Ten-year Performance of the Multi-Layer Insulated Defibrillation Lead in the Medicare Population",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126029085?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 24, 2026",
-    "date_ts": 1792808322.69965,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Effect of telemedicine-based integrated management of atrial fibrillation in village clinics on recurrent nonfatal cardiovascular events: a secondary analysis of the MIRACLE-AF trial",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126029012?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 24, 2026",
-    "date_ts": 1792808322.699613,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Association of Left Atrial Intramyocardial Fat Infiltration With Atrial Arrhythmia Recurrence After Pulsed-Field Ablation for Persistent Atrial Fibrillation",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126029097?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 24, 2026",
-    "date_ts": 1792808322.699575,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Transvenous Lead Extraction Without Dedicated Surgical Back up in Low-Risk Patients",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126029061?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 24, 2026",
-    "date_ts": 1792808322.699541,
-    "tags": [
-      "Devices"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Bench Evaluation of Pulsed Field Ablation Interference With Left Atrial Appendage Closure Devices",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126028973?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 24, 2026",
-    "date_ts": 1792808322.699507,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Prognostic Impact of Ventricular Arrhythmia Timing in Acute Coronary Syndromes Treated with Percutaneous Coronary Intervention: A Systematic Review and Network Meta-Analysis",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126029048?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Oct 24, 2026",
-    "date_ts": 1792808322.699468,
-    "tags": [
-      "VT"
     ],
     "hot": false
   }
