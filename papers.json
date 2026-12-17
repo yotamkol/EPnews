@@ -1,5 +1,151 @@
 [
   {
+    "title": "A Bright Future for Survivors of ST-Elevation Acute Myocardial Infarction?",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26009709?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Clinical EP",
+    "date": "Dec 17, 2026",
+    "date_ts": 1797479176.526786,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Clinical Factors Associated With Survival to Discharge Among Patients Requiring ECMO for Unstable Ventricular Arrhythmia",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X2600976X?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Clinical EP",
+    "date": "Dec 17, 2026",
+    "date_ts": 1797479176.526749,
+    "tags": [
+      "VT"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Recurrent Atrial Fibrillation Despite Durable Pulmonary Vein Isolation: Current Evidence and Future Directions",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26009461?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Clinical EP",
+    "date": "Dec 17, 2026",
+    "date_ts": 1797479176.526712,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Stellate Ganglion Blockade for Treatment of Ventricular Electrical Storm: A Meta-Analysis and Future Perspectives",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26011163?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Clinical EP",
+    "date": "Dec 17, 2026",
+    "date_ts": 1797479176.526672,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Clinical Outcomes and Resource Utilization After Pulsed-Field Ablation vs Radiofrequency Ablation for Atrial Fibrillation",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26010650?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Clinical EP",
+    "date": "Dec 17, 2026",
+    "date_ts": 1797479176.526603,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Prognostic Value of H<sub>2</sub>FPEF and HFA-PEFF Scores in Heart Failure Patients with Preserved Ejection Fraction Undergoing Electrical Cardioversion",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826007075?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm O2",
+    "date": "Dec 17, 2026",
+    "date_ts": 1797479176.367236,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false
+  },
+  {
+    "title": "2026 HRS Perspective on interoperability of data: From cardiovascular implantable electronic devices",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826006033?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm O2",
+    "date": "Dec 17, 2026",
+    "date_ts": 1797479176.367166,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Circuit Characteristics and Ablation Strategy in De Novo Left Atrial Reentrant Flutter: Limited Versus Extended Ablation",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126030742?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm",
+    "date": "Dec 17, 2026",
+    "date_ts": 1797479176.22531,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false
+  },
+  {
+    "title": "De novo atrial tachycardia through the lens of topology",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126030754?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm",
+    "date": "Dec 17, 2026",
+    "date_ts": 1797479176.22527,
+    "tags": [
+      "AFib",
+      "SVT"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Blood Responses to Pulsed Field Ablation in vitro: Gas Bubble Formation, Hemolysis, Protein Denaturation, and Hemostatic Changes",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126030791?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm",
+    "date": "Dec 17, 2026",
+    "date_ts": 1797479176.225085,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Catheter Ablation for Asymptomatic Atrial Fibrillation",
+    "link": "https://doi.org/10.1001/jamacardio.2026.5737",
+    "doi": "10.1001/jamacardio.2026.5737",
+    "journal": "JAMA Cardiology",
+    "date": "Dec 16, 2026",
+    "date_ts": 1797379200.0,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false,
+    "abstract": "Importance\n                    Prospective data on the efficacy and safety of catheter ablation for asymptomatic atrial fibrillation are limited.\n                  \n                  \n                    Objective\n                    To evaluate the efficacy and safety of catheter ablation compared with conventional treatment in patients with asymptomatic atrial fibrillation.\n                  \n                  \n                    Design, Setting, and Participants\n                    This prospective, multicenter, open-label, controlled, randomized, superiority clinical trial was conducted to evaluate the efficacy and safety of catheter ablation for asymptomatic atrial fibrillation. Patients with asymptomatic atrial fibrillation were randomly assigned to either catheter ablation (ablation group) or conventional treatment without catheter ablation (nonablation group) with a 1:1 allocation. The study took place at 8 centers in Japan from June 2022 to June 2025.\n                  \n                  \n                    Interventions\n                    In the ablation group, pulmonary vein isolation was mandatory. In the nonablation group, patients received conventional medical management based on shared decision-making.\n                  \n                  \n                    Main Outcomes and Measures\n                    The primary end point was the occurrence of atrial tachyarrhythmias at 1 year with a 90-day blanking period from baseline.\n                  \n                  \n                    Results\n                    \n                      A total of 60 patients were enrolled (median [IQR] age, 72 [68-76] years; 45 [75%]). The primary end point was observed in 12 patients (40.0%) in the ablation group and 29 (96.7%) in the nonablation group (hazard ratio, 0.16; 95% CI, 0.08 to 0.33;\n                      P\n                      \u2009&amp;amp;lt;\u2009.001). At 1 year from baseline, the ablation group showed greater reductions than the nonablation group in atrial fibrillation burden (mean difference, \u221244.4; 95% CI, \u221275.3 to \u201313.3), left atrial diameter (median [IQR], \u22123.0 mm [\u22125.0 to 1.0] vs 0.0 mm [\u22121.0 to 4.0]; mean difference, \u22124.5; 95% CI, \u22127.3 to \u20131.6), and brain natriuretic peptide levels (median [IQR], \u221222.2 pg/mL [\u221252.8 to 7.9] vs 17.4 pg/mL [\u221215.9 to 54.0]; mean difference, \u221252.6; 95% CI, \u221296.9 to \u20138.3), together with greater improvement in the Atrial Fibrillation Effect on Quality-of-Life score (median [IQR], 4.2 points [\u22120.8 to 10.8] vs 0.8 points [\u22122.5 to 5.0]; mean difference, 4.7; 95% CI, 0.0 to 9.5). All secondary end points were considered exploratory, and no adjustment for multiple comparisons was performed.\n                    \n                  \n                  \n                    Conclusions\n                    In this prospective, multicenter, randomized clinical trial, catheter ablation was superior to conventional treatment without ablation in reducing the occurrence of atrial tachyarrhythmias within 1 year from baseline in patients with asymptomatic atrial fibrillation.\n                  \n                  \n                    Trial Registration\n                    \n                      Japan Registry of Clinical Trials Identifier:\n                      052220038"
+  },
+  {
+    "title": "Catheter Ablation for Asymptomatic Atrial Fibrillation\u2014Not Ready for Prime Time",
+    "link": "https://doi.org/10.1001/jamacardio.2026.5957",
+    "doi": "10.1001/jamacardio.2026.5957",
+    "journal": "JAMA Cardiology",
+    "date": "Dec 16, 2026",
+    "date_ts": 1797379200.0,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false
+  },
+  {
     "title": "Systematic Review and Meta-Analysis of the Efficacy and Safety of Intracardiac Echocardiography use during Premature Ventricular Contraction and Ventricular Tachycardia Ablation Procedures",
     "link": "https://doi.org/10.1093/europace/euag360",
     "doi": "10.1093/europace/euag360",
@@ -6105,164 +6251,5 @@
     ],
     "hot": false,
     "abstract": "ABSTRACT\n                  \n                    Background\n                    Atrial flutter and atrial fibrillation (AF) arise from a common arrhythmogenic atrial substrate and frequently coexist in the same patient over the course of their lifetime. We aimed to examine the true incidence and risk factors associated with new\u2010onset AF after successful typical atrial flutter ablation in a real\u2010world population.\n                  \n                  \n                    Methods\n                    We performed a single\u2010center retrospective cohort study of adults who underwent atrial flutter ablation and received an implantable loop recorder (ILR) between 2019 and 2024 as part of a systematic post\u2010ablation monitoring practice. Demographic and clinical variables were collected from the electronic medical record system. Cox proportional\u2010hazards models and multivariable logistic regression were employed to identify independent predictors of AF, while the cumulative incidence of AF was estimated using the Kaplan\u2013Meier method, and clinically relevant risk thresholds were subsequently derived.\n                  \n                  \n                    Results\n                    \n                      Among 95 patients (mean age 69.5 \u00b1 7.9 years; 77.9% male; mean CHA\n                      2\n                      DS\n                      2\n                      \u2010VASc 3.3) followed for a median of 44.7 months (IQR 34.5\u201349.0), AF was detected in 61 (64.2%). By Kaplan\u2013Meier estimation the cumulative incidence of AF was 30% at 3 months, 46% at 1 year, and 58% at 2 years; the median time to detection among affected patients was 124 days (IQR 13\u2013385). Patients with detected AF had a larger left atrial volume index (LAVI; 35.2\u00a0vs. 28.2\u00a0mL/m\n                      2\n                      ,\n                      p\n                      &lt;0.001) and lower LVEF (53.1%\u00a0vs. 59.6%,\n                      p\n                      &lt;0.001) as well as higher incidence of heart failure (\n                      p\n                      = 0.032). LAVI (adjusted OR 1.10 per mL/m\n                      2\n                      , 95% CI 1.03\u20131.17;\n                      p\n                      = 0.006) and a reduced LVEF (\u226450%; adjusted OR 9.2, 95% CI 1.9\u201344.5;\n                      p\n                      = 0.006) were independent predictors (AUC 0.79), and both remained independent in a Cox model (LAVI adjusted HR 1.04 per mL/m\n                      2\n                      ; LVEF \u226450% adjusted HR 2.2, 95% CI 1.3\u20133.9). A LAVI threshold of \u226526\u00a0mL/m\n                      2\n                      functioned as a rule\u2010out (sensitivity 92%), whereas LVEF \u226450% functioned as a rule\u2010in (specificity 94%, PPV 92%); no single threshold or combination achieved both high sensitivity and high specificity. On stratified analysis the 2\u2010year cumulative incidence of AF was 70% versus 20% above and below the LAVI threshold (log\u2010rank\n                      p\n                      &lt;0.001) and 73% versus 53% by the LVEF threshold (\n                      p\n                      = 0.001).\n                    \n                  \n                  \n                    Conclusions\n                    Continuous post\u2010ablation monitoring revealed AF in roughly two\u2010thirds of patients after flutter ablation, often emerging several months following the procedure. More advanced atrial remodeling and impaired ventricular function were independent predictors of higher risk, providing practical and accessible thresholds to guide clinical decisions about which patients warrant prolonged rhythm surveillance and anticoagulation reinitiation after flutter ablation."
-  },
-  {
-    "title": "Conventional Atrioventricular Nodal Reentrant Tachycardia Ablation: 16\u2010Year Acute Outcomes and Pacemaker Requirement",
-    "link": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/pace.70475?af=R",
-    "doi": "10.1111/pace.70475",
-    "journal": "PACE",
-    "date": "Oct 27, 2026",
-    "date_ts": 1793099365.0,
-    "tags": [
-      "Devices",
-      "SVT"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Background\n                    This study characterized the acute success, causes of failure, and index\u2010hospitalization permanent pacemaker (PPM) rate of conventional (fluoroscopy\u2010guided, without 3D electroanatomic mapping [3D\u2010EAM]) AVNRT ablation over 16 years at a single center.\n                  \n                  \n                    Methods\n                    Consecutive adult patients (\u226518 years) who underwent conventional ablation for AVNRT between January 2010 and May 2026 were retrospectively evaluated. All procedures were performed by a senior operator or under the direct supervision of a senior operator. Acute success was defined as non\u2010inducibility of AVNRT under isoproterenol. The primary endpoints were index\u2010hospitalization PPM and acute success. Rates are presented with Wilson 95% confidence intervals (CIs).\n                  \n                  \n                    Results\n                    \n                      Of 1169 SVT cases, 814 (69.6%) underwent AVNRT ablation (age 46.9\u00a0\u00b1\u00a013.0 years; 67.0% female). Acute success was 90.3% (735/814; 95% CI 88.07\u201392.14). Causes of failure (\n                      n\n                      = 79): anatomic limitation 40 (50.6%), persistent inducibility 29 (36.7%), AV conduction disturbance 8 (10.1%), patient intolerance 1, atrial fibrillation 1. Anatomic limitation denotes ablation deliberately terminated to protect AV conduction rather than technical failure. High\u2010grade AV block developed in 8 patients (0.98%); it resolved spontaneously in 5, and a PPM was implanted during the index hospitalization in 3 (0.37%; 95% CI 0.13\u20131.08). In the three PPM patients, ventricular pacing remained 100% at follow\u2010up. Acute success showed no significant univariable association with age or sex.\n                    \n                  \n                  \n                    Conclusions\n                    Conventional AVNRT ablation can be performed at an experienced center with high success (90.3%) and a low PPM rate (0.37%). While some AV block events resolved in the laboratory, those that persisted led to a PPM requirement, and AV conduction was not regained in these patients. These findings provide operator\u2010homogeneous real\u2010world reference data from a tertiary referral center in T\u00fcrkiye."
-  },
-  {
-    "title": "Association of MASLD With Atrial Fibrillation Recurrence After Catheter Ablation: A Meta\u2010Analysis",
-    "link": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/pace.70470?af=R",
-    "doi": "10.1111/pace.70470",
-    "journal": "PACE",
-    "date": "Oct 26, 2026",
-    "date_ts": 1793015109.0,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Background\n                    Atrial fibrillation (AF) recurrence after catheter ablation remains common. Metabolic dysfunction\u2013associated steatotic liver disease (MASLD) is increasingly recognized as a cardiometabolic condition and has been linked to incident AF, but its association with AF recurrence after catheter ablation remains unclear. This meta\u2010analysis aimed to determine whether MASLD is associated with recurrent AF after catheter ablation\n                  \n                  \n                    Methods\n                    \n                      We searched PubMed, Web of Science, and Scopus till July 2026 for studies that included adults with AF undergoing catheter ablation and compared the risk of AF recurrence between those with and without MASLD. A random\u2010effects model was used to synthesize HRs and corresponding 95% CIs. Between\u2010study variability was evaluated with the\n                      I\n                      2\n                      measure, with additional subgroup analyses stratified by AF type and MASLD diagnostic method.\n                    \n                  \n                  \n                    Results\n                    \n                      Six studies comprising 2921 patients (894 with MASLD) were included. MASLD was significantly associated with an increased risk of AF recurrence after ablation (HR 1.91, 95% CI 1.39\u20132.64;\n                      p\n                      &lt; 0.001), with substantial heterogeneity (\n                      I\n                      2\n                      = 69.7%). The association remained significant in both paroxysmal (HR 1.78, 95% CI 1.36\u20132.33) and persistent AF (HR 1.61, 95% CI 1.26\u20132.05), with no significant subgroup difference (\n                      p\n                      = 0.58). Studies using imaging\u2010based diagnosis of MASLD showed a significant association, whereas the association was not significant when the Fatty Liver Index was used, with no evidence of a difference between diagnostic\u2010method subgroups (\n                      p\n                      = 0.47)\n                    \n                  \n                  \n                    Conclusion\n                    MASLD is associated with a higher risk of AF recurrence after catheter ablation and may help identify patients at greater risk of recurrence. Further prospective studies are needed to provide a more comprehensive understanding of this association."
-  },
-  {
-    "title": "Sedation Versus General Anesthesia During Pediatric Electrophysiology Studies: A Paired Comparison",
-    "link": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/pace.70474?af=R",
-    "doi": "10.1111/pace.70474",
-    "journal": "PACE",
-    "date": "Oct 26, 2026",
-    "date_ts": 1793013667.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Background\n                    Anesthetic strategy may influence tachycardia inducibility during pediatric electrophysiology studies, but direct paired comparisons between sedation and general anesthesia remain limited.\n                  \n                  \n                    Methods\n                    This prospective paired\u2010comparison study included 51 pediatric patients aged 5\u201321 years with supraventricular tachycardia undergoing electrophysiology study under both procedural sedation and general anesthesia during the same session. Procedural sedation consisted of midazolam, fentanyl, and supplemental propofol boluses as needed. General anesthesia was induced with propofol and fentanyl and maintained with sevoflurane. Tachycardia inducibility and electrophysiological parameters were compared between anesthetic conditions using paired analyses.\n                  \n                  \n                    Results\n                    \n                      Overall tachycardia inducibility was higher during sedation than during general anesthesia (40/51 [78.4%] vs. 29/51 [56.9%],\n                      p\n                      = 0.007). No significant differences were observed in atrial effective refractory period, ventricular effective refractory period, atrioventricular nodal Wenckebach point, jump, echo interval, or ventriculoatrial block duration. In patients with atrioventricular nodal reentrant tachycardia, inducibility decreased from 84.0% during sedation to 60.0% during general anesthesia (\n                      p\n                      = 0.109). In the Wolff\u2013Parkinson\u2013White/atrioventricular reentrant tachycardia subgroup, inducibility decreased from 73.1% to 53.8% (\n                      p\n                      = 0.063), and the accessory pathway effective refractory period, measured by extrastimulus pacing, was prolonged under general anesthesia (\n                      p\n                      = 0.018).\n                    \n                  \n                  \n                    Conclusions\n                    Procedural sedation was associated with greater overall tachycardia inducibility than general anesthesia during pediatric electrophysiology studies. The AVNRT and WPW/AVRT subgroups showed numerically lower inducibility under general anesthesia in the same direction as the overall finding, although these subgroup differences did not reach statistical significance. These findings support individualized anesthetic planning that considers the arrhythmia substrate, the need to preserve inducibility for mapping and post\u2010ablation validation, and patient\u2010specific requirements for procedural stability."
-  },
-  {
-    "title": "The Effectiveness and Safety of Deep Sedation Protocols for Pulsed Field Ablation of Atrial Fibrillation",
-    "link": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/pace.70457?af=R",
-    "doi": "10.1111/pace.70457",
-    "journal": "PACE",
-    "date": "Oct 26, 2026",
-    "date_ts": 1793012120.0,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Background\n                    Deep sedation (DS) is increasingly utilized during pulsed field ablation (PFA) for atrial fibrillation (AF), but the optimal electrophysiologist\u2010led sedation regimen remains unclear.\n                  \n                  \n                    Objective\n                    To compare sedative effectiveness and safety of three electrophysiologist\u2010led DS protocols.\n                  \n                  \n                    Methods\n                    In this prospective, single\u2010center study, AF patients undergoing focal\u2010form PFA received (1) midazolam + fentanyl (Midazolam group), (2) flurbiprofen axetil + midazolam + fentanyl (Flurbiprofen group), or (3) dexmedetomidine + fentanyl (Dexmedetomidine group). The primary endpoint was the achievement of the target sedation level at ablation initiation (Ramsay Sedation Score \u22653). Secondary endpoints included intraoperative pain, sedation difficulty, operator satisfaction, and sedation\u2010related adverse events.\n                  \n                  \n                    Results\n                    \n                      166 patients (mean age, 62.2 \u00b1 10.8 years; 62.7% male; 48.2% with paroxysmal AF) were enrolled, with 53, 67, and 46 patients included in the Midazolam, Flurbiprofen, and Dexmedetomidine groups, respectively. The primary outcome occurred more frequently in the Flurbiprofen (73.1%) and Dexmedetomidine (82.6%) groups compared to Midazolam (47.2%) (overall\n                      p\n                      &lt; 0.001); Flurbiprofen and Dexmedetomidine group did not differ significantly. Intraoperative pain scores were lowest with Dexmedetomidine (overall\n                      p\n                      &lt; 0.001). Both Flurbiprofen and Dexmedetomidine groups showed lower sedation difficulty and higher operator satisfaction than the Midazolam group (both overall\n                      p\n                      &lt; 0.001). Dexmedetomidine was associated with more intraoperative hypotension (overall\n                      p\n                      = 0.047).\n                    \n                  \n                  \n                    Conclusion\n                    Electrophysiologist\u2010led DS protocols with Flurbiprofen and Dexmedetomidine were associated with higher target sedation attainment than the specific low\u2010dose Midazolam regimen during PFA, but Dexmedetomidine is linked to higher hypotension rates, warranting caution."
-  },
-  {
-    "title": "Pulmonary Vein Isolation for Atrial Fibrillation in Brugada Syndrome: A Meta\u2010Analysis",
-    "link": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/pace.70473?af=R",
-    "doi": "10.1111/pace.70473",
-    "journal": "PACE",
-    "date": "Oct 26, 2026",
-    "date_ts": 1792998000.0,
-    "tags": [
-      "AFib",
-      "Genetics"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Background\n                    Brugada syndrome (BrS) is an inherited arrhythmogenic disorder responsible for approximately 4% of sudden cardiac deaths. Atrial fibrillation (AF) frequently coexists and increases the risk of inappropriate implantable cardioverter\u2010defibrillator (ICD) therapies. Antiarrhythmic drugs are often limited by proarrhythmic effects, creating an unmet therapeutic need.\n                  \n                  \n                    Purpose\n                    We evaluated whether pulmonary vein isolation (PVI) reduces AF recurrence and provides effective rhythm control in patients with BrS and AF.\n                  \n                  \n                    Methods\n                    We conducted a systematic review and meta\u2010analysis of studies published in PubMed, Embase, Web of Science, and Scopus from inception until February 14, 2026. We included studies reporting outcomes of PVI in patients with BrS and AF. The primary endpoint was freedom from AF after ablation. Secondary endpoints included AF recurrence, changes in inappropriate implantable cardioverter\u2010defibrillator shocks before versus after ablation, and procedural complications. Pooled proportions and risk differences were calculated using random\u2010effects models.\n                  \n                  \n                    Results\n                    A total of 2149 records were initially identified. After screening and eligibility assessment, Five studies comprising 214 participants overall, including 124 patients with BrS or Brugada\u2010type ECG, were included in the final analysis. The mean age of participants ranged from 45.8 \u00b1 15.5 to 57 \u00b1 10 years, and the proportion of male patients ranged from 33.3% to 100% across studies. PVI significantly reduced inappropriate defibrillator shocks (pooled risk difference \u22120.35). Freedom from AF was achieved in 82% of patients. The pooled recurrence rate was 36%. A spontaneous type 1 electrocardiographic pattern was present in 10% of patients, and 32% had a family history of sudden cardiac death. Procedural complications were uncommon across studies.\n                  \n                  \n                    Conclusion\n                    PVI was associated with favorable rhythm\u2010control outcomes and acceptable procedural safety in patients with BrS or Brugada\u2010type ECG and AF. Inappropriate ICD shocks were less frequent after ablation, supporting PVI as a clinically relevant rhythm\u2010control strategy in this challenging population. Larger prospective studies are warranted to confirm these findings."
-  },
-  {
-    "title": "Open\u2010Irrigated Versus Non\u2010Irrigated Catheters in SVT Ablation: Substrate\u2010Specific Outcomes in AVRT and AVNRT",
-    "link": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/pace.70471?af=R",
-    "doi": "10.1111/pace.70471",
-    "journal": "PACE",
-    "date": "Oct 15, 2026",
-    "date_ts": 1792046665.0,
-    "tags": [
-      "VT",
-      "SVT"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Background\n                    Open\u2010irrigated catheters (OIC) provide improved cooling, deeper lesion formation, and enhanced safety during radiofrequency catheter ablation (RFCA). However, comparative evidence regarding substrate\u2010specific outcomes with OIC versus non\u2010irrigated catheters (NIC) for supraventricular tachycardia (SVT) remains limited. This study compared acute ablation success (AAS) and recurrence after first\u2010time RFCA using OIC versus NIC, with particular emphasis on differential outcomes in atrioventricular re\u2010entrant tachycardia (AVRT) and atrioventricular re\u2010entrant tachycardia (AVNRT).\n                  \n                  \n                    Methods\n                    A retrospective cohort of consecutive patients undergoing first\u2010time RFCA for AVNRT or AVRT between 2017 and 2023 was analyzed. Patients were categorized by catheter type (OIC vs. NIC). Primary outcomes were AAS and SVT recurrence during 24\u2010month follow\u2010up. Multivariate logistic regression and Cox proportional hazards models were used for adjusted analyses. Subgroup analyses were performed for AVNRT and AVRT.\n                  \n                  \n                    Results\n                    \n                      Among 302 procedures, OIC were used in 113 (37.4%). Overall AAS was achieved in 85.4% of cases (92.0% OIC vs. 81.5% NIC;\n                      p\n                      = 0.012). Recurrence occurred in 17.9% (7.1% OIC vs. 24.3% NIC;\n                      p\n                      &lt; 0.001). In multivariable analyses, OIC use was independently associated with higher AAS (adjusted RR 1.12; 95% CI 1.05\u20131.20;\n                      p\n                      = 0.001) and lower recurrence (adjusted HR 0.24; 95% CI 0.12\u20130.52;\n                      p\n                      &lt; 0.001). In the AVRT subgroup, OIC use was associated with higher AAS (89.9%\u00a0vs. 76.6%;\n                      p\n                      = 0.014) and lower recurrence (adjusted HR 0.25; 95% CI 0.11\u20130.57;\n                      p\n                      &lt; 0.001), whereas no significant differences were observed in AVNRT.\n                    \n                  \n                  \n                    Conclusions\n                    In this cohort, OIC use was associated with higher AAS and lower recurrence, with the favorable association primarily observed in AVRT rather than AVNRT. These findings support further evaluation of substrate\u2010specific catheter selection, particularly for accessory pathway ablation."
-  },
-  {
-    "title": "Pulsed Field Versus Radiofrequency Ablation of Atrial Fibrillation: Esophageal Lesions and Suspected Gastroparesis",
-    "link": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/pace.70472?af=R",
-    "doi": "10.1111/pace.70472",
-    "journal": "PACE",
-    "date": "Oct 15, 2026",
-    "date_ts": 1792038344.0,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Background\n                    Esophageal mucosal injury and gastroparesis are clinically important complications of radiofrequency ablation (RFA) of atrial fibrillation (AF). Pulsed\u2010field ablation (PFA) is a non\u2010thermal modality that may spare these complications due to its myocardial tissue selectivity.\n                  \n                  \n                    Objectives\n                    We aimed to compare the incidence of endoscopically detected esophageal lesions (EDELs) and suspected gastroparesis between RFA and PFA as the primary endpoints. Secondary endpoints included perioperative complications, procedural parameters, and 365\u2010day clinical outcomes.\n                  \n                  \n                    Methods\n                    Between July 2023 and July 2025, patients undergoing a first\u2010time AF ablation with RFA or PFA were enrolled. RFA was performed using either a QDOT MICRO catheter (Biosense Webster, Inc., Irvine, CA, USA) or a TactiFlex Ablation Catheter, Sensor Enabled (Abbott, Abbott Park, IL, USA), while PFA was performed using the FARAPULSE system or the PulseSelect system. All patients underwent upper gastrointestinal endoscopy on the day after ablation. An EDEL was defined as esophageal erythema, erosion, ulcer, or atrio\u2010esophageal fistula. Suspected gastroparesis was defined as gastric food residue after &gt; 12 h of overnight fasting. Clinical follow\u2010up was performed with 12\u2010lead or Holter electrocardiography.\n                  \n                  \n                    Results\n                    \n                      A total of 84 patients were included (RFA:\n                      n\n                      = 43; PFA:\n                      n\n                      = 41). Esophageal erosion was observed in 2 patients in the RFA group (4.7%) and in none in the PFA group (\n                      p\n                      = 0.49). Suspected gastroparesis occurred in 15 patients treated with RFA (34.9%) and in none treated with PFA (\n                      P\n                      &lt;0.001). All patients were asymptomatic during endoscopy. No other procedural complications were observed in either group. The total procedure time was significantly shorter with PFA (158.5 \u00b1 40.8\u00a0vs. 193.8 \u00b1 38.3\u00a0min,\n                      p\n                      &lt; 0.001), while the fluoroscopy time was longer. At 365 days, atrial arrhythmia recurrence rates were comparable between the two groups (\n                      p\n                      = 0.47).\n                    \n                  \n                  \n                    Conclusions\n                    In this single\u2010center cohort, PFA was associated with a significantly lower incidence of suspected gastroparesis than RFA, and no EDELs were observed in the PFA group. PFA may reduce gastrointestinal injury associated with AF ablation. Further studies are needed to confirm these findings and clarify their clinical significance."
-  },
-  {
-    "title": "Leadless Pacemakers After Transcatheter Aortic Valve Replacement: A Meta\u2010analysis With Time\u2010to\u2010Event Analysis",
-    "link": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/pace.70468?af=R",
-    "doi": "10.1111/pace.70468",
-    "journal": "PACE",
-    "date": "Oct 14, 2026",
-    "date_ts": 1791992193.0,
-    "tags": [
-      "Devices"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Background\n                    Permanent pacemaker implantation is a common complication after transcatheter aortic valve replacement (TAVR). Leadless pacemakers (LPs) may reduce lead\u2010 and pocket\u2010related complications, but their clinical outcomes after TAVR remain uncertain. This systematic review and meta\u2010analysis evaluated the safety and effectiveness of LPs compared with transvenous pacemakers (TVPs).\n                  \n                  \n                    Methods\n                    PubMed, Scopus, and ScienceDirect were searched from inception to June 10, 2026. Randomized and observational studies were included. Random\u2010effects meta\u2010analyses pooled proportions, risk ratios (RRs), and mean differences (MDs). Reconstructed Kaplan\u2013Meier data were used to estimate hazard ratios (HRs).\n                  \n                  \n                    Results\n                    Ten studies involving 10,809 patients (1030 LP and 9779 TVP recipients) were included. The pooled procedural success rate of LP implantation was 98% (95% CI 95%\u201399%). Implantation success was comparable between LP and TVP (RR 1.00, 95% CI 0.98\u20131.02). Sensitivity analysis demonstrated a shorter hospital stay with LP (MD \u22121.37 days, 95% CI \u22122.33 to \u22120.41) and a lower risk of heart failure hospitalization (RR 0.37, 95% CI 0.14\u20130.96). Overall survival did not differ between groups (HR 1.05, 95% CI 0.44\u20131.23), although reconstructed survival curves showed late separation favoring LP. Device\u2010related and vascular complications were comparable between LP and TVP.\n                  \n                  \n                    Conclusions\n                    LP implantation after TAVR demonstrates excellent procedural success and clinical outcomes comparable to TVPs. LPs may reduce hospital stay and heart failure hospitalization, supporting their use as an alternative pacing strategy in appropriately selected patients."
-  },
-  {
-    "title": "Association Between Baseline Cognitive Impairment and Atrial Fibrillation Recurrence After Catheter Ablation",
-    "link": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/pace.70453?af=R",
-    "doi": "10.1111/pace.70453",
-    "journal": "PACE",
-    "date": "Oct 13, 2026",
-    "date_ts": 1791864291.0,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Background\n                    Cognitive impairment is common among patients with atrial fibrillation (AF), yet its prognostic significance in the context of catheter ablation remains unclear.\n                  \n                  \n                    Aims\n                    We aimed to investigate whether baseline cognitive impairment, assessed by the Montreal Cognitive Assessment (MoCA), was associated with post\u2010ablation AF recurrence.\n                  \n                  \n                    Methods\n                    Based on the China\u2010AF Registry, we identified 2692 patients with nonvalvular AF who underwent index catheter ablation and had baseline MoCA assessments from 2022 to 2024. Patients were stratified into mild cognitive impairment (MCI, MoCA \u2264 26) and normal cognition (MoCA &gt; 26) groups. The primary outcome was AF recurrence beyond the blanking period. The secondary outcome was a composite of all\u2010cause death, ischemic stroke, and major bleeding. To adjust for confounding factors, we applied inverse probability of treatment weighting (IPTW) methodology. Weighted Cox proportional hazards models were used to estimate adjusted hazard ratios (aHRs).\n                  \n                  \n                    Results\n                    \n                      After IPTW adjustment, all baseline covariates were well balanced (all standardized mean differences &lt;\u20090.03). Over a median follow\u2010up of 218 days (IQR, 192\u2013376), the MCI group had a significantly higher risk of AF recurrence (aHR\u20091.48; 95% CI, 1.27\u20131.73;\n                      p\n                      \u00a0&lt; \u00a00.001). The composite secondary endpoint did not demonstrate a statistically significant between\u2010group difference (aHR, 1.05; 95% CI, 0.25\u20134.52;\n                      p\n                      = 0.945). The association between baseline MCI and AF recurrence was consistent across all prespecified subgroups (all\n                      p\n                      for interaction\u00a0&gt;\u00a00.05).\n                    \n                  \n                  \n                    Conclusion\n                    In this large prospective registry study, an independent association was observed between baseline cognitive impairment and an elevated risk of post\u2010ablation AF recurrence. Cognitive assessment may be useful for risk stratification but requires external validation.\n                  \n                  \n                    Clinical Trial Registration\n                    Clinicaltrials.gov Identifier: NCT06987825."
-  },
-  {
-    "title": "Timing of Catheter Ablation After Heart Failure Diagnosis for Atrial Fibrillation: A Propensity\u2010Score\u2010Matched Analysis",
-    "link": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/pace.70466?af=R",
-    "doi": "10.1111/pace.70466",
-    "journal": "PACE",
-    "date": "Oct 13, 2026",
-    "date_ts": 1791864189.0,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false,
-    "abstract": "Abstract\n                  \n                    Background\n                    Catheter ablation improves outcomes in patients with atrial fibrillation (AF) and heart failure (HF). However, most of the evidence on the importance of ablation timing has been anchored to AF rather than HF onset, leaving the optimal interval between HF diagnosis and ablation incompletely defined.\n                  \n                  \n                    Objectives\n                    To evaluate the association between the timing of catheter ablation following the first diagnosis of HF and subsequent clinical outcomes in patients with established AF.\n                  \n                  \n                    Methods\n                    We performed a retrospective propensity\u2010score\u2010matched cohort study using the TriNetX Research Network. Adults (\u226518 years) with AF who subsequently developed HF and underwent catheter ablation were included. The primary analysis compared ablation from day 1 through 3 months after HF diagnosis with ablation at least 91 days after HF diagnosis. Propensity\u2010score matching yielded 2,570 patients in each group. Outcomes were assessed for 2 years after ablation and included all\u2010cause mortality, electrical cardioversion, emergency department or inpatient encounters, and HF exacerbation. A 1\u2010year timing threshold and analyses stratified by recorded left ventricular ejection fraction were examined as sensitivity analyses.\n                  \n                  \n                    Results\n                    \n                      Mean follow\u2010up was 549.3\u00b1253.2 days after early ablation and 534.1\u00b1255.3 days after later ablation. Mortality was similar between groups (11.0%\u00a0vs 10.0%; hazard ratio [HR] 1.078, 95% confidence interval [CI] 0.910\u20131.276;\n                      p\n                      = 0.384), as were emergency department or inpatient encounters (66.2%\u00a0vs 65.6%; HR 1.006, 95% CI 0.940\u20131.076;\n                      p\n                      = 0.865). Early ablation was associated with fewer cardioversions (15.0%\u00a0vs 18.6%; HR 0.788, 95% CI 0.689\u20130.901;\n                      p\n                      &lt; 0.001) and fewer HF exacerbation events (39.5%\u00a0vs 46.0%; HR 0.824, 95% CI 0.758\u20130.896;\n                      p\n                      &lt; 0.001). The 1\u2010year timing analysis showed a similar pattern for cardioversion and the HF exacerbation.\n                    \n                  \n                  \n                    Conclusions\n                    Among patients with AF and HF who ultimately underwent ablation, ablation within 3 months of HF diagnosis was associated with fewer subsequent cardioversions and HF exacerbations than ablation performed from day 91 onward. However, there was no significant difference in mortality between the two cohorts. These findings identify the first months after HF diagnosis as a clinically relevant period for reassessing rhythm\u2010control strategy and warrant prospective evaluation of ablation timing after HF recognition."
-  },
-  {
-    "title": "Blanking Period after Atrial Fibrillation Catheter Ablation: A Systematic Review and Meta\u2010Analysis",
-    "link": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/pace.70467?af=R",
-    "doi": "10.1111/pace.70467",
-    "journal": "PACE",
-    "date": "Oct 12, 2026",
-    "date_ts": 1791780548.0,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Background\n                    Atrial arrhythmias that recur within the first 3 months after atrial fibrillation (AF) catheter ablation are conventionally attributed to a \u201cblanking period\u201d and not classified as procedural failure. Accumulating evidence suggests that such early recurrences of atrial tachyarrhythmias (ERAT) may instead predict late recurrence, raising concern that the conventional 3\u2010month window overestimates the duration during which recurrences are benign.\n                  \n                  \n                    Objective\n                    To assess the association between ERAT during each of the first 3 months after AF catheter ablation and late recurrence of atrial tachyarrhythmias (LRAT), and whether this association differs by ablation energy source.\n                  \n                  \n                    Methods\n                    We searched Ovid MEDLINE, Embase, and Web of Science without restriction on date or publication status for studies of AF catheter ablation reporting ERAT during defined intervals of the blanking period, stratified by subsequent LRAT status. Ablation energy sources included radiofrequency, cryoballoon, and pulsed field. The exposure was ERAT during the first, second, and third months after ablation, and the outcome was LRAT. Odds ratios (ORs) with 95% confidence intervals (CIs) were pooled using random\u2010effects models.\n                  \n                  \n                    Results\n                    \n                      Twelve studies comprising 7,751 patients (2,505 with LRAT, 5,246 without) were included. Mean follow\u2010up was 22.0 months, mean age 60.7 years, 25.8% were women, 52.5% had paroxysmal AF, mean CHA\n                      2\n                      DS\n                      2\n                      \u2010VASc score was 2.1, mean left atrial diameter 42.6\u00a0mm, and mean left ventricular ejection fraction 58.1%. ERAT was associated with subsequent LRAT, and the strength of this association increased across the blanking period: month 1 (12 studies; OR 1.76, 95% CI 1.01\u20133.08;\n                      p\n                      = 0.05), month 2 (10 studies; OR 3.46, 95% CI 2.15\u20135.57;\n                      p\n                      &lt; 0.001), and month 3 (10 studies; OR 21.4, 95% CI 10.9\u201342.2;\n                      p\n                      &lt; 0.001). The graded association was reproduced within the radiofrequency and cryoballoon subgroups.\n                    \n                  \n                  \n                    Conclusion\n                    ERAT was associated with subsequent LRAT throughout the blanking period, with a graded relationship that strengthened month by month and was strongest in the third month. These findings support a blanking period shorter than the conventional 3 months."
-  },
-  {
-    "title": "Left Atrial Appendage Occlusion vs Oral Anticoagulation for Stroke Prevention in Atrial Fibrillation: A Meta\u2010Analysis",
-    "link": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/pace.70465?af=R",
-    "doi": "10.1111/pace.70465",
-    "journal": "PACE",
-    "date": "Oct 09, 2026",
-    "date_ts": 1791529200.0,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Background\n                    Left atrial appendage occlusion (LAAO) has emerged as a non\u2010pharmacological alternative to oral anticoagulation (OAC) for stroke prevention in patients with atrial fibrillation (AF). Following the publication of recent CHAMPION\u2010AF and CLOSURE\u2010AF trials, an updated synthesis of evidence is warranted to clarify the long\u2010term comparative efficacy and safety of LAAO versus OAC in patients with AF.\n                  \n                  \n                    Methods\n                    We conducted a systematic review and meta\u2010analysis of randomized controlled trials (RCTs) comparing LAAO with OAC in adults with AF. A comprehensive search of major databases was performed from inception to April 2026. The primary efficacy outcomes were major adverse cardiovascular events (MACE) and stroke. The primary safety outcome was non\u2013procedure\u2010related bleeding. Random\u2010effects models were used to calculate pooled risk ratios (RRs) with 95% confidence intervals (CIs).\n                  \n                  \n                    Results\n                    \n                      Six RCTs including 7,004 patients (3,681 LAAO; 3,323 OAC) were analyzed. No statistically significant difference was observed for MACE (7.5% vs 6.9%; RR 1.03, 95% CI 0.79\u20101.34) or stroke (3.7% vs 3.2%; RR 1.07, 95% CI 0.80\u20101.43). LAAO was associated with a significantly lower risk of non\u2010procedure\u2010related bleeding (9.8% vs 16.7%; RR 0.63, 95% CI 0.52\u20100.77), corresponding to an absolute risk reduction of 6.9% and an approximate number needed to treat of 15 based on crude pooled event rates over the observed trial follow\u2010up. Trial sequential analysis indicated that the accumulated evidence for MACE and stroke remained inconclusive. Comparator\u2010type subgroup analyses showed no significant interaction for MACE (\n                      p\n                      = 0.67) or stroke (\n                      p\n                      = 0.81) between contemporary predominantly\u2010DOAC and VKA comparator trials.\n                    \n                  \n                  \n                    Conclusions\n                    LAAO was associated with lower non\u2010procedure\u2010related bleeding, while no statistically significant differences were observed for MACE or stroke. The available efficacy evidence remains inconclusive regarding equivalence or non\u2010inferiority, and larger trials are needed. These findings support individualized consideration of LAAO when the long\u2010term bleeding burden of anticoagulation is clinically important."
   }
 ]
