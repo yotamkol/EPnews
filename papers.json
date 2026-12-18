@@ -1,5 +1,53 @@
 [
   {
+    "title": "Outcomes According to Direct Oral Anticoagulant Dose-Reduction Criteria in Device-Detected Atrial Fibrillation",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0735109726106329?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC",
+    "date": "Dec 18, 2026",
+    "date_ts": 1797562793.451284,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Marked Shortening of Paced Atrioventricular Delay via Bachmann's Bundle Pacing in LBBAP-CRTD",
+    "link": "https://www.sciencedirect.com/science/article/pii/S266650182600677X?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm O2",
+    "date": "Dec 18, 2026",
+    "date_ts": 1797562792.831157,
+    "tags": [
+      "Devices"
+    ],
+    "hot": false
+  },
+  {
+    "title": "First-in-Human Evaluation of Subcutaneous Cardiac Microcurrent Therapy in Advanced Heart Failure: Primary Results from the C-MIC III Pilot Study",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126030936?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm",
+    "date": "Dec 18, 2026",
+    "date_ts": 1797562792.75868,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Prognostic Value of Right Ventricular Dysfunction in Patients with Electrical Storm",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126030845?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm",
+    "date": "Dec 18, 2026",
+    "date_ts": 1797562792.758554,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
     "title": "A Bright Future for Survivors of ST-Elevation Acute Myocardial Infarction?",
     "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26009709?dgcid=rss_sd_all",
     "doi": null,
@@ -6200,56 +6248,5 @@
     ],
     "hot": false,
     "abstract": "ABSTRACT\n                  \n                    Background\n                    The clinical significance of adding vein of Marshall ethanol infusion (VoM\u2010EI) and mitral isthmus (MI) ablation to left atrial posterior wall isolation (LAPWI) during repeat ablation for atrial fibrillation (AF) despite durable pulmonary vein isolation (PVI) remains unclear. We assessed whether this combined strategy improves sinus rhythm maintenance.\n                  \n                  \n                    Methods\n                    We retrospectively analyzed 80 consecutive patients with AF who underwent repeat ablation despite durable PVI after prior PVI\u2010only procedures and received either LAPWI plus VoM\u2010EI and MI ablation or LAPWI alone.\n                  \n                  \n                    Results\n                    \n                      Of the 80 patients, 27 underwent LAPWI plus VoM\u2010EI and MI ablation (VoM\u2010EI group) and 53 underwent LAPWI alone (control group). During a median follow\u2010up of 591.5 days, freedom from atrial tachyarrhythmia recurrence did not differ significantly in the overall cohort on unadjusted analysis but was higher in the VoM\u2010EI group among patients with persistent AF (log\u2010rank\n                      p\n                      = 0.041). After multivariable adjustment, the combined strategy was associated with a lower risk of atrial tachyarrhythmia recurrence in patients with persistent AF (hazard ratio [HR] 0.38; 95% confidence interval [CI] 0.14\u20130.92;\n                      p\n                      = 0.03) and in the overall cohort (HR 0.37; 95% CI 0.14\u20130.86;\n                      p\n                      = 0.02), mainly driven by persistent AF. Propensity score matching showed a similar association (HR 0.29; 95% CI 0.11\u20130.75;\n                      p\n                      = 0.01). Major complication rates did not differ between the groups.\n                    \n                  \n                  \n                    Conclusions\n                    In patients with persistent AF despite durable PVI, adding VoM\u2010EI and MI ablation to LAPWI was associated with lower atrial tachyarrhythmia recurrence than LAPWI alone. Because the two components were applied together, this finding is hypothesis\u2010generating."
-  },
-  {
-    "title": "Inappropriate ICD Therapy Due to Double Counting from a Dislodged Defibrillator Lead",
-    "link": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/pace.70484?af=R",
-    "doi": "10.1111/pace.70484",
-    "journal": "PACE",
-    "date": "Oct 27, 2026",
-    "date_ts": 1793101674.0,
-    "tags": [
-      "Devices"
-    ],
-    "hot": false,
-    "abstract": "A 50-year-old woman with mitral valve prolapse and mitral annular disjunction underwent dual chamber Implantable Cardioverter-Defibrillator (Gallant DR, St. Jude Medical [Abbott], St. Paul, MN, USA) 4 months ago for secondary prevention after recurrent ventricular tachycardia. Three months All rights reserved, including rights for text and data mining and training of artificial intelligence technologies or similar technologies."
-  },
-  {
-    "title": "Discrimination and the HALP Score in Device\u2010Related Complications",
-    "link": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/pace.70479?af=R",
-    "doi": "10.1111/pace.70479",
-    "journal": "PACE",
-    "date": "Oct 27, 2026",
-    "date_ts": 1793101578.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Capture Verification in Left Bundle Branch Area Pacing: Reporting Gaps and a Practical Framework",
-    "link": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/pace.70477?af=R",
-    "doi": "10.1111/pace.70477",
-    "journal": "PACE",
-    "date": "Oct 27, 2026",
-    "date_ts": 1793100798.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Background\n                    Left bundle branch area pacing (LBBAP) comprises two physiologically distinct interventions: left bundle branch pacing (LBBP), which captures the conduction system, and left ventricular septal pacing (LVSP), which captures septal myocardium only. How consistently studies document which was achieved is unknown.\n                  \n                  \n                    Methods\n                    We searched PubMed/MEDLINE, Europe PMC, and OpenAlex to June 21, 2026, and audited the eligible studies against ten prespecified reporting items, four primary and six supporting. Screening and extraction were independent and in duplicate. A continuous 0\u2013100 score, threshold sensitivity analyses, and stratification were post hoc.\n                  \n                  \n                    Results\n                    \n                      An explicit capture definition was reported in 43 of 46 studies (93%), a numerator with denominator in 32 (70%), and outcomes by capture status in 18 (39%). LBBP, LVSP, and indeterminate capture were separated in one study (2%). Independent adjudication was described in two (4%), follow\u2010up reassessment in seven (15%), and programmed output in three (7%). No study reported all four primary items with at least four supporting items; the median score was 43.3. Across seven alternative thresholds, six studies (13%) qualified at most. Studies from 2024 to 2026 scored higher than those from 2020 to 2023 (median 55.0 vs. 36.7;\n                      p\n                      = 0.015), although reporting of adjudication did not improve and reporting of reassessment only marginally. These comparisons were exploratory and unadjusted for multiplicity.\n                    \n                  \n                  \n                    Conclusions\n                    In LBBAP studies with extractable capture information, capture verification is reported inconsistently and is often not separated from procedural success. We propose a reporting framework and an exploratory, author\u2010derived capture\u2010confidence score."
-  },
-  {
-    "title": "New\u2010Onset Atrial Fibrillation After Typical Flutter Ablation: Risk\u2010Stratified Monitoring Using Implantable Loop Recorders",
-    "link": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/pace.70478?af=R",
-    "doi": "10.1111/pace.70478",
-    "journal": "PACE",
-    "date": "Oct 27, 2026",
-    "date_ts": 1793100441.0,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Background\n                    Atrial flutter and atrial fibrillation (AF) arise from a common arrhythmogenic atrial substrate and frequently coexist in the same patient over the course of their lifetime. We aimed to examine the true incidence and risk factors associated with new\u2010onset AF after successful typical atrial flutter ablation in a real\u2010world population.\n                  \n                  \n                    Methods\n                    We performed a single\u2010center retrospective cohort study of adults who underwent atrial flutter ablation and received an implantable loop recorder (ILR) between 2019 and 2024 as part of a systematic post\u2010ablation monitoring practice. Demographic and clinical variables were collected from the electronic medical record system. Cox proportional\u2010hazards models and multivariable logistic regression were employed to identify independent predictors of AF, while the cumulative incidence of AF was estimated using the Kaplan\u2013Meier method, and clinically relevant risk thresholds were subsequently derived.\n                  \n                  \n                    Results\n                    \n                      Among 95 patients (mean age 69.5 \u00b1 7.9 years; 77.9% male; mean CHA\n                      2\n                      DS\n                      2\n                      \u2010VASc 3.3) followed for a median of 44.7 months (IQR 34.5\u201349.0), AF was detected in 61 (64.2%). By Kaplan\u2013Meier estimation the cumulative incidence of AF was 30% at 3 months, 46% at 1 year, and 58% at 2 years; the median time to detection among affected patients was 124 days (IQR 13\u2013385). Patients with detected AF had a larger left atrial volume index (LAVI; 35.2\u00a0vs. 28.2\u00a0mL/m\n                      2\n                      ,\n                      p\n                      &lt;0.001) and lower LVEF (53.1%\u00a0vs. 59.6%,\n                      p\n                      &lt;0.001) as well as higher incidence of heart failure (\n                      p\n                      = 0.032). LAVI (adjusted OR 1.10 per mL/m\n                      2\n                      , 95% CI 1.03\u20131.17;\n                      p\n                      = 0.006) and a reduced LVEF (\u226450%; adjusted OR 9.2, 95% CI 1.9\u201344.5;\n                      p\n                      = 0.006) were independent predictors (AUC 0.79), and both remained independent in a Cox model (LAVI adjusted HR 1.04 per mL/m\n                      2\n                      ; LVEF \u226450% adjusted HR 2.2, 95% CI 1.3\u20133.9). A LAVI threshold of \u226526\u00a0mL/m\n                      2\n                      functioned as a rule\u2010out (sensitivity 92%), whereas LVEF \u226450% functioned as a rule\u2010in (specificity 94%, PPV 92%); no single threshold or combination achieved both high sensitivity and high specificity. On stratified analysis the 2\u2010year cumulative incidence of AF was 70% versus 20% above and below the LAVI threshold (log\u2010rank\n                      p\n                      &lt;0.001) and 73% versus 53% by the LVEF threshold (\n                      p\n                      = 0.001).\n                    \n                  \n                  \n                    Conclusions\n                    Continuous post\u2010ablation monitoring revealed AF in roughly two\u2010thirds of patients after flutter ablation, often emerging several months following the procedure. More advanced atrial remodeling and impaired ventricular function were independent predictors of higher risk, providing practical and accessible thresholds to guide clinical decisions about which patients warrant prolonged rhythm surveillance and anticoagulation reinitiation after flutter ablation."
   }
 ]
