@@ -1,5 +1,54 @@
 [
   {
+    "title": "Beyond the septum \u2013 Subacute lead perforation into lung parenchyma after left bundle branch pacing",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126030948?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm",
+    "date": "Dec 19, 2026",
+    "date_ts": 1797648985.391427,
+    "tags": [
+      "Devices"
+    ],
+    "hot": false
+  },
+  {
+    "title": "A Novel Waveform for the Pentaspline Pulsed Field Ablation System: Preclinical Evaluation of Lesion Morphometry, Hemolysis, and the Rationale for Reduced Application Requirements",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126030961?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm",
+    "date": "Dec 19, 2026",
+    "date_ts": 1797648985.391379,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Hidden Heating During Pulsed Field Ablation Adjacent to Left Atrial Appendage Closure Device: Importance of Integrated Temperature Monitoring",
+    "link": "https://www.sciencedirect.com/science/article/pii/S154752712603095X?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm",
+    "date": "Dec 19, 2026",
+    "date_ts": 1797648985.391342,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Artificial Intelligence ECG estimated Biological Age Gap Trajectories and Prognostic Value After Atrial Fibrillation Ablation",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126030973?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm",
+    "date": "Dec 19, 2026",
+    "date_ts": 1797648985.391204,
+    "tags": [
+      "AFib",
+      "AI"
+    ],
+    "hot": false
+  },
+  {
     "title": "Outcomes According to Direct Oral Anticoagulant Dose-Reduction Criteria in Device-Detected Atrial Fibrillation",
     "link": "https://www.sciencedirect.com/science/article/pii/S0735109726106329?dgcid=rss_sd_all",
     "doi": null,
@@ -46,6 +95,98 @@
       "Other"
     ],
     "hot": false
+  },
+  {
+    "title": "The Predictive Value of Myocardial Strain for Ventricular Remodeling After Left Bundle Branch Pacing",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/pace.70527?af=R",
+    "doi": "10.1111/pace.70527",
+    "journal": "PACE",
+    "date": "Dec 18, 2026",
+    "date_ts": 1797561489.0,
+    "tags": [
+      "Devices"
+    ],
+    "hot": false,
+    "abstract": "ABSTRACT\n                  \n                    Objective\n                    This study aimed to evaluate the predictive value of left ventricular myocardial strain parameters derived from cardiac magnetic resonance (CMR) for echocardiographic response after left bundle branch pacing (LBBP) in patients with left bundle branch block (LBBB).\n                  \n                  \n                    Methods\n                    This retrospective cohort study enrolled patients with heart failure who had LBBB and left ventricular ejection fraction (LVEF) \u226435%, underwent CMR examination, and received successful LBBP device implantation at The First Affiliated Hospital of Nanjing Medical University from March 2018 to April 2025. CMR\u2010derived myocardial strain indices, including peak radial, circumferential and longitudinal strains, were obtained for the global left ventricle, interventricular septum and lateral wall. Super\u2010response was defined based on echocardiographic findings at 6\u2010month follow\u2010up after LBBP: an absolute increase in LVEF of \u226520 percentage points, or a 6\u2010month post procedural LVEF &gt;50%. Linear regression was performed to construct prediction models for the percentage reduction in left ventricular end\u2010systolic volume (LVESV) and the magnitude of LVEF improvement. Binary logistic regression analysis was applied to identify independent predictors of super\u2010response following LBBP.\n                  \n                  \n                    Results\n                    A total of 103 patients were finally included in this study. The overall super\u2010response rate after LBBP was 50.5%. Compared with myocardial strain at other locations, peak radial strain of the left ventricular lateral wall showed a positive linear correlation with the magnitude of LVESV reduction and LVEF improvement. Specifically, each 1% decrease in lateral wall peak radial strain corresponded to a 0.79% reduction in the magnitude of LVESV reduction and a 0.39% reduction in the magnitude of LVEF improvement. Peak radial strain of the left ventricular lateral wall exhibited good predictive performance for super\u2010response, with an area under the receiver operating characteristic curve (AUC) of 0.901. Using the cutoff value of 17.4% determined by the Youden index, the super\u2010response rate decreased to 15.1% among patients with lateral wall peak radial strain &lt;17.4%.\n                  \n                  \n                    Conclusion\n                    The peak radial strain parameter of the left ventricular lateral wall measured by CMR has a certain predictive value for forecasting the echocardiographic response to LBBP in patients with LBBB."
+  },
+  {
+    "title": "Atrial Arrhythmia Recurrence After Atrial Fibrillation Ablation in Hypertrophic Cardiomyopathy: A Repeat Ablation Study",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/pace.70528?af=R",
+    "doi": "10.1111/pace.70528",
+    "journal": "PACE",
+    "date": "Dec 18, 2026",
+    "date_ts": 1797561459.0,
+    "tags": [
+      "AFib",
+      "Genetics"
+    ],
+    "hot": false,
+    "abstract": "ABSTRACT\n                  \n                    Background\n                    Patients with hypertrophic cardiomyopathy (HCM) are at high risk for atrial fibrillation (AF), and atrial arrhythmia (AA) recurrence after catheter ablation remains frequent. Data on mechanisms underlying recurrence and on pulmonary vein isolation (PVI) durability in this setting remain scarce.\n                  \n                  \n                    Methods\n                    This retrospective multicenter study included HCM patients with AA recurrence after an initial AF ablation, who underwent repeat ablation with left atrial 3D electroanatomic mapping (EAM). Procedural data, PV reconnection, mapped arrhythmias, and outcomes during follow\u2010up were analyzed.\n                  \n                  \n                    Results\n                    Among 23 patients (mean age 59 \u00b1 12 years, 26% female), the clinical recurrence was AF in 16 (70%) and an organized AA in 7 (30%). At least one PV was reconnected in 74% of patients, and 36% of all PVs were reconnected. Left atrial reentrant tachycardias were mapped in 48% of patients, including 5 of 16 with clinical AF. Repeat ablation was performed with PFA in 48% and radiofrequency in 52%; PV re\u2010isolation was performed in 74% of patients and extra\u2010PV lesions in 61%. Over a median follow\u2010up of 40 months, 87% had AA recurrence. Estimated AA\u2010free survival at 3, 6, and 12 months was 82.6%, 65.2%, and 34.8% without a blanking period, and 40.9% at 12 months with a 3\u2010month blanking period. A third ablation was performed in 70%.\n                  \n                  \n                    Conclusions\n                    In this selected cohort of HCM patients undergoing repeat ablation, PV reconnection and mappable left atrial tachycardias were frequent. Long\u2010term rhythm control remained suboptimal, with a frequent need for multiple procedures. These descriptive findings are hypothesis\u2010generating."
+  },
+  {
+    "title": "Biventricular Pacing Versus Left Bundle Branch Area Pacing for Device Upgrade in Pacing\u2010Induced Cardiomyopathy",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/pace.70529?af=R",
+    "doi": "10.1111/pace.70529",
+    "journal": "PACE",
+    "date": "Dec 18, 2026",
+    "date_ts": 1797561363.0,
+    "tags": [
+      "Genetics"
+    ],
+    "hot": false,
+    "abstract": "ABSTRACT\n                  \n                    Background\n                    Chronic right ventricular pacing may cause pacing\u2010induced cardiomyopathy (PICM) due to electrical dyssynchrony and adverse ventricular remodeling. Upgrading to biventricular pacing (BVP) or left bundle branch area pacing (LBBAP) has been proposed as a strategy to restore more physiological ventricular activation.\n                  \n                  \n                    Objective\n                    To compare BVP versus LBBAP in terms of procedural, echocardiographic, and clinical outcomes in a population of PICM patients.\n                  \n                  \n                    Methods\n                    This retrospective cohort study included PICM patients who underwent device upgrade at our center between 2010 and 2024, comprising two sequential cohorts based on the pacing strategy. Baseline and procedural characteristics were analyzed, as well as follow\u2010up outcomes (left ventricular ejection fraction [LVEF], NYHA class, and NT\u2010proBNP levels), and the composite endpoint of heart failure hospitalization or all\u2010cause mortality.\n                  \n                  \n                    Results\n                    \n                      Forty\u2010seven patients were included: 26 underwent BVP and 21 LBBAP. LBBAP was associated with shorter procedure and fluoroscopy times, and shorter paced QRS duration (\n                      p\n                      &lt; 0.05). Both strategies resulted in significant improvements in LVEF, NT\u2010proBNP levels, and functional class, with no significant differences between groups. Worsening tricuspid regurgitation occurred in three LBBAP patients, including one who progressed to severe regurgitation. No significant difference was observed in the composite endpoint of heart failure hospitalization or all\u2010cause mortality.\n                    \n                  \n                  \n                    Conclusion\n                    In this retrospective cohort of patients with PICM, both BVP and LBBAP upgrades were associated with substantial improvements in LVEF. LBBAP was associated with shorter procedure and fluoroscopy times and narrower paced QRS duration."
+  },
+  {
+    "title": "Intraprocedural 180\u00b0 Rotation\u2010Dislodgement of Atrial Leadless Pacemaker: Snare Retrieval, i2i Unpairing, Reimplantation",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/pace.70524?af=R",
+    "doi": "10.1111/pace.70524",
+    "journal": "PACE",
+    "date": "Dec 18, 2026",
+    "date_ts": 1797561359.0,
+    "tags": [
+      "Devices"
+    ],
+    "hot": false,
+    "abstract": "ABSTRACT\n                  Intraprocedural dislodgement of an atrial leadless pacemaker is an uncommon yet clinically significant complication. Several reports have described percutaneous retrieval and reimplantation for atrial leadless pacemaker migration into the right ventricle. We report a 63\u2010year\u2010old woman with sinus node dysfunction who underwent implantation of the Aveir DR dual\u2010chamber leadless pacemaker system. Before catheter\u2010laboratory discharge, atrial loss of capture was identified, and fluoroscopy confirmed intraprocedural dislodgement with 180\u00b0 rotation of the Aveir AR into the right ventricle. Early warning findings included V\u2010marker shift after release and relatively low impedance. Multiple attempts with the proprietary tri\u2010loop snare failed. Successful extraction was achieved using a single\u2010loop gooseneck snare with a multipurpose catheter and deflectable sheath; visual inspection demonstrated permanent elongation\u2010deformation of the fixation helix. To interrupt residual implant\u2010to\u2010implant (i2i) communication between the explanted damaged atrial device and the intracorporeal Aveir VR, the explanted pacemaker was positioned on the patient's chest within 75\u00a0mm of the ventricular unit and fully wrapped with conductive paste and medical ultrasonic coupling for off\u2010label ex\u2010vivo unpairing. A new Aveir AR was implanted at the base of the right atrial appendage (RAA). Despite elevated acute pacing thresholds with intermittent capture, persistently robust current of injury (COI) and a rising\u2010impedance trend supported retention of this implant site. Pacing thresholds improved spontaneously. Follow\u2010up at 24\u00a0hours, 1\u00a0month, and 3\u00a0months showed stable atrial pacing parameters without procedural\u2010related complications. This case highlights practical warning signs for impending dislodgement, rescue retrieval strategies for a 180\u00b0\u2010rotated leadless device, and a novel off\u2010label ex\u2010vivo maneuver to disrupt i2i communication enabling same\u2010session reimplantation."
+  },
+  {
+    "title": "Combined PECS II and Parasternal Intercostal Plane Block versus Local Anesthesia for ICD Implantation",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/pace.70526?af=R",
+    "doi": "10.1111/pace.70526",
+    "journal": "PACE",
+    "date": "Dec 18, 2026",
+    "date_ts": 1797560276.0,
+    "tags": [
+      "Devices"
+    ],
+    "hot": false,
+    "abstract": "ABSTRACT\n                  \n                    Background\n                    Pain during cardiac implantable electronic device (CIED) implantation is usually managed with local anesthetic infiltration with or without intravenous sedation; however, inadequate analgesia and sedation\u2010related adverse effects remain clinically relevant, particularly in elderly and heart failure patients. Ultrasound\u2010guided fascial plane blocks may provide more comprehensive thoracic wall analgesia. We compared combined ultrasound\u2010guided PECS II and parasternal intercostal nerve block with conventional local anesthesia during CIED implantation.\n                  \n                  \n                    Methods\n                    \n                      In this prospective single\u2010center controlled study, 53 consecutive patients undergoing primary\u2010prevention single\u2010lead implantable cardioverter\u2010defibrillator implantation were allocated to regional block (\n                      n\n                      \u00a0=\u00a028) or conventional local anesthesia (\n                      n\n                      \u00a0=\u00a025). All procedures were performed by the same operator using an identical technique and device type. Total anesthetic volume was standardized to 25\u00a0mL. The primary endpoint was intraoperative pain assessed by visual analog scale (VAS). Secondary endpoints included 6\u2010h pain, rescue sedation requirement, procedural duration, complications, and patient satisfaction.\n                    \n                  \n                  \n                    Results\n                    \n                      Intraoperative pain was significantly lower in the regional block group (median VAS 1 [0\u20132] vs. 4 [3\u20135],\n                      p\n                      \u00a0&lt;\u00a00.001). Rescue sedation was required in 7% versus 44% of patients (p = 0.003). Six\u2010h pain scores were also lower (1 [0\u20132] vs. 3 [2\u20134],\n                      p\n                      \u00a0&lt;\u00a00.001). Procedural duration was similar (\n                      p\n                      \u00a0&gt;\u00a00.05). No major complications occurred. Patient satisfaction was higher in the regional block group (9.1 \u00b1 0.8\u00a0vs. 7.3 \u00b1 1.2,\n                      p\n                      \u00a0&lt;\u00a00.001).\n                    \n                  \n                  \n                    Conclusion\n                    Combined ultrasound\u2010guided PECS II and parasternal intercostal nerve block was associated with lower intraoperative and early postoperative pain scores, a lower requirement for rescue sedation, and higher patient satisfaction during primary\u2010prevention ICD implantation. These findings relate to the intraoperative and first 6 postoperative hours and warrant further validation in larger randomized studies."
+  },
+  {
+    "title": "Proposed OutcomeS for Interventional Trials In Ventricular Tachycardia: POSITI-VT a multi-national survey by the European Heart Rhythm Association",
+    "link": "https://doi.org/10.1093/europace/euag364",
+    "doi": "10.1093/europace/euag364",
+    "journal": "EP Europace",
+    "date": "Dec 18, 2026",
+    "date_ts": 1797552000.0,
+    "tags": [
+      "VT"
+    ],
+    "hot": false,
+    "abstract": "Abstract\n                  \n                    Background/Aims\n                    Outcome reporting after ventricular tachycardia (VT) ablation is heterogeneous and physician defined, limiting comparisons and potentially overlooking outcomes important to patients. We aimed to identify patient and physician priorities to inform development of a standardized core outcome set.\n                  \n                  \n                    Methods\n                    Two multinational online surveys were conducted through the European Heart Rhythm Association Scientific Initiatives Committee. Physicians rated acute procedural and long-term outcomes, while patients with prior VT ablation reported concerns, expectations, and perceived benefits. Data were summarized using counts, percentages, medians, and interquartile ranges. Comparisons used Mann\u2013Whitney U, Kruskal\u2013Wallis, chi-square, or Fisher\u2019s exact tests.\n                  \n                  \n                    Results\n                    The physician survey included 189 respondents, predominantly electrophysiologists (96.3%) practising in Europe (80.4%). The patient survey included 633 respondents, of whom 229 (42.4%) had undergone VT ablation. Physicians prioritized non-inducibility of clinical VT (94.7%) and major procedural complications (91.0%) as acute outcomes. Long-term priorities included VT storm (95.7%), VT recurrence requiring implantable cardioverter-defibrillator (ICD) therapy (94.7%), arrhythmic death (94.1%), ICD shock (92.0%), and VT burden (83.3%). Although 72.3% considered patient-reported outcomes critically important, 63.5% considered existing instruments inadequate. Patients frequently reported improved quality of life (62.1%), daily functioning (57.9%), and participation in social activities (56.8%). Prior ICD shock increased the importance of freedom from shock-related worry during daily activities and exercise (both p&amp;lt;0.001). Quality of life showed the closest alignment.\n                  \n                  \n                    Conclusion\n                    Patients and physicians identified overlapping but distinct measures of VT ablation success. These findings provide candidate outcomes for consensus development of a minimum core outcome set supporting consistent trial comparisons while reflecting stakeholder priorities."
+  },
+  {
+    "title": "Atrial Fibrillation and Stroke: Personalised Decision Making for Effective and Safe Management",
+    "link": "https://doi.org/10.1093/europace/euag362",
+    "doi": "10.1093/europace/euag362",
+    "journal": "EP Europace",
+    "date": "Dec 18, 2026",
+    "date_ts": 1797552000.0,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false,
+    "abstract": "Abstract\n                  Stroke prevention has been central to atrial fibrillation (AF) management since epidemiological studies established the link between AF and ischaemic stroke. The introduction of direct oral anticoagulants (DOACs) has profoundly changed clinical practice over the past 15 years, but the context in which thromboembolic risk is assessed and managed has also changed substantially. On one hand, the absolute risk of stroke appears to be lower in contemporary cohorts. AF is increasingly detected through screening, wearable devices and cardiac implantable electronic devices, often in patients with a low arrhythmic burden. On the other hand, people with AF are older and more likely to have multimorbidity, polypharmacy, frailty and cognitive decline\u2014factors that affect stroke and bleeding risk, as well as the net clinical benefit of oral anticoagulation (OAC). Recent trials have also reshaped the role of left atrial appendage closure (LAAC). Factor XI inhibitors are being investigated as potentially safer alternatives to DOACs, and increasing attention is being paid to patients who experience a stroke despite receiving OAC. This State-of-the-Art review examines the evolving relationship between AF and stroke, the influence of clinical complexity on decision-making, the limitations of current anticoagulants and the potential of factor XI inhibitors, the role of digital technologies, and approaches to breakthrough stroke. We propose that stroke prevention in AF should be personalised and dynamic, delivered through holistic or integrated care."
   },
   {
     "title": "A Bright Future for Survivors of ST-Elevation Acute Myocardial Infarction?",
@@ -167,6 +308,19 @@
       "Other"
     ],
     "hot": false
+  },
+  {
+    "title": "RE-VOLT: REtrospektive VOLT registry Real-world European Experience with Balloon-in-Basket PFA",
+    "link": "https://doi.org/10.1093/europace/euag363",
+    "doi": "10.1093/europace/euag363",
+    "journal": "EP Europace",
+    "date": "Dec 17, 2026",
+    "date_ts": 1797465600.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false,
+    "abstract": "Abstract\n                  \n                    Background\n                    Pulsed field ablation(PFA) has emerged as a novel non-thermal modality for atrial fibrillation(AF) ablation. The balloon-in-basket(BiB) system combines mapping and ablation in a single platform. However, multicenter real-world data remain limited.\n                  \n                  \n                    Objective\n                    To evaluate procedural characteristics, acute efficacy, safety, and mid-term rhythm outcomes of BiB-PFA in a large European multicenter registry.\n                  \n                  \n                    Methods\n                    RE-VOLT is a retrospective registry of consecutive patients undergoing pulmonary vein isolation (PVI) with the BiB system at 15 high-volume European centers.\n                  \n                  \n                    Results\n                    Among 786 patients (median age 66 years, 34.8% female, 58.7% paroxysmal AF), 95.7% underwent de novo ablation. Procedures were performed under conscious sedation(22.9%), deep sedation(41.7%), or general anesthesia(35.4%). Median procedure duration was 57[46\u201372] minutes. Acute PVI was achieved in all patients. Additional ablation targeted the posterior wall(17.3%), cavotricuspid isthmus(3.9%), anterior line(2.7%), and superior vena cava(2.2%). Three intraprocedural complications occurred(0.4%), including one major event (coronary vasospasm during cavotricuspid isthmus ablation). Major postprocedural complications occurred in two patients(0.3%), both requiring vascular intervention. Follow-up was available in 574 patients(73.0%), with a median duration of 243[120\u2013362] days. Freedom from atrial tachyarrhythmia at 12 months was 74.6%(Kaplan\u2013Meier). Among patients with recurrence, 74% had AF and 26% had atrial tachycardia. At repeat ablation, 83.3% of reassessed PVs remained isolated.\n                  \n                  \n                    Conclusions\n                    In this European multicenter registry, BiB-PFA was associated with high acute procedural success, short procedure duration, and a low complication rate. The system accommodated different sedation strategies in routine clinical practice, while available follow-up data suggest promising mid-term rhythm outcomes."
   },
   {
     "title": "Catheter Ablation for Asymptomatic Atrial Fibrillation",
@@ -2231,6 +2385,18 @@
     ],
     "hot": false,
     "abstract": "ABSTRACT\n                  \n                    Background\n                    Pulsed field ablation (PFA) has emerged as a promising therapeutic modality for atrial fibrillation (AF) ablation, owing to its favorable safety profile and inherent tissue selectivity. Nevertheless, the cough reflex\u2014a phenomenon rarely encountered during conventional thermal ablation\u2014has been increasingly recognized as a distinctive procedural occurrence in the context of PFA. The incidence, underlying determinants, and device\u2010specific variability of this response remain insufficiently characterized in the existing literature.\n                  \n                  \n                    Methods\n                    \n                      A total of 105 consecutive patients undergoing pulmonary vein isolation were enrolled across three PFA systems (FARAPULSE,\n                      n\n                      \u2009=\u200930; PulseSelect,\n                      n\n                      \u2009=\u200950; VARIPULSE,\n                      n\n                      \u2009=\u200925). All procedures were performed under deep sedation utilizing propofol, with flunitrazepam administered as clinically indicated. The cough reflex was systematically graded using a 3\u2010point scale (0\u2009=\u2009absence of cough, 1\u2009=\u2009mild cough without appreciable body movement, 2\u2009=\u2009strong cough with significant body movement). Clinical characteristics, procedural parameters, and outcomes were subsequently compared across groups.\n                    \n                  \n                  \n                    Results\n                    \n                      PulseSelect was significantly associated with a more pronounced cough reflex relative to FARAPULSE (\n                      p\n                      \u2009=\u20090.006), with mean cough scores of 1.0 and 0.6, respectively. The incidence of strong cough was 64% with PulseSelect, 33% with FARAPULSE, and 44% with VARIPULSE. Severe coughing was significantly associated with male sex (94% vs. 63%,\n                      p\n                      \u2009&lt;\u20090.001), younger age (58\u2009\u00b1\u200912 vs. 66\u2009\u00b1\u20099.5 years,\n                      p\n                      \u2009&lt;\u20090.001), and elevated body mass index (25\u2009\u00b1\u20093.5 vs. 23\u2009\u00b1\u20093.4\u2009kg/m\n                      2\n                      ,\n                      p\n                      \u2009=\u20090.005). No significant association was identified between severe coughing and AF recurrence or total procedural duration. The incidence of asymptomatic cerebral infarction did not differ significantly among the three groups.\n                    \n                  \n                  \n                    Conclusions\n                    The cough reflex observed during PFA is most pronounced in patients treated with PulseSelect. Patient\u2010specific characteristics, including male sex, younger age, and elevated body mass index, were found to be significantly associated with severe coughing. These findings may provide valuable guidance for device selection and the optimization of sedation strategies aimed at enhancing procedural stability."
+  },
+  {
+    "title": "Low blood pressure phenotype underpins tilt test positivity but not the haemodynamic response in reflex syncope",
+    "link": "https://doi.org/10.1093/europace/euag324",
+    "doi": "10.1093/europace/euag324",
+    "journal": "EP Europace",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
   },
   {
     "title": "The combined cardiovascular disease\u2013clinical cardiac electrophysiology alternative training pathway: A fellows-in-training perspective",
@@ -6081,172 +6247,5 @@
       "AI"
     ],
     "hot": false
-  },
-  {
-    "title": "Rescue Left Bundle Branch Area Pacing in a Patient with Late Loss of CRT Response after Long-Term Super-Response",
-    "link": "https://doi.org/10.1016/j.hrcr.2026.11.021",
-    "doi": "10.1016/j.hrcr.2026.11.021",
-    "journal": "Heart Rhythm Case Rep",
-    "date": "Nov 01, 2026",
-    "date_ts": 1793491200.0,
-    "tags": [
-      "Devices"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Extravascular ICD Implantation in a Pacing-Dependent Patient with Congenitally Corrected Transposition of the Great Arteries and Dextrocardia",
-    "link": "https://doi.org/10.1016/j.hrcr.2026.11.024",
-    "doi": "10.1016/j.hrcr.2026.11.024",
-    "journal": "Heart Rhythm Case Rep",
-    "date": "Nov 01, 2026",
-    "date_ts": 1793491200.0,
-    "tags": [
-      "Devices"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Subcutaneous Defibrillator for Primary Prevention in Chronic Kidney Disease Stage 3\u20135: The Single\u2010Arm STEADIED Study",
-    "link": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/pace.70489?af=R",
-    "doi": "10.1111/pace.70489",
-    "journal": "PACE",
-    "date": "Oct 31, 2026",
-    "date_ts": 1793431919.0,
-    "tags": [
-      "SCD"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Background\n                    Prospective data on the subcutaneous implantable cardioverter\u2010defibrillator (S\u2010ICD) in chronic kidney disease (CKD) are lacking. We estimated the rate of appropriate ICD therapy with the S\u2010ICD in CKD stage 3\u20135 with left ventricular ejection fraction (LVEF)\u00a0\u2264\u00a035%.\n                  \n                  \n                    Methods\n                    \n                      In this single\u2010arm exploratory study, adults with CKD stage 3\u20135 and a guideline\u2010based primary\u2010prevention indication received an EMBLEM MRI S\u2010ICD at eight Korean centers. The primary endpoint, appropriate ICD therapy, was hypothesized at 18% versus a historical rate of 7.8% (\n                      \u03b1\n                      = 0.05, 80% power, planned\n                      N\n                      = 77; exact binomial test).\n                    \n                  \n                  \n                    Results\n                    \n                      The study was terminated early after 39 patients (51% of target; achieved power \u224861%). Mean LVEF was 27.8% and median eGFR 11.7\u00a0mL/min/1.73 m\n                      2\n                      ; 71.8% had CKD stage 5 and 69.2% were on hemodialysis. Over a median follow\u2010up of 361 days, appropriate ICD therapy occurred in 2 patients (5.1%; 95% CI, 1.4\u201316.9), significantly below the hypothesized 18% (\n                      p\n                      = 0.036). Inappropriate shocks occurred in 5 patients (12.8%; 95% CI, 5.6\u201326.7; 8 shocks), a proportion 2.5 times that of appropriate therapy, from external electromagnetic interference (2 patients), multiple counting after automatic SMART Pass deactivation (2), and supraventricular misclassification (1). Three deaths (7.7%) occurred, none device\u2010related or documented as arrhythmic (one undetermined); all hospitalizations were for heart failure, and no systemic device infection occurred.\n                    \n                  \n                  \n                    Conclusions\n                    In this exploratory single\u2010arm study, appropriate ICD therapy was infrequent and exceeded by inappropriate shocks, while non\u2010arrhythmic competing mortality dominated the clinical course. These hypothesis\u2010generating findings support cautious patient selection, verification of filter status during follow\u2010up, and larger comparative studies.\n                  \n                  \n                    Trial Registration\n                    Clinical Research Information Service (CRIS), Republic of Korea; identifier KCT0005596"
-  },
-  {
-    "title": "Atrial Leadless Pacing: A Potential Strategy for Cardioinhibitory Vasovagal Syncope",
-    "link": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/pace.70492?af=R",
-    "doi": "10.1111/pace.70492",
-    "journal": "PACE",
-    "date": "Oct 30, 2026",
-    "date_ts": 1793329623.0,
-    "tags": [
-      "Devices"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  Cardioinhibitory vasovagal syncope (VVS) may be associated with prolonged sinus pauses and recurrent syncope despite conservative therapy or cardioneuroablation (CNA). Although permanent pacing may be considered in selected patients, the role of leadless pacing, particularly atrial leadless pacing, remains poorly established; however, it may represent a potential therapeutic option in carefully selected patients."
-  },
-  {
-    "title": "Concomitant Aveir AR and Micra AV2 Hybrid Leadless Implantation During Infected Pacemaker Extraction",
-    "link": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/pace.70487?af=R",
-    "doi": "10.1111/pace.70487",
-    "journal": "PACE",
-    "date": "Oct 29, 2026",
-    "date_ts": 1793244188.0,
-    "tags": [
-      "Devices"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  Leadless pacing is an important option for patients with device\u2010related infections. In those requiring dual\u2010chamber support, reduced atrial battery longevity due to continuous implant\u2010to\u2010implant (i2i) communication remains a concern. While recent software updates now allow for the disablement of i2i communication when clinically appropriate, this mode does not provide atrioventricular synchronous pacing. We describe a case of a hybrid leadless system combining an atrial leadless pacemaker (Aveir AR, Abbott) and a second leadless pacemaker capable of atrial mechanical\u2010sensed ventricular pacing (Micra AV2, Medtronic) in the setting of extraction of an infected transvenous pacemaker, providing atrial pacing with ventricular backup capability while preserving atrial device longevity."
-  },
-  {
-    "title": "Insertable Cardiac Monitoring in Pediatric Patients: A Real\u2010World Single\u2010Center Experience With a New\u2010Generation Device",
-    "link": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/pace.70485?af=R",
-    "doi": "10.1111/pace.70485",
-    "journal": "PACE",
-    "date": "Oct 29, 2026",
-    "date_ts": 1793244053.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Background\n                    Insertable cardiac monitors (ICMs) are increasingly used in pediatric patients, yet data on new\u2010generation devices remain limited. The aim of this retrospective study was to describe a single\u2010center real\u2010world experience with a new\u2010generation ICM in pediatric patients, focusing on procedural feasibility, sensing performance, transmission burden, and user experience.\n                  \n                  \n                    Methods\n                    Consecutive patients aged \u226418 years undergoing LUX\u2010Dx ICM implantation between 2023 and 2025 were included. Procedural characteristics, sensing parameters, transmission patterns, diagnostic yield, reprogramming strategies, and patient/caregiver\u2010reported experience were analyzed. Data are reported as median (25th\u201375th percentile) or mean\u00a0\u00b1\u00a0standard deviation.\n                  \n                  \n                    Results\n                    Twenty\u2010nine patients underwent ICM implantation. Procedures were brief (6\u00a0\u00b1\u00a02\u00a0min) and complication\u2010free. Electrical parameters were satisfactory and stable at discharge. Follow\u2010up was 18 (6\u201323) months. A median of 2.7 transmissions per patient\u2010month were received, of which 55% were alerts. Time from arrhythmia detection to transmission was 15 (3\u201321) hours. The number of episodes per patient was 4.8 (3.1\u201315.9) per month, with substantial inter\u2010patient variability and bradycardia being the most frequent detection (80%). A diagnostic conclusion was reached in 79% of patients (positive: 45%, negative: 34%) at a median of 3 months. Reprogramming was performed in 90% of patients, mainly remotely (77%), and was predominantly directed toward reducing detection sensitivity. Patient and caregiver acceptance of remote monitoring was high.\n                  \n                  \n                    Conclusions\n                    In pediatric patients, new\u2010generation ICM implantation was safe, well tolerated, and associated with stable sensing performance. Remote monitoring and reprogramming enabled timely diagnosis and individualized optimization, supporting the clinical utility of contemporary ICMs in this population."
-  },
-  {
-    "title": "Feasibility of Left Bundle Branch Pacing and Management of Jailed Leads After Transcatheter Tricuspid Valve Implantation",
-    "link": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/pace.70464?af=R",
-    "doi": "10.1111/pace.70464",
-    "journal": "PACE",
-    "date": "Oct 29, 2026",
-    "date_ts": 1793243697.0,
-    "tags": [
-      "Devices"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  Atrioventricular conduction disturbances and the need for cardiac implantable electronic device (CIED) therapy are frequently required after transcatheter tricuspid valve implantation (TTVI). The interaction between the annulus, transcatheter heart valve and the leads is often complex and the optimal management under debate. We prospectively included 36 patients undergoing TTVI between June 2021 and January 2025. 14 patients had a preexisting CIED. 11 patients experienced right ventricular lead\u2010jailing without signs for early or delayed lead failure after one year, one patient underwent lead extraction and two patients had a leadless pacemaker. In four patients, a pacemaker in LBBAP was successfully implanted due to new\u2010onset postoperative atrioventricular block. The device measurements as well as the valve function remained stable over a follow\u2010up of at least one up to 2.5 years with persistent LBB\u2010capture. This case series demonstrates that LBBAP following TTVI is feasible with encouraging early outcomes. Careful patient selection and dedicated follow\u2010up are essential for patients with CIED treated with TTVI."
-  },
-  {
-    "title": "Left Atrial Appendage Occlusion Versus Oral Anticoagulation in Atrial Fibrillation: A Comprehensive Evidence Synthesis",
-    "link": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/pace.70476?af=R",
-    "doi": "10.1111/pace.70476",
-    "journal": "PACE",
-    "date": "Oct 28, 2026",
-    "date_ts": 1793188825.0,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Background\n                    Oral anticoagulation (OAC) remains the cornerstone of stroke prevention in atrial fibrillation (AF) but is limited by bleeding risk. Left atrial appendage occlusion (LAAO) devices offer an alternative; however, recent randomized trials have reported inconsistent efficacy compared with OAC.\n                  \n                  \n                    Methods\n                    We conducted a systematic review and meta\u2010analysis of randomized controlled trials (RCTs) comparing LAAO with OAC through April 1, 2026, using MEDLINE, EMBASE, and Cochrane CENTRAL. Eligible studies enrolled adults (\u226518 years) with AF randomized to LAAO or OAC. Primary and secondary outcomes were pooled as risk ratios (RR) with 95% confidence intervals (CIs). Individual patient\u2010level data (IPD) were reconstructed from published Kaplan\u2013Meier curves for time\u2010to\u2010event sensitivity analyses.\n                  \n                  \n                    Results\n                    \n                      Six RCTs (\n                      n\n                      = 7,004; mean age 72 years; CHA\n                      2\n                      DS\n                      2\n                      \u2011VASc 3.9; HAS\u2011BLED 1.7; mean follow\u2010up 38 months) were included. LAAO showed no significant difference in ischemic stroke (RR 1.20, 95% CI 0.82\u20131.76), major bleeding (RR 0.77, 95% CI 0.50\u20131.17), or all\u2010cause mortality (RR 0.96, 95% CI 0.82\u20131.13) compared with OAC. Hemorrhagic stroke risk was significantly lower with LAAO (RR 0.53, 95% CI 0.30\u20130.93). Reconstructed IPD demonstrated similar stroke and bleeding risks (HR 1.24 and 0.84, respectively) but lower all\u2010cause mortality with LAAO (HR 0.70, 95% CI 0.52\u20130.95).\n                    \n                  \n                  \n                    Conclusion\n                    LAAO provides comparable ischemic stroke prevention and major bleeding outcomes to OAC and reduces hemorrhagic stroke risk. Reconstructed IPD analyses suggest a possible mortality benefit that warrants further investigation. Future studies using contemporary devices and post\u2010ablation populations are needed to refine patient selection and further characterize the comparative clinical outcomes of LAAO and OAC in AF patients."
-  },
-  {
-    "title": "Ventricular False Tendons and Ventricular Arrhythmias: Distinguishing Incidental Findings From Culprit Substrates",
-    "link": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/pace.70483?af=R",
-    "doi": "10.1111/pace.70483",
-    "journal": "PACE",
-    "date": "Oct 28, 2026",
-    "date_ts": 1793179086.0,
-    "tags": [
-      "VT"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  Ventricular false tendons are fibrous or fibromuscular cords that cross the ventricular cavity. Some contain Purkinje tissue and have been implicated in premature ventricular complexes, left posterior fascicular ventricular tachycardia, and, rarely, ventricular fibrillation. However, false tendons are also common in healthy hearts, so their visibility does not establish causality. This narrative review critically appraises the evidence and addresses three unresolved mechanistic questions. First, it is unclear whether a posteroseptal tendon forms the circuit of fascicular tachycardia or carries part of the adjacent Purkinje network. Control data are lacking, and ablation lesions involve both structures. Second, the slow, decremental, and verapamil\u2010sensitive conduction of the P1 pathway may reflect abnormal Purkinje tissue, reduced electrical coupling, or mixed tissue composition. Third, successful ablation sites cluster at tendon insertions. We propose a junctional hypothesis in which the insertion, where a thin Purkinje\u2010containing cord must depolarize a large myocardial mass, may form an arrhythmogenic interface. This model is untested but may account for insertion\u2010based targets, verapamil sensitivity, and exit shifts. We also propose a graded framework that classifies a tendon as an unlikely, possible, probable, or definite culprit. A definite grade requires concordant anatomical, electrical, imaging, and procedural evidence plus at least one observation that separates the tendon from adjacent tissue. By these criteria, most reported culprit tendons are probable rather than definite. A false tendon is best regarded as a visible segment of the Purkinje network whose arrhythmogenic potential may depend on how and where it couples to the myocardium."
-  },
-  {
-    "title": "Outcomes of Subcutaneous Implantable Cardioverter Defibrillators in Patients Being Considered for Heart Transplantation: A Retrospective Cohort Study",
-    "link": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/pace.70469?af=R",
-    "doi": "10.1111/pace.70469",
-    "journal": "PACE",
-    "date": "Oct 28, 2026",
-    "date_ts": 1793177222.0,
-    "tags": [
-      "Devices"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Introduction\n                    Subcutaneous implantable cardioverter defibrillators (S\u2010ICD) are an alternative to transvenous devices (TV\u2010ICD) in patients not requiring bradycardia pacing, resynchronization (CRT) or anti\u2010tachycardia pacing (ATP). At our center, S\u2010ICDs are often preferred in patients being considered for heart transplantation (HTx) without pacing/CRT/ATP needs, as their removal post\u2010HTx avoids retained transvenous leads which can preclude MRI surveillance for graft rejection. We assessed outcomes of S\u2010ICDs in this population.\n                  \n                  \n                    Methods\n                    We retrospectively reviewed 201 S\u2010ICD implants at our center; July 2016 \u2010 March 2025.\n                  \n                  \n                    Results\n                    \n                      We identified 33 patients (22 male; age\u00a046\u00a0\u00b1\u00a013 years) who, at time of S\u2010ICD implant, had been referred for HTx evaluation or were referred at any time thereafter. Etiologies were nonischemic cardiomyopathy (\n                      n\n                      = 18), hypertrophic cardiomyopathy (\n                      n\n                      = 5), ischemic cardiomyopathy (\n                      n\n                      = 4), congenital heart disease (\n                      n\n                      = 4), and myocarditis (\n                      n\n                      = 2). Median follow\u2010up was 296 days [IQR = 72\u2013798]. Two patients died, both non\u2010arrhythmic. Four patients received appropriate S\u2010ICD therapies and three had inappropriate shocks due to P\u2010 or T\u2010wave oversensing (TWOS) (\n                      n\n                      = 2), or a rapidly conducted atrial arrhythmia (\n                      n\n                      = 1). Three patients, all with hypertrophic cardiomyopathy, received transvenous device upgrades: one to CRT\u2010P for disease progression, one to TV\u2010ICD for ATP\u2010terminable ventricular tachycardia and one to TV\u2010ICD due to inappropriate shocks from TWOS. Thirteen patients underwent HTx at median 257 days [IQR = 130\u2013453] post S\u2010ICD; three of whom were bridged with HeartMate 3 LVADs. One LVAD patient needed S\u2010ICD deactivation due to electromagnetic interference. There were no retained device components following HTx and S\u2010ICD extraction.\n                    \n                  \n                  \n                    Conclusion\n                    In selected pre\u2010HTx patients, S\u2010ICDs offer arrhythmic protection while avoiding retained leads post\u2010HTx."
-  },
-  {
-    "title": "His Bundle Pacing via the Atrial Port of a Dual\u2010Chamber ICD: Programming Solution for Undersensing",
-    "link": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/pace.70481?af=R",
-    "doi": "10.1111/pace.70481",
-    "journal": "PACE",
-    "date": "Oct 27, 2026",
-    "date_ts": 1793111472.0,
-    "tags": [
-      "Devices"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Background\n                    His\u2010bundle pacing connected to the atrial port of a dual\u2010chamber ICD may lead to sensing failure and unsafe pacing.\n                  \n                  \n                    Case Summary\n                    A 67\u2010year\u2010old man with permanent atrial fibrillation, alternating rapid and slow ventricular rates despite medication, symptomatic pauses longer than 6s, and a dual chamber ICD (His lead in the RA port; DF4 lead in the RV port) presented with palpitations. ECG and 24\u2010hour Holter demonstrated intermittent His\u2010channel undersensing with pacing on the T\u2010wave peak. Interrogation showed small His electrograms followed by a prominent, constant ventricular far\u2010field signal on the atrial channel. We turned off far\u2010field protection after V\u2010sense, intentionally used the ventricular far\u2010field signal for sensing of His lead, and disabled related discrimination algorithms.\n                  \n                  \n                    Conclusion\n                    A dual\u2010chamber ICD with a His\u2010bundle pacing lead may be associated with complex programming challenges, and targeted reprogramming can avoid lead revision or reimplantation."
-  },
-  {
-    "title": "Late Obesity\u2010Driven Subcutaneous ICD Geometric Failure: Salvage With Sub\u2010Serratus Generator Repositioning",
-    "link": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/pace.70482?af=R",
-    "doi": "10.1111/pace.70482",
-    "journal": "PACE",
-    "date": "Oct 27, 2026",
-    "date_ts": 1793111376.0,
-    "tags": [
-      "Devices"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  S\u2010ICD efficacy depends on extracardiac shock vector geometry. We report late obesity\u2010associated geometric deterioration after substantial weight gain. Rising shock impedance prompted reassessment at generator replacement, revealing pocket dehiscence, adipose interposition, and generator superficialization. Because fibrosis precluded parasternal lead mobilization by simple traction, sub\u2010serratus generator repositioning improved the PRAETORIAN score and shock impedance. Despite a subsequent rise to 130 \u03a9, defibrillation succeeded with a 65 J shock. S\u2010ICD geometry should be considered dynamic, particularly after major changes in body habitus."
-  },
-  {
-    "title": "Marshall Vein Ethanol Infusion and Mitral Isthmus Ablation for Atrial Fibrillation With Durable Pulmonary Vein Isolation",
-    "link": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/pace.70488?af=R",
-    "doi": "10.1111/pace.70488",
-    "journal": "PACE",
-    "date": "Oct 27, 2026",
-    "date_ts": 1793102012.0,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Background\n                    The clinical significance of adding vein of Marshall ethanol infusion (VoM\u2010EI) and mitral isthmus (MI) ablation to left atrial posterior wall isolation (LAPWI) during repeat ablation for atrial fibrillation (AF) despite durable pulmonary vein isolation (PVI) remains unclear. We assessed whether this combined strategy improves sinus rhythm maintenance.\n                  \n                  \n                    Methods\n                    We retrospectively analyzed 80 consecutive patients with AF who underwent repeat ablation despite durable PVI after prior PVI\u2010only procedures and received either LAPWI plus VoM\u2010EI and MI ablation or LAPWI alone.\n                  \n                  \n                    Results\n                    \n                      Of the 80 patients, 27 underwent LAPWI plus VoM\u2010EI and MI ablation (VoM\u2010EI group) and 53 underwent LAPWI alone (control group). During a median follow\u2010up of 591.5 days, freedom from atrial tachyarrhythmia recurrence did not differ significantly in the overall cohort on unadjusted analysis but was higher in the VoM\u2010EI group among patients with persistent AF (log\u2010rank\n                      p\n                      = 0.041). After multivariable adjustment, the combined strategy was associated with a lower risk of atrial tachyarrhythmia recurrence in patients with persistent AF (hazard ratio [HR] 0.38; 95% confidence interval [CI] 0.14\u20130.92;\n                      p\n                      = 0.03) and in the overall cohort (HR 0.37; 95% CI 0.14\u20130.86;\n                      p\n                      = 0.02), mainly driven by persistent AF. Propensity score matching showed a similar association (HR 0.29; 95% CI 0.11\u20130.75;\n                      p\n                      = 0.01). Major complication rates did not differ between the groups.\n                    \n                  \n                  \n                    Conclusions\n                    In patients with persistent AF despite durable PVI, adding VoM\u2010EI and MI ablation to LAPWI was associated with lower atrial tachyarrhythmia recurrence than LAPWI alone. Because the two components were applied together, this finding is hypothesis\u2010generating."
   }
 ]
