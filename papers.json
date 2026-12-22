@@ -1,5 +1,53 @@
 [
   {
+    "title": "SDF-1/CXCR4 Signaling Promotes Atrial Fibrillation in Heart Failure With Preserved Ejection Fraction",
+    "link": "https://doi.org/10.1161/circulationaha.126.081702",
+    "doi": "10.1161/circulationaha.126.081702",
+    "journal": "Circulation",
+    "date": "Dec 22, 2026",
+    "date_ts": 1797897600.0,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Response by Moore and Krahn to Letter Regarding Article, \u201cSafety, Utility, and Outcomes of Procainamide Challenge for the Diagnosis and Exclusion of Brugada Syndrome\u201d",
+    "link": "https://doi.org/10.1161/circulationaha.126.080971",
+    "doi": "10.1161/circulationaha.126.080971",
+    "journal": "Circulation",
+    "date": "Dec 22, 2026",
+    "date_ts": 1797897600.0,
+    "tags": [
+      "Genetics"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Letter by Yan and Wang Regarding Article, \u201cSafety, Utility, and Outcomes of Procainamide Challenge for the Diagnosis and Exclusion of Brugada Syndrome\u201d",
+    "link": "https://doi.org/10.1161/circulationaha.126.078969",
+    "doi": "10.1161/circulationaha.126.078969",
+    "journal": "Circulation",
+    "date": "Dec 22, 2026",
+    "date_ts": 1797897600.0,
+    "tags": [
+      "Genetics"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Letter by Littmann Regarding Article, \u201cSafety, Utility, and Outcomes of Procainamide Challenge for the Diagnosis and Exclusion of Brugada Syndrome\u201d",
+    "link": "https://doi.org/10.1161/circulationaha.126.079464",
+    "doi": "10.1161/circulationaha.126.079464",
+    "journal": "Circulation",
+    "date": "Dec 22, 2026",
+    "date_ts": 1797897600.0,
+    "tags": [
+      "Genetics"
+    ],
+    "hot": false
+  },
+  {
     "title": "Retraction notice to \"Machine Learning-Based Model to Predict Risks of Recurrence after Catheter Ablation in Patients With Type 2 Diabetes Mellitus Combined With Atrial fibrillation\" HROO 7/12 (2026) 951",
     "link": "https://www.sciencedirect.com/science/article/pii/S2666501826007002?dgcid=rss_sd_all",
     "doi": null,
@@ -96,6 +144,32 @@
       "AI"
     ],
     "hot": false
+  },
+  {
+    "title": "Catheter Ablation versus Sham Procedures for atrial fibrillation: A systematic review and meta-analysis of randomized controlled trials",
+    "link": "https://doi.org/10.1093/europace/euag369",
+    "doi": "10.1093/europace/euag369",
+    "journal": "EP Europace",
+    "date": "Dec 19, 2026",
+    "date_ts": 1797638400.0,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false,
+    "abstract": "Abstract\n                  \n                    Background and Aims\n                    Although catheter ablation is widely used to treat atrial fibrillation (AF), uncertainty remains regarding its true efficacy and potential placebo effect. Sham-controlled trials offer a robust method to address this knowledge gap. Therefore, we aimed to synthesize clinical trial evidence comparing the efficacy and safety of catheter ablation against a sham procedure.\n                  \n                  \n                    Methods\n                    We performed a systematic review of randomized controlled trials (RCTs) comparing catheter ablation vs. sham procedure. We searched MEDLINE, EMBASE, and CENTRAL. Data were pooled through risk ratio (RR) and mean differences (MDs), with 95% confidence interval (CI). Evidence was appraised using the Risk of Bias 2 tool and GRADE.\n                  \n                  \n                    Results\n                    Four RCTs were identified and a total of 468 patients were included. The follow-up period ranged between 6 to 12 months. Catheter ablation was associated with significant improvement in AFEQT (MD 17.10 CI: 2.32\u201331.87, P=0.02, I2=91%; low-certainty evidence), AF Burden (MD\u221215.93% 95% CI: \u221225.52 \u2013 \u20136.34, P=0.001, I2=22%; high-certainty evidence) and AF relapse (10.5% vs. 38.2%, RR 0.24, 95% CI: 0.07\u20130.80, P=0.02, I2=82%; moderate-certainty evidence). There were no significant differences in all-cause mortality (1/277 vs 2/191, RR 0.42, 95%CI: 0.05-3.39, P=0.42, I2=0%), and hospitalisation or cardioversion (18.1% vs. 23.6%, RR 0.84, 95%CI: 0.60-1.17, P=0.30, I2=0%), and stroke was observed only once, which was in the sham group.\n                  \n                  \n                    Conclusion\n                    Catheter ablation significantly reduced AF burden and relapse and improved quality of life versus sham. However, heterogeneity in trial designs and sham-procedure, concomitant treatments, populations, and monitoring strategies limits interpretation, particularly of quality-of-life benefits."
+  },
+  {
+    "title": "Charting a Sustainable Future in Electrophysiology: Proceedings from the EHRA Summit",
+    "link": "https://doi.org/10.1093/europace/euag370",
+    "doi": "10.1093/europace/euag370",
+    "journal": "EP Europace",
+    "date": "Dec 19, 2026",
+    "date_ts": 1797638400.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false,
+    "abstract": "Abstract\n                  The accelerating climate crisis has brought renewed attention to the environmental impact of healthcare, with procedure-intensive specialties such as cardiac electrophysiology (EP) contributing disproportionately through energy use, single-use devices, and complex global supply chains. As the volume and complexity of EP procedures continue to grow, sustainability has become a strategic imperative rather than a peripheral concern.\n                  The European Heart Rhythm Association (EHRA) Summit 2025, held in Sofia, Bulgaria, convened clinicians, researchers, industry representatives, and policymakers to examine how sustainability can be systematically embedded into contemporary EP practice. These proceedings summarise the key insights emerging from the Summit and propose a practical roadmap for environmentally responsible arrhythmia care.\n                  The document reviews current evidence on the environmental footprint of EP, highlights findings from recent EHRA surveys, and critically examines high-impact interventions including device reprocessing and remanufacturing, sustainable procurement, digital care pathways, and circular design principles. Particular attention is given to the regulatory and legal landscape governing reprocessing in Europe, acknowledging both enabling frameworks and persistent fragmentation across jurisdictions.\n                  The Summit discussions indicate that meaningful reductions in environmental impact can be achieved without compromising patient safety, clinical outcomes, or innovation, provided that sustainability strategies are evidence-based, ethically grounded, and appropriately regulated. EHRA is uniquely positioned to coordinate education, standard-setting, and advocacy in this area. Sustainability in electrophysiology must now evolve from isolated initiatives to an integral component of high-quality cardiovascular care."
   },
   {
     "title": "Outcomes According to Direct Oral Anticoagulant Dose-Reduction Criteria in Device-Detected Atrial Fibrillation",
@@ -2474,6 +2548,30 @@
     ],
     "hot": false,
     "abstract": "ABSTRACT\n                  \n                    Background\n                    Pulsed field ablation (PFA) has emerged as a promising therapeutic modality for atrial fibrillation (AF) ablation, owing to its favorable safety profile and inherent tissue selectivity. Nevertheless, the cough reflex\u2014a phenomenon rarely encountered during conventional thermal ablation\u2014has been increasingly recognized as a distinctive procedural occurrence in the context of PFA. The incidence, underlying determinants, and device\u2010specific variability of this response remain insufficiently characterized in the existing literature.\n                  \n                  \n                    Methods\n                    \n                      A total of 105 consecutive patients undergoing pulmonary vein isolation were enrolled across three PFA systems (FARAPULSE,\n                      n\n                      \u2009=\u200930; PulseSelect,\n                      n\n                      \u2009=\u200950; VARIPULSE,\n                      n\n                      \u2009=\u200925). All procedures were performed under deep sedation utilizing propofol, with flunitrazepam administered as clinically indicated. The cough reflex was systematically graded using a 3\u2010point scale (0\u2009=\u2009absence of cough, 1\u2009=\u2009mild cough without appreciable body movement, 2\u2009=\u2009strong cough with significant body movement). Clinical characteristics, procedural parameters, and outcomes were subsequently compared across groups.\n                    \n                  \n                  \n                    Results\n                    \n                      PulseSelect was significantly associated with a more pronounced cough reflex relative to FARAPULSE (\n                      p\n                      \u2009=\u20090.006), with mean cough scores of 1.0 and 0.6, respectively. The incidence of strong cough was 64% with PulseSelect, 33% with FARAPULSE, and 44% with VARIPULSE. Severe coughing was significantly associated with male sex (94% vs. 63%,\n                      p\n                      \u2009&lt;\u20090.001), younger age (58\u2009\u00b1\u200912 vs. 66\u2009\u00b1\u20099.5 years,\n                      p\n                      \u2009&lt;\u20090.001), and elevated body mass index (25\u2009\u00b1\u20093.5 vs. 23\u2009\u00b1\u20093.4\u2009kg/m\n                      2\n                      ,\n                      p\n                      \u2009=\u20090.005). No significant association was identified between severe coughing and AF recurrence or total procedural duration. The incidence of asymptomatic cerebral infarction did not differ significantly among the three groups.\n                    \n                  \n                  \n                    Conclusions\n                    The cough reflex observed during PFA is most pronounced in patients treated with PulseSelect. Patient\u2010specific characteristics, including male sex, younger age, and elevated body mass index, were found to be significantly associated with severe coughing. These findings may provide valuable guidance for device selection and the optimization of sedation strategies aimed at enhancing procedural stability."
+  },
+  {
+    "title": "Exercise-Induced P-Wave Oversensing Causing an Inappropriate Shock in an Extravascular Implantable Cardioverter-Defibrillator",
+    "link": "https://doi.org/10.1016/j.hrcr.2026.12.016",
+    "doi": "10.1016/j.hrcr.2026.12.016",
+    "journal": "Heart Rhythm Case Rep",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "Devices"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Transient Atrial Capture Failure of a Bachmann Bundle Pacing Lead During Pulsed Field Ablation",
+    "link": "https://doi.org/10.1016/j.hrcr.2026.12.017",
+    "doi": "10.1016/j.hrcr.2026.12.017",
+    "journal": "Heart Rhythm Case Rep",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
   },
   {
     "title": "Catecholaminergic polymorphic ventricular tachycardia with sinus node dysfunction and left ventricular non-compaction revealing exon-3 deletion syndrome",
@@ -6139,111 +6237,5 @@
     ],
     "hot": false,
     "abstract": "Introduction:\n                    Pediatric electrophysiology (EP) studies and catheter ablations can be limited by manual catheter torque and stability, especially during long or complex cases. Peritorq is a novel tool designed to improve catheter maneuverability and stability by enhancing the surface area that grips the catheter. Prior bench-top and animal testing has demonstrated device safety and efficacy.\n                  \n                  \n                    Methods:\n                    This prospective, multi-center study was IRB approved and consent was obtained before proceeding. After the EP study and ablation procedure was performed at the operator\u2019s discretion, evaluation of the torque tool was performed. Initial testing consisted of obtaining baseline catheter measurements including sensing, capture threshold and impedance without the tool in place on all ablation and diagnostic catheters. After ensuring stable catheter position and securing the torque tool on each individual catheter, measurements were repeated. Next, the operators were tasked with reaching 5 intra-cardiac locations (SVC-RA junction, fossa ovalis, AV node slow pathway area, coronary sinus os and lateral tricuspid valve (TV) annulus) with the ablation catheter starting at the IVC-RA junction. Each case was randomized (with or without tool) by a coin flip and the time to reach each location was recorded. Operators were asked to objectively rate the ease of manipulating the tool, catheter stability, hand comfort and maneuverability. Measurements with and without the tool, time to reach locations and objective scoring of the tool were compared using Wilcoxon rank sum test.\n                  \n                  \n                    Results:\n                    A total of 21 patients (mean age 15.1 \u00b1 3 years) had testing across 2 participating institutions with a mean procedure length of 2.5 \u00b1 1 hrs. There was no statistically significant difference between catheter impedance, sensing or capture threshold across all ablation and diagnostic catheters with or without the tool. With the tool in place, the average time to reach all intra-cardiac locations was shorter, reaching statistical significance (p&lt;0.05) in all locations except the slow pathway of the AV node. The largest impact on shorter time to reach location with the tool was the lateral TV annulus with a mean difference of 6.6 \u00b1 6.8 sec (p&lt;0.001). Objective measures of the tool had positive scores with a median of 5/5 for stability, though there was less preference for the tool with longer sheaths. There were no adverse events related to tool usage.\n                  \n                  \n                    Conclusion:\n                    First in-human testing of a novel catheter torque tool demonstrated safety without any impact on measures of catheter integrity. There was more rapid achievement of catheter placement with the tool especially at the lateral TV annulus where reach and stability can be challenging. This study demonstrates that the torque tool can be beneficial in pediatric EP studies and ablation procedures."
-  },
-  {
-    "title": "Abstract 10435: Right Atrial Volume Index Improves Risk Stratification for New-Onset Atrial Fibrillation After Acute Myocardial Infarction",
-    "link": "https://doi.org/10.1161/circ.154.suppl_1.10435",
-    "doi": "10.1161/circ.154.suppl_1.10435",
-    "journal": "Circulation",
-    "date": "Nov 02, 2026",
-    "date_ts": 1793577600.0,
-    "tags": [
-      "AFib",
-      "SCD"
-    ],
-    "hot": false,
-    "abstract": "Background:\n                    New-onset atrial fibrillation (NOAF) is a frequent, prognostically important complication of myocardial infarction (MI), yet risk stratification remains limited. Left atrial volume index (LAVi) is an established predictor of AF, but the prognostic significance of right atrial volume index (RAVi) as a marker of post-MI atrial remodeling remains uncertain.\n                  \n                  \n                    Hypothesis:\n                    We hypothesized that RAVi independently predicts post-MI NOAF and provides incremental predictive value beyond established clinical and echocardiographic risk factors.\n                  \n                  \n                    Methods:\n                    We conducted a retrospective cohort study of 2,091 patients admitted with MI and no prior AF who underwent index admission echocardiography. Sequential multivariable Cox proportional hazards models were constructed: Model 1 (clinical variables, including age, sex, comorbidities, STEMI, and moderate-or-greater [\u2265+2] mitral and tricuspid regurgitation), Model 2 (Model 1 + LAVi + LVEF), and Model 3 (Model 2 + RAVi). Discrimination was assessed by the concordance index (C-index), and incremental value was evaluated by likelihood ratio testing (LRT). Kaplan-Meier analysis was stratified by a RAVi threshold of 28 mL/m\n                    2\n                    , derived from maximally selected rank statistics. A prespecified sensitivity analysis was performed in the subgroup with available percutaneous coronary intervention (PCI) outcome data.\n                  \n                  \n                    Results:\n                    NOAF occurred in 248 patients (11.9%) over 3 years. Patients who developed NOAF were older, had more prior heart failure, and lower successful PCI rates. Patients with RAVi \u226528 mL/m\n                    2\n                    had significantly lower NOAF-free survival over 3 years than those with RAVi &lt;28 mL/m\n                    2\n                    (Figure 1). Model discrimination improved from a C-index of 0.697 for the clinical model to 0.718 after addition of LAVi and LVEF (\u0394LRT p&lt;0.001) and to 0.727 after inclusion of RAVi (\u0394LRT p=0.003). In the fully adjusted model, both LAVi (HR 1.018 per mL/m\n                    2\n                    , 95% CI 1.007-1.029, p=0.002) and RAVi (HR 1.019 per mL/m\n                    2\n                    , 95% CI 1.007-1.031, p=0.003) independently predicted NOAF (Figure 2). Moderate-or-greater mitral regurgitation was also independently associated with NOAF (HR 1.77, 95% CI 1.25-2.51, p=0.001). In a sensitivity analysis restricted to patients with available PCI outcome data (n=1,295; 143 NOAF events), successful PCI was independently associated with a lower NOAF risk (HR 0.56, 95% CI 0.40-0.80, p=0.001), and RAVi remained independently predictive (HR 1.020 per mL/m\n                    2\n                    , 95% CI 1.002-1.038, p=0.030).\n                  \n                  \n                    Conclusions:\n                    RAVi independently predicts NOAF following MI and provides incremental predictive information beyond established clinical risk factors, LAVi, and LVEF. These findings suggest that right atrial remodeling represents a distinct pathophysiologic process that is not fully captured by left atrial measurements alone. RAVi may serve as a useful echocardiographic marker for identifying patients at increased risk of NOAF following MI."
-  },
-  {
-    "title": "Abstract 15755: Artificial Intelligence Electrocardiographic Detection of Diastolic Dysfunction and Incident Atrial Fibrillation in a Population-Based Cohort",
-    "link": "https://doi.org/10.1161/circ.154.suppl_1.15755",
-    "doi": "10.1161/circ.154.suppl_1.15755",
-    "journal": "Circulation",
-    "date": "Nov 02, 2026",
-    "date_ts": 1793577600.0,
-    "tags": [
-      "AFib",
-      "AI"
-    ],
-    "hot": false,
-    "abstract": "Background:\n                    Diastolic dysfunction reflects abnormalities in ventricular filling and may capture early atrial remodeling that precedes atrial fibrillation. Artificial intelligence applied to standard electrocardiograms may enable scalable identification of this latent cardiovascular phenotype, but its relevance for future atrial fibrillation in the general population remains uncertain.\n                  \n                  \n                    Methods:\n                    We studied 43,394 UK Biobank participants with available 12-lead electrocardiograms and no prior atrial fibrillation, heart failure, or stroke. A previously developed artificial intelligence electrocardiographic model for echocardiographic diastolic dysfunction was applied without retraining. Participants were classified by a prespecified model threshold and by tertiles of the model output. Cox proportional hazards models were used to evaluate associations with incident atrial fibrillation. Predictive performance was assessed using Harrell\u2019s C-index and net reclassification improvement when the artificial intelligence electrocardiographic measure was added to a clinical risk score.\n                  \n                  \n                    Results:\n                    The mean age was 55.0 \u00b1 7.6 years, and 47.4% were men. Overall, 7,232 participants were classified as having artificial intelligence electrocardiographic evidence of diastolic dysfunction. During a median follow-up of 3.6 years, 683 incident atrial fibrillation events occurred. The 7-year cumulative incidence of atrial fibrillation was 6.4% among participants with artificial intelligence electrocardiographic evidence of diastolic dysfunction and 2.1% among those without it. In multivariable-adjusted analysis, artificial intelligence electrocardiographic evidence of diastolic dysfunction was associated with a higher risk of incident atrial fibrillation, with a hazard ratio of 2.04 and 95% confidence interval of 1.73 to 2.41. A graded relationship was observed across tertiles of the model output, with hazard ratios of 1.30 for the middle tertile and 2.02 for the highest tertile compared with the lowest tertile. The artificial intelligence electrocardiographic measure showed discrimination comparable to a clinical risk score and improved prediction when added to it, with an increase in C-index of 0.041 and net reclassification improvement of 19.1%.\n                  \n                  \n                    Conclusion:\n                    In a large population-based cohort, artificial intelligence electrocardiographic evidence of diastolic dysfunction identified individuals at increased risk for incident atrial fibrillation. These findings support electrocardiographic artificial intelligence as a scalable marker of subclinical cardiac remodeling relevant to atrial fibrillation prevention."
-  },
-  {
-    "title": "Abstract 15453: Outcomes of New Onset Atrial Fibrillation Following Hematopoietic Stem Cell Transplantation: A Single Center Retrospective Study",
-    "link": "https://doi.org/10.1161/circ.154.suppl_1.15453",
-    "doi": "10.1161/circ.154.suppl_1.15453",
-    "journal": "Circulation",
-    "date": "Nov 02, 2026",
-    "date_ts": 1793577600.0,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false,
-    "abstract": "Background:\n                    Atrial fibrillation (AF) is the most common cardiovascular complication following hematopoietic stem cell transplantation (HSCT).\n                  \n                  \n                    Objective:\n                    We evaluate the incidence of stroke, management strategies, and survival outcomes among patients who developed AF following HSCT (onset &lt;30 days versus &gt;30 days).\n                  \n                  \n                    Methods:\n                    We performed a single-center retrospective cohort study of adult patients who developed new-onset AF following HSCT at Saint Louis University between 2018 and 2025. Comparisons between groups were performed using the Wilcoxon rank-sum test for continuous variables and Fisher\u2019s exact test for categorical variables. Cox proportional hazards regression was used to evaluate the association between the timing of AF onset (\u226430 vs &gt;30 days after HSCT) and mortality, adjusting for age and sex. We used R software for statistical analysis.\n                  \n                  \n                    Results:\n                    Of 607 patients who underwent HSCT, 46 (7.57%) patients had new-onset AF. Median time from HSCT to AF onset was 33 days (IQR 9-376), with 54.3% occurring within 30 days of transplantation. Median age at HSCT was 69 years (IQR 64-73), 67.4% were male, and 73.9% underwent autologous HSCT. The most common indications for HSCT were multiple myeloma (47.8%) and non-Hodgkin lymphoma (23.9%) (Table 1). Median CHA\n                    2\n                    DS\n                    2\n                    -VASc score was 3 (IQR 1.2-4.0); 45.7% of patients received long-term prophylactic anticoagulation, and 67.4% needed rate control only.During a median follow-up of 733 days (IQR 49-1115) after AF diagnosis, 2 patients (4.3%) experienced ischemic stroke and 23 (50.0%) died. Over 98.8 person-years of follow-up, the ischemic stroke incidence was 2.03 per 100 person-years (95% CI 0.25-7.32). Patients who developed AF within 30 days of HSCT had significantly improved overall survival compared with those who developed AF more than 30 days after transplantation (adjusted HR, 0.17; 95% CI, 0.06-0.45) (Figure 1).Among 21 patients who developed AF within 30 days of HSCT, 7 (33.3%) experienced recurrent AF after discharge (Figure 2). Among patients with recurrent AF, the median time to recurrence was 6.1 months (IQR, 1.9-12.4 months). Most recurrences (71.4%) occurred within the first year after AF onset.\n                  \n                  \n                    Conclusion:\n                    AF onset &gt;30 days after transplantation was associated with significantly worse survival independent of age and sex, suggesting that AF timing may serve as an important prognostic marker. Larger multicenter studies are needed to validate these findings."
-  },
-  {
-    "title": "Abstract 13419: Stroke-Related Mortality Associated with Atrial Fibrillation: Rising Burden, Recent Declines, and Persistent Disparities in the United States, 1999-2024",
-    "link": "https://doi.org/10.1161/circ.154.suppl_1.13419",
-    "doi": "10.1161/circ.154.suppl_1.13419",
-    "journal": "Circulation",
-    "date": "Nov 02, 2026",
-    "date_ts": 1793577600.0,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false,
-    "abstract": "Background:\n                    Atrial fibrillation (AF) is the most common sustained cardiac arrhythmia and is a major risk factor for ischemic stroke, contributing substantially to stroke-related disability and mortality in the United States. Despite advances in anticoagulation therapy and stroke prevention strategies, the long-term population-level burden of stroke-related mortality among individuals with AF remains incompletely characterized. Evaluating temporal trends and disparities may identify vulnerable populations and inform targeted prevention efforts.\n                  \n                  \n                    Research Question:\n                    How have stroke-related mortality rates among U.S. adults with atrial fibrillation changed over time, and do these trends differ by sex, age, race/ethnicity, and geographic location?\n                    Methods\n                    We analyzed CDC WONDER mortality data from 1999-2024 for U.S. adults aged \u226525 years with stroke (ICD-10: I60-I69) and AF (ICD-10: I48) listed on death certificates. Age-adjusted mortality rates (AAMRs) were stratified by sex, age group, race/ethnicity, census region, and urbanization status. Temporal trends were assessed using Joinpoint regression and annual percent changes (APCs). Statistical significance was defined as p&lt;0.05.\n                  \n                  \n                    Results:\n                    A total of 713,308 stroke-related deaths associated with AF were identified. Overall mortality declined from 1999-2008 (APC, \u20130.52%, p&gt;0.05), increased from 2008-2018 (APC, 1.37%, p&lt;0.05), rose from 2018-2021 (APC, 6.93%, p&lt;0.05), and declined from 2021-2024 (APC, \u20132.63%, p&lt;0.05). Men had higher mortality than women (AAMR: 12.3 vs. 11.7 per 100,000). Among men, mortality increased from 2008-2018 (APC, 2.10%, p&lt;0.05) and 2018-2021 (APC, 9.16%, p&lt;0.05), then declined from 2021-2024 (APC, \u20132.79%, p&lt;0.05). Among women, mortality increased from 2007-2018 (APC, 0.75%, p&lt;0.05) and 2018-2021 (APC, 5.36%, p&lt;0.05), followed by a decline. Mortality was highest among older adults. White individuals had the highest AAMRs, followed by Black/African American, Asian/Pacific Islander, Hispanic, and American Indian/Alaska Native populations. Mortality was also higher in non-metropolitan areas and the Western census region.\n                  \n                  \n                    Conclusions:\n                    Stroke-related mortality associated with AF increased for more than a decade before declining after 2021, highlighting persistent opportunities for improved prevention and management. Men, older adults, and residents of non-metropolitan regions experienced a disproportionate mortality burden. These findings underscore the need for enhanced AF detection, equitable access to evidence-based anticoagulation, and targeted stroke prevention strategies to reduce ongoing demographic and geographic disparities."
-  },
-  {
-    "title": "Abstract 17151: Novel Guideline-Directed Medical Therapy and Ventricular Arrhythmia Risk in Diabetes with Non-Ischemic Cardiomyopathy",
-    "link": "https://doi.org/10.1161/circ.154.suppl_1.17151",
-    "doi": "10.1161/circ.154.suppl_1.17151",
-    "journal": "Circulation",
-    "date": "Nov 02, 2026",
-    "date_ts": 1793577600.0,
-    "tags": [
-      "VT",
-      "Genetics"
-    ],
-    "hot": false,
-    "abstract": "Introduction:\n                    The Analysis of Both Sex and Device Specific Factors on Outcomes in Patients with Non-Ischemic Cardiomyopathy (BIO-LIBRA) study studied contemporary outcomes implantable cardioverter defibrillators (ICD) or cardiac resynchronization therapy (CRT-D) in non-ischemic cardiomyopathy (NICM) patients with guideline-directed medical therapy (GDMT) including SGLT2 inhibitor (SGLT2i) and ARNI. However, the risk of ventricular arrhythmias (VT/VF) was not assessed by diabetes and novel GDMT.\n                  \n                  \n                    Objective:\n                    We aimed to examine the risk of VT/VF/Death by diabetes and novel GDMTs in NICM patients with ICD or CRT-D.\n                  \n                  \n                    Methods:\n                    We included 1000 patients from BIO-LIBRA, enrolling 336 (34%) patients with diabetes, further stratified by SGLT2i or ARNI use. Rates of VT/VF and death alone were assessed by Kaplan-Meier analyses. Multivariate Cox-proportional analyses were performed to assess the risk of the primary endpoint of VT/VF or death alone by diabetes and by novel GDMTs.\n                  \n                  \n                    Results:\n                    Patients with diabetes prescribed SGLT2i had the lowest rate of VT/VF compared to no SGLT2i (Figure A, 3% vs. 10%, log-rank p=0.023), linked to an 80% lower risk of VT/VF (HR=0.20, CI=0.03-1.50, p=0.12). Patients without diabetes had similar rates and risk of VT/VF with or without SGLT2i (Fig. A, HR=1.00, CI=0.14-7.43). Patients with diabetes and ARNI had a lower rate of death compared to no ARNI (Figure B, 8% vs. 17%, log-rank p=0.03) with a significant, 54% lower risk of death (HR=0.58, CI:0.36-0.94, p=0.025). Patients without diabetes had similar rates and risk of Death with or without ARNI as patients with diabetes and ARNI. Similar findings were found for VT/VF/death, but not for VT/VF only in patients with ARNI.\n                  \n                  \n                    Conclusion:\n                    Among NICM patients, the use of novel GDMT, SGLT2i was linked to a lower rate of VT/VF, while the use of ARNI was linked to a significantly lower risk of death in patients with diabetes, highlighting the importance of incorporating these new medications into their treatment regimen prior to an ICD or CRT-D implantation to improve outcomes."
-  },
-  {
-    "title": "Abstract 11605: Effect of Respiratory Sinus Arrhythmia-Guided Right Ventricular Pacing on Cardiac Output and Stroke Volume",
-    "link": "https://doi.org/10.1161/circ.154.suppl_1.11605",
-    "doi": "10.1161/circ.154.suppl_1.11605",
-    "journal": "Circulation",
-    "date": "Nov 02, 2026",
-    "date_ts": 1793577600.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false,
-    "abstract": "Background:\n                    Respiratory sinus arrhythmia (RSA) increases heart rate and slightly decreases stroke volume during inspiration, with the opposite physiological effects occurring during expiration. RSA improves ventilation-perfusion matching in the lungs and optimizes cardiac performance both at rest and during exercise. Patients with pacemaker (PM) -dependency completely lose the beneficial effects of RSA, resulting in impaired hemodynamics. Small neural networks known as central pattern generators (CPGs) are increasingly being recognized for their ability to re-establish physiological heart rate feedback responses in pathological conditions such as heart failure.\n                  \n                  \n                    Research Question:\n                    The aim of this study was to restore physiological heart rate modulation driven by autonomic neural activity using our newly developed RSA-guided pacemaker and to investigate the effects of RSA-guided pacing on cardiac output (CO) and stroke volume (SV) in a translational animal model.\n                  \n                  \n                    Methods:\n                    A total of 36 healthy pigs were included in the study (50% male, body weight 38+/-11 kg). Following induction of general anesthesia, pressure-volume loop (PVL) measurements were performed by inserting a pressure-volume catheter into the left ventricle. Cardiac output and stroke volume were measured invasively in 30 pigs. Ten of these animals received a temporary PM inserting the PM electrode into the RV apex, and underwent RV pacing at predefined single-lead pacing rates. Repeated PVL measurements were performed. In the second phase of the study, an additional six pigs were anesthetized, and respiratory sensors were implanted subcutaneously within the intercostal spaces. After achievement of adequate respiratory signals, PVL measurements were performed during RSA-guided right ventricular pacing at progressively increasing pacing rates. PVL measurements were repeated three times under each experimental condition. Results. Increasing heart rate resulted in a physiological increase in CO and a decrease in SV. Continuous RV pacing without RSA modulation at increasing pacing rates resulted in lower CO and SV compared with non-paced healthy pigs (Fig. 1). In contrast, stepwise enhancement of RSA-guided modulation during continuous pacing led to a gradual increase in CO, while the adverse effect of pacing on SV was attenuated (Fig. 2). Electrocardiographic recordings successfully demonstrated respiration-dependent heart rate variability during constant pacing rates when RSA guidance was applied (Fig. 3).\n                  \n                  \n                    Conclusions:\n                    Full RSA-modulated pacing using our neuronal-network-based pacemaker resulted in superior CO progression and higher SV at increasing heart rates compared with conventional constant-rate pacing in animals. These findings suggest that RSA-guided pacemaker therapy may improve both resting and exercise-related cardiac performance in patients with cardiovascular disease."
-  },
-  {
-    "title": "Lower ischaemic stroke risk in atrial flutter vs fibrillation? The jury is still out",
-    "link": "https://doi.org/10.1093/eurheartj/ehag788",
-    "doi": "10.1093/eurheartj/ehag788",
-    "journal": "European Heart Journal",
-    "date": "Nov 02, 2026",
-    "date_ts": 1793577600.0,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Pulsed Field\u00a0Versus\u00a0Contact\u00a0Force Radiofrequency Ablation\u00a0in Persistent\u00a0Atrial Fibrillation: A Meta\u2010Analysis",
-    "link": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/pace.70480?af=R",
-    "doi": "10.1111/pace.70480",
-    "journal": "PACE",
-    "date": "Nov 02, 2026",
-    "date_ts": 1793593908.0,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Background\n                    Atrial fibrillation (AF) remains a challenging arrhythmia to manage, and catheter ablation is a cornerstone therapy. Pulsed Field Ablation (PFA) has recently emerged as a novel non\u2010thermal alternative to Contact Force Radiofrequency (CF\u2010RF) ablation. This meta\u2010analysis compares the efficacy, safety, and procedural efficiency of PFA versus CF\u2010RF in patients with persistent atrial fibrillation.\n                  \n                  \n                    Methods\n                    A systematic review and meta\u2010analysis were conducted using randomized controlled trials and cohort studies identified from MEDLINE, Embase, and Cochrane databases. Primary outcomes included 12\u2010month freedom from atrial arrhythmia (AF, atrial flutter, or atrial tachycardia), procedure duration, fluoroscopy time, and major complications. Subgroup analyses were performed based on PFA device type (Farapulse vs. HT\u20109000Pro) and patient characteristics, including left atrial size and AF duration.\n                  \n                  \n                    Results\n                    \n                      Seventeen studies met inclusion criteria. PFA was associated with significantly higher 12\u2010month freedom from atrial arrhythmia compared with CF\u2010RF (OR = 1.36, 95% CI 1.26\u20131.47,\n                      p\n                      &lt; 0.001). Procedure time was markedly shorter with PFA (MD = \u221240.5 minutes,\n                      p\n                      &lt; 0.001), while fluoroscopy time also showed a significant reduction (MD = \u22121.8 minutes,\n                      p\n                      = 0.001). Major complications were significantly lower with PFA (1.2% vs. 2.8%; OR = 0.44, 95% CI 0.35\u20130.57,\n                      p\n                      &lt; 0.001).\n                    \n                  \n                  \n                    Conclusion\n                    In persistent AF, PFA, demonstrates superior efficacy, safety, and procedural efficiency compared with CF\u2010RFA, supporting its role as a potential first\u2010line ablation strategy. Larger multicenter trials with long\u2010term follow\u2010up are needed to confirm durability and device\u2010specific outcomes."
   }
 ]
