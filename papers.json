@@ -2550,6 +2550,19 @@
     "abstract": "ABSTRACT\n                  \n                    Background\n                    Pulsed field ablation (PFA) has emerged as a promising therapeutic modality for atrial fibrillation (AF) ablation, owing to its favorable safety profile and inherent tissue selectivity. Nevertheless, the cough reflex\u2014a phenomenon rarely encountered during conventional thermal ablation\u2014has been increasingly recognized as a distinctive procedural occurrence in the context of PFA. The incidence, underlying determinants, and device\u2010specific variability of this response remain insufficiently characterized in the existing literature.\n                  \n                  \n                    Methods\n                    \n                      A total of 105 consecutive patients undergoing pulmonary vein isolation were enrolled across three PFA systems (FARAPULSE,\n                      n\n                      \u2009=\u200930; PulseSelect,\n                      n\n                      \u2009=\u200950; VARIPULSE,\n                      n\n                      \u2009=\u200925). All procedures were performed under deep sedation utilizing propofol, with flunitrazepam administered as clinically indicated. The cough reflex was systematically graded using a 3\u2010point scale (0\u2009=\u2009absence of cough, 1\u2009=\u2009mild cough without appreciable body movement, 2\u2009=\u2009strong cough with significant body movement). Clinical characteristics, procedural parameters, and outcomes were subsequently compared across groups.\n                    \n                  \n                  \n                    Results\n                    \n                      PulseSelect was significantly associated with a more pronounced cough reflex relative to FARAPULSE (\n                      p\n                      \u2009=\u20090.006), with mean cough scores of 1.0 and 0.6, respectively. The incidence of strong cough was 64% with PulseSelect, 33% with FARAPULSE, and 44% with VARIPULSE. Severe coughing was significantly associated with male sex (94% vs. 63%,\n                      p\n                      \u2009&lt;\u20090.001), younger age (58\u2009\u00b1\u200912 vs. 66\u2009\u00b1\u20099.5 years,\n                      p\n                      \u2009&lt;\u20090.001), and elevated body mass index (25\u2009\u00b1\u20093.5 vs. 23\u2009\u00b1\u20093.4\u2009kg/m\n                      2\n                      ,\n                      p\n                      \u2009=\u20090.005). No significant association was identified between severe coughing and AF recurrence or total procedural duration. The incidence of asymptomatic cerebral infarction did not differ significantly among the three groups.\n                    \n                  \n                  \n                    Conclusions\n                    The cough reflex observed during PFA is most pronounced in patients treated with PulseSelect. Patient\u2010specific characteristics, including male sex, younger age, and elevated body mass index, were found to be significantly associated with severe coughing. These findings may provide valuable guidance for device selection and the optimization of sedation strategies aimed at enhancing procedural stability."
   },
   {
+    "title": "Pulsed Field Ablation in an 11-Year-Old with Refractory Focal Atrial Tachycardia",
+    "link": "https://doi.org/10.1016/j.hrcr.2026.12.019",
+    "doi": "10.1016/j.hrcr.2026.12.019",
+    "journal": "Heart Rhythm Case Rep",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "AFib",
+      "SVT"
+    ],
+    "hot": false
+  },
+  {
     "title": "Exercise-Induced P-Wave Oversensing Causing an Inappropriate Shock in an Extravascular Implantable Cardioverter-Defibrillator",
     "link": "https://doi.org/10.1016/j.hrcr.2026.12.016",
     "doi": "10.1016/j.hrcr.2026.12.016",
@@ -6224,18 +6237,5 @@
       "Other"
     ],
     "hot": false
-  },
-  {
-    "title": "Abstract 10256: Safety and Performance of a Novel Torque Tool During Pediatric Electrophysiology Studies: First in-Human Clinical Evaluation",
-    "link": "https://doi.org/10.1161/circ.154.suppl_1.10256",
-    "doi": "10.1161/circ.154.suppl_1.10256",
-    "journal": "Circulation",
-    "date": "Nov 02, 2026",
-    "date_ts": 1793577600.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false,
-    "abstract": "Introduction:\n                    Pediatric electrophysiology (EP) studies and catheter ablations can be limited by manual catheter torque and stability, especially during long or complex cases. Peritorq is a novel tool designed to improve catheter maneuverability and stability by enhancing the surface area that grips the catheter. Prior bench-top and animal testing has demonstrated device safety and efficacy.\n                  \n                  \n                    Methods:\n                    This prospective, multi-center study was IRB approved and consent was obtained before proceeding. After the EP study and ablation procedure was performed at the operator\u2019s discretion, evaluation of the torque tool was performed. Initial testing consisted of obtaining baseline catheter measurements including sensing, capture threshold and impedance without the tool in place on all ablation and diagnostic catheters. After ensuring stable catheter position and securing the torque tool on each individual catheter, measurements were repeated. Next, the operators were tasked with reaching 5 intra-cardiac locations (SVC-RA junction, fossa ovalis, AV node slow pathway area, coronary sinus os and lateral tricuspid valve (TV) annulus) with the ablation catheter starting at the IVC-RA junction. Each case was randomized (with or without tool) by a coin flip and the time to reach each location was recorded. Operators were asked to objectively rate the ease of manipulating the tool, catheter stability, hand comfort and maneuverability. Measurements with and without the tool, time to reach locations and objective scoring of the tool were compared using Wilcoxon rank sum test.\n                  \n                  \n                    Results:\n                    A total of 21 patients (mean age 15.1 \u00b1 3 years) had testing across 2 participating institutions with a mean procedure length of 2.5 \u00b1 1 hrs. There was no statistically significant difference between catheter impedance, sensing or capture threshold across all ablation and diagnostic catheters with or without the tool. With the tool in place, the average time to reach all intra-cardiac locations was shorter, reaching statistical significance (p&lt;0.05) in all locations except the slow pathway of the AV node. The largest impact on shorter time to reach location with the tool was the lateral TV annulus with a mean difference of 6.6 \u00b1 6.8 sec (p&lt;0.001). Objective measures of the tool had positive scores with a median of 5/5 for stability, though there was less preference for the tool with longer sheaths. There were no adverse events related to tool usage.\n                  \n                  \n                    Conclusion:\n                    First in-human testing of a novel catheter torque tool demonstrated safety without any impact on measures of catheter integrity. There was more rapid achievement of catheter placement with the tool especially at the lateral TV annulus where reach and stability can be challenging. This study demonstrates that the torque tool can be beneficial in pediatric EP studies and ablation procedures."
   }
 ]
