@@ -1,5 +1,30 @@
 [
   {
+    "title": "Ventricular Tachycardia Substrate in FLNC Cardiomyopathy",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126031097?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm",
+    "date": "Dec 25, 2026",
+    "date_ts": 1798170190.147469,
+    "tags": [
+      "VT",
+      "Genetics"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Cardiac memory evident after cardiac resynchronization therapy may be indicative of better resynchronized repolarization translating into improved clinical outcomes: Results from the Memory-CRT Study",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126031061?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm",
+    "date": "Dec 25, 2026",
+    "date_ts": 1798170190.147276,
+    "tags": [
+      "Devices"
+    ],
+    "hot": false
+  },
+  {
     "title": "Corrigendum to \u201cClinical performance of an atrial fibrillation burden tracking algorithm: Evaluation against reference public and clinical textile electrocardiographic datasets\u201d, <em>Heart Rhythm O</em><sup><em>2</em></sup>, Volume 7, Issue 6, p1077-1085, June 2026",
     "link": "https://www.sciencedirect.com/science/article/pii/S2666501826006811?dgcid=rss_sd_all",
     "doi": null,
@@ -49,6 +74,43 @@
       "AFib"
     ],
     "hot": false
+  },
+  {
+    "title": "Discontinuation of Anticoagulation After AF Ablation: Status or Decision at Six Months?",
+    "link": "https://doi.org/10.1093/europace/euag373",
+    "doi": "10.1093/europace/euag373",
+    "journal": "EP Europace",
+    "date": "Dec 24, 2026",
+    "date_ts": 1798070400.0,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Pulmonary Vein Reconnection After Circular Array Pulsed-Field Ablation: Anatomical Patterns and Procedural Insights",
+    "link": "https://doi.org/10.1093/europace/euag367",
+    "doi": "10.1093/europace/euag367",
+    "journal": "EP Europace",
+    "date": "Dec 24, 2026",
+    "date_ts": 1798070400.0,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Asymptomatic atrial fibrillation should be treated with rhythm control just like symptomatic atrial fibrillation: PRO/CON",
+    "link": "https://doi.org/10.1093/europace/euag359",
+    "doi": "10.1093/europace/euag359",
+    "journal": "EP Europace",
+    "date": "Dec 24, 2026",
+    "date_ts": 1798070400.0,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false,
+    "abstract": "Abstract\n                  Whether rhythm-control therapy, particularly catheter ablation, should be systematically pursued in asymptomatic atrial fibrillation (AF) remains a major unresolved controversy in contemporary cardiology. Historically, symptoms have served as the principal gatekeeper for rhythm management, yet emerging evidence challenges this binary paradigm.\n                  Proponents argue that the absence of symptoms is often deceptive; many individuals are \u2018pseudo-asymptomatic\u2019, exhibiting unmasked functional improvements following sinus rhythm restoration. Moreover, AF prognosis is largely decoupled from symptom perception, with asymptomatic patients facing comparable risks of thromboembolism, adverse atrial remodeling, and heart failure. Given the hemodynamic derangements inherent to rate control (loss of atrial systole and rhythm irregularity) and the enhanced safety profile of catheter ablation\u2014particularly pulsed field ablation\u2014early intervention is advocated to prevent disease progression, heart failure, stroke, and cognitive decline before irreversible substrate develops.\n                  Conversely, opponents emphasize that evidence supporting early rhythm control reflects multimodal medical strategies rather than routine upfront ablation. In truly asymptomatic patients, immediate and tangible procedural risks (including vascular injury, cardiac tamponade, stroke, and iatrogenic arrhythmias) may offset delayed and unproven prognostic gains. Furthermore, reductions in surrogate endpoints, such as arrhythmia burden, do not inherently translate into net clinical benefit on hard outcomes. Opponents emphasize rigorous symptom assessment, comprehensive lifestyle and comorbidity management, and procedural restraint until dedicated randomized trials demonstrate prognostic superiority.\n                  Ultimately, this controversy highlights that asymptomatic AF is not a monolithic entity, necessitating a nuanced evaluation that balances biological plausibility, individualized clinical phenotypes, procedural safety, and healthcare resource allocation."
   },
   {
     "title": "Natural History of Atrial Fibrillation After Patent Foramen Ovale Closure",
@@ -2781,6 +2843,19 @@
     ],
     "hot": false,
     "abstract": "ABSTRACT\n                  \n                    Background\n                    Pulsed field ablation (PFA) has emerged as a promising therapeutic modality for atrial fibrillation (AF) ablation, owing to its favorable safety profile and inherent tissue selectivity. Nevertheless, the cough reflex\u2014a phenomenon rarely encountered during conventional thermal ablation\u2014has been increasingly recognized as a distinctive procedural occurrence in the context of PFA. The incidence, underlying determinants, and device\u2010specific variability of this response remain insufficiently characterized in the existing literature.\n                  \n                  \n                    Methods\n                    \n                      A total of 105 consecutive patients undergoing pulmonary vein isolation were enrolled across three PFA systems (FARAPULSE,\n                      n\n                      \u2009=\u200930; PulseSelect,\n                      n\n                      \u2009=\u200950; VARIPULSE,\n                      n\n                      \u2009=\u200925). All procedures were performed under deep sedation utilizing propofol, with flunitrazepam administered as clinically indicated. The cough reflex was systematically graded using a 3\u2010point scale (0\u2009=\u2009absence of cough, 1\u2009=\u2009mild cough without appreciable body movement, 2\u2009=\u2009strong cough with significant body movement). Clinical characteristics, procedural parameters, and outcomes were subsequently compared across groups.\n                    \n                  \n                  \n                    Results\n                    \n                      PulseSelect was significantly associated with a more pronounced cough reflex relative to FARAPULSE (\n                      p\n                      \u2009=\u20090.006), with mean cough scores of 1.0 and 0.6, respectively. The incidence of strong cough was 64% with PulseSelect, 33% with FARAPULSE, and 44% with VARIPULSE. Severe coughing was significantly associated with male sex (94% vs. 63%,\n                      p\n                      \u2009&lt;\u20090.001), younger age (58\u2009\u00b1\u200912 vs. 66\u2009\u00b1\u20099.5 years,\n                      p\n                      \u2009&lt;\u20090.001), and elevated body mass index (25\u2009\u00b1\u20093.5 vs. 23\u2009\u00b1\u20093.4\u2009kg/m\n                      2\n                      ,\n                      p\n                      \u2009=\u20090.005). No significant association was identified between severe coughing and AF recurrence or total procedural duration. The incidence of asymptomatic cerebral infarction did not differ significantly among the three groups.\n                    \n                  \n                  \n                    Conclusions\n                    The cough reflex observed during PFA is most pronounced in patients treated with PulseSelect. Patient\u2010specific characteristics, including male sex, younger age, and elevated body mass index, were found to be significantly associated with severe coughing. These findings may provide valuable guidance for device selection and the optimization of sedation strategies aimed at enhancing procedural stability."
+  },
+  {
+    "title": "A rare form of verapamil-resistant fascicular ventricular tachycardia leading to tachycardia-induced cardiomyopathy in a young adult: a case report",
+    "link": "https://doi.org/10.1016/j.hrcr.2026.12.022",
+    "doi": "10.1016/j.hrcr.2026.12.022",
+    "journal": "Heart Rhythm Case Rep",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "VT",
+      "Genetics"
+    ],
+    "hot": false
   },
   {
     "title": "Pulsed field ablation at the mitral isthmus: electroanatomical mapping demonstrates low rates of acute mitral isthmus block",
@@ -6161,80 +6236,6 @@
     "journal": "Heart Rhythm",
     "date": "Nov 07, 2026",
     "date_ts": 1794022420.064441,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Mapping and Outcome Implications of Left Atrial Low Voltage Regions as Determined by a Novel 122-electrode Spherical Mapping and Ablation Catheter",
-    "link": "https://doi.org/10.1093/europace/euag315",
-    "doi": "10.1093/europace/euag315",
-    "journal": "EP Europace",
-    "date": "Nov 07, 2026",
-    "date_ts": 1794009600.0,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false,
-    "abstract": "Abstract\n                  \n                    Aims\n                    A novel 122-electrode spherical mapping/pulsed field ablation (PFA) device is known to effectively ablate atrial fibrillation (AF). The aim of this study is threshold optimization of LVA for the unique geometry of the Globe electrodes and the prognostic association, to evaluate if the extent of low voltage areas could predict recurrence.\n                  \n                  \n                    Methods and Results\n                    The PULSAR study was an IDE trial of 183 patients undergoing first-time paroxysmal AF ablation with one-year outcomes of any atrial arrhythmia. During this study, a subset of patients (n=82) had detailed pre-ablation voltage maps performed with the catheter. Pulmonary vein isolation (PVI) was then performed with PFA. Patients were followed with weekly transtelephonic monitoring, ECG, and Holters at 3, 6, and 12 months. Recurrence was defined as any atrial arrhythmia (AA) &amp;gt; 30 seconds.\n                    Receiver operator curve (ROC) analysis revealed that a low voltage threshold of 1.0 mV had the highest value (0.735). The percentage LVA surface area resulting from a threshold of 1.0 mV that predicted AA recurrence was 11.6%. Univariate and multivariate analysis revealed the percentage LVA was the strongest predictor of AA recurrence. The 12-month freedom from AA was 84.6% and 52.9% for subjects under and over the low voltage area threshold respectively.\n                  \n                  \n                    Conclusions\n                    A voltage threshold of 1.0 mV is proposed as a threshold for defining LVA using the spherical catheter, but a range of approximately 0.5-1.5 mV yielded similar performance. Increased low voltage area in the pre-ablation atrial map was associated with a higher risk of AA recurrence."
-  },
-  {
-    "title": "Defining the Substrate in Scar-Related Ventricular Tachycardia: A Hierarchy of Evidence for Arrhythmogenicity",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26009436?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Clinical EP",
-    "date": "Nov 06, 2026",
-    "date_ts": 1793937504.517653,
-    "tags": [
-      "VT",
-      "Genetics"
-    ],
-    "hot": false
-  },
-  {
-    "title": "A Novel Bundle Branch Re-Entrant Ventricular Tachycardia Using a Septal Purkinje Network as the Retrograde Limb",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26007723?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Clinical EP",
-    "date": "Nov 06, 2026",
-    "date_ts": 1793937504.517587,
-    "tags": [
-      "VT"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Three-Dimensional Visualization of Regional Epicardial Tissue Changes After Vein of Marshall Ethanol Infusion",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126029322?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Nov 06, 2026",
-    "date_ts": 1793937504.291147,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Exercise exposure and arrhythmic patterns in arrhythmogenic right ventricular cardiomyopathy",
-    "link": "https://www.sciencedirect.com/science/article/pii/S154752712602936X?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Nov 06, 2026",
-    "date_ts": 1793937504.29112,
-    "tags": [
-      "Genetics"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Microgravity and Cardiac Electrophysiology: Autonomic Remodeling, Arrhythmogenesis, and Implications for Long-Duration Spaceflight",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126029383?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Nov 06, 2026",
-    "date_ts": 1793937504.29109,
     "tags": [
       "Other"
     ],
