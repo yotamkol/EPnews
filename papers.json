@@ -1,5 +1,68 @@
 [
   {
+    "title": "Na<sub>V</sub>\u03b21 co-expression enables Na<sub>V</sub>1.8-short\u2013mediated enhancement of cardiac sodium current",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126031139?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm",
+    "date": "Dec 29, 2026",
+    "date_ts": 1798520937.33128,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "From External Validation to Local Clinical Value",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126031140?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "Heart Rhythm",
+    "date": "Dec 29, 2026",
+    "date_ts": 1798520937.331142,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Real World Implementation of the EHRA Algorithm to Manage Patients With CIED Undergoing Photon\u2010Based Radiation Therapy",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/pace.70517?af=R",
+    "doi": "10.1111/pace.70517",
+    "journal": "PACE",
+    "date": "Dec 28, 2026",
+    "date_ts": 1798431030.0,
+    "tags": [
+      "AI"
+    ],
+    "hot": false,
+    "abstract": "ABSTRACT\n                  \n                    Background\n                    The rising number of patients with cardiac implantable electronic devices (CIEDs) undergoing radiotherapy (RT) poses increasing safety concerns due to potential malfunction of CIEDs. Current recommendations of international societies suggest stratified risk\u2010based management, yet real\u2010world data on its implementation are limited.\n                  \n                  \n                    Methods\n                    We conducted a retrospective observational study at a tertiary academic center, analyzing all patients with CIEDs who underwent RT between January 2022 and December 2025. Patient risk stratification was performed in accordance with the European Heart Rhythm Association (EHRA) algorithm. Device interrogation occurred prior to and following RT in all, at mid\u2010therapy in intermediate\u2010risk, and weekly during RT for high\u2010risk patients. During radiation sessions patients were monitored via pulse oximetry, ECG monitoring was used in selected patients; no CIED relocation was performed. Magnet application or reprogramming was recommended only in a few selected cases.\n                  \n                  \n                    Results\n                    \n                      Among 5,286 patients treated with RT, 129 RT courses from 118 CIED carriers (2.2 %) were analyzed. Transvenous pacemakers were the most common devices (\n                      n\n                      = 102), followed by ICD (\n                      n\n                      = 12), CRT\u2010D (\n                      n\n                      = 7), CRT\u2010P (\n                      n\n                      = 4), leadless pacemakers (\n                      n\n                      = 3), and subcutaneous ICD (\n                      n\n                      = 1). The most frequently treated malignancies were prostate (30%), lung (27%), and head and neck (9%) cancer. 22 RT courses (17%) were classified as high\u2010risk, 30 (23%) as intermediate and 77 (60%) as low risk. No clinical adverse events were reported. However, one high\u2010risk ICD patient experienced a device malfunction with inactivation of antitachycardia therapy.\n                    \n                  \n                  \n                    Conclusion\n                    Our findings suggest that RT is safe in patients with CIEDs in common practice, if a structured management approach based on EHRA guidelines is followed. Specifically, regular device follow\u2010up examinations including remote monitoring in high\u2010risk patients as well as pulse oximetry monitoring during radiation sessions are mandatory."
+  },
+  {
+    "title": "Effects of Delivery Parameters on Lesion Formation and Transmurality During Pulsed Field Ablation: An In Vitro Study",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/pace.70535?af=R",
+    "doi": "10.1111/pace.70535",
+    "journal": "PACE",
+    "date": "Dec 28, 2026",
+    "date_ts": 1798430572.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false,
+    "abstract": "ABSTRACT\n                  \n                    Background\n                    The effects of delivery parameters on pulsed field ablation (PFA) lesion formation remain poorly characterized.\n                  \n                  \n                    Methods\n                    An In vitro potato slice model was used to evaluate the effects of delivery number, overlap percentage, and catheter distance on lesion area and transmurality ratio.\n                  \n                  \n                    Results\n                    \n                      Eighty\u2010one slices underwent ablation. Good transmurality was consistently achieved in 1.5\u2010 and 3.0\u2010mm slices but was reduced in 4.5\u2010mm slices. Lesion area increased with additional deliveries (\n                      r\n                      = 0.79,\n                      p\n                      &lt; 0.01) and decreased with greater overlap (\n                      r\n                      = \u22120.79,\n                      p\n                      &lt; 0.01) and increasing catheter distance (\n                      r\n                      = \u22120.76,\n                      p\n                      &lt; 0.01).\n                    \n                  \n                  \n                    Conclusions\n                    Delivery parameters significantly influence PFA lesion formation and transmurality, providing mechanistic insights to optimize lesion creation."
+  },
+  {
+    "title": "Electrical Performance and Predictors of High Shock Impedance in Recalled GORE (ePTFE)\u2010Coated Defibrillation Leads",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/pace.70537?af=R",
+    "doi": "10.1111/pace.70537",
+    "journal": "PACE",
+    "date": "Dec 28, 2026",
+    "date_ts": 1798430434.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false,
+    "abstract": "ABSTRACT\n                  \n                    Background\n                    Recently, an advisory was issued regarding potential shock coil calcification and reduced shock efficacy with expanded polytetrafluoroethylene (ePTFE) coated defibrillation leads. Predictors of calcification are not known.\n                  \n                  \n                    Objective\n                    To determine the prevalence, and markers of ePTFE lead calcification.\n                  \n                  \n                    Methods\n                    We included all patients with the single coil (SC) or dual coil (DC) Boston Scientific ePTFE defibrillator leads in this study. The study group comprised patients meeting HRS criteria for lead calcification and was compared with patients not meeting those criteria\n                  \n                  \n                    Results\n                    \n                      A total of 138 patients with ePTFE defibrillator leads were studied. During 11.7\u00b14.3 years follow up, 37 patients (26.8%) met HRS advisory criteria for calcification, defined as a 20 \u03a9 rise from baseline shock impedance (SI) to a minimum of 90 \u03a9 for SC leads or 70 \u03a9 for DC leads. RV lead pacing thresholds (1.22\u00a0V vs. 0.94\u00a0V,\n                      p\n                      = 0.002), SI (mean 92.6 \u2126 vs. 61.4 \u2126,\n                      p\n                      &lt; 0.001) and change in SI (mean +34.2 \u2126 vs. \u22120.67 \u2126,\n                      p\n                      &lt; 0.001) were significantly higher in the study group. Calcification was higher in DC (35.1%) than SC (23.8%) leads. Logistic regression analysis demonstrated elevated pacing thresholds (OR 3.68,\n                      p\n                      = 0.004), Black or African American race (OR 2.81,\n                      p\n                      = 0.03) and younger age (OR 1.03 per 1\u2010year decrease,\n                      p\n                      = 0.033) were associated with ePTFE lead calcification.\n                    \n                  \n                  \n                    Conclusion\n                    The prevalence of rising SI is high in ePTFE leads, particularly DC leads, younger patients, and those who self\u2010identified as Black in this cohort. Closer device monitoring is important in this group to prevent ineffective shocks."
+  },
+  {
     "title": "A novel multimodal strategy for superior vena cava isolation with a mapping-integrated pentaspline pulsed field ablation catheter",
     "link": "https://www.sciencedirect.com/science/article/pii/S1547527126031164?dgcid=rss_sd_all",
     "doi": null,
@@ -10,6 +73,80 @@
       "Other"
     ],
     "hot": false
+  },
+  {
+    "title": "Right Atrial Appendage Pacing in the era of Left Bundle Branch Area Pacing. What are we Missing? Pace Less, Pace Better",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/pace.70532?af=R",
+    "doi": "10.1111/pace.70532",
+    "journal": "PACE",
+    "date": "Dec 28, 2026",
+    "date_ts": 1798427877.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false,
+    "abstract": "ABSTRACT\n                  Left bundle branch area pacing (LBBAP) has restored physiological ventricular activation, but atrial pacing has not undergone a similar evolution. In most dual\u2010chamber implants, the atrial lead is still placed in the right atrial appendage (RAA), a site that prolongs paced P\u2010wave duration and may promote interatrial dyssynchrony. This mini\u2010review examines why RAA pacing should not be considered neutral, how atrial pacing burden interacts with pacing site and underlying atrial disease, and why Bachmann bundle (BB) pacing deserves reconsideration now that LBBAP tools have made septal implantation more reproducible. The central message is primarily programming\u2010based: avoid unnecessary atrial pacing, preserve intrinsic sinus rhythm when safe, and, when atrial pacing is unavoidable, consider a more physiological atrial site in selected patients."
+  },
+  {
+    "title": "Procedural safety of transvenous extraction of ePTFE-coated leads: a multicentre Italian registry",
+    "link": "https://doi.org/10.1093/europace/euag375",
+    "doi": "10.1093/europace/euag375",
+    "journal": "EP Europace",
+    "date": "Dec 28, 2026",
+    "date_ts": 1798416000.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Carotid sinus massage after detecting orthostatic hypotension: explanatory findings and indications for further monitoring",
+    "link": "https://doi.org/10.1093/europace/euag371",
+    "doi": "10.1093/europace/euag371",
+    "journal": "EP Europace",
+    "date": "Dec 28, 2026",
+    "date_ts": 1798416000.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Viro-Genetic Manipulation of the Cardiac Conduction System",
+    "link": "https://doi.org/10.1161/circep.126.015389",
+    "doi": "10.1161/circep.126.015389",
+    "journal": "Circ: Arrhythmia & EP",
+    "date": "Dec 28, 2026",
+    "date_ts": 1798416000.0,
+    "tags": [
+      "Genetics"
+    ],
+    "hot": false
+  },
+  {
+    "title": "SPEQTRA-LBBAP: Stimulation Protocol Enhancing QRS Transition Recognition Accuracy During Left Bundle Branch Area Pacing",
+    "link": "https://doi.org/10.1161/circep.126.015374",
+    "doi": "10.1161/circep.126.015374",
+    "journal": "Circ: Arrhythmia & EP",
+    "date": "Dec 28, 2026",
+    "date_ts": 1798416000.0,
+    "tags": [
+      "Devices"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Impact of Contact Force on Lesion Formation in the Left Ventricular Summit and Basal Septum During Aortic Root Ablation in a Swine Model",
+    "link": "https://doi.org/10.1161/circep.126.015482",
+    "doi": "10.1161/circep.126.015482",
+    "journal": "Circ: Arrhythmia & EP",
+    "date": "Dec 28, 2026",
+    "date_ts": 1798416000.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false,
+    "abstract": "BACKGROUND:\n                    The ventricular outflow tracts are a common site of ventricular arrhythmias, targetable with focal ablations using radiofrequency ablation. This study aimed to examine the association between contact force (CF) and lesion formation following radiofrequency ablation at the aortic sinus of Valsalva (AoS), compared with endocardial and epicardial lesions.\n                  \n                  \n                    METHODS:\n                    In anesthetized swine, radiofrequency ablation was performed (30 watts, 60 seconds) at the AoS and ventricular endocardium and epicardium, guided by a prespecified CF target range and cardiac imaging. Biophysical parameters were documented and lesions assessed macroscopically, with dimensions digitally measured. Analysis was performed using achieved average CF and impedance fall. Associations between predictors and lesion formation between ablation sites were examined using generalized linear mixed-effects model analysis.\n                  \n                  \n                    RESULTS:\n                    \n                      Left sinus of Valsalva ablation led to visible lesions at the aortic-mitral continuity, whereas right sinus of Valsalva ablation formed lesions in the basal septum. AoS lesion volumes were smaller than those in the endocardium (71.6 versus 382.1 mm\n                      3\n                      ;\n                      P\n                      &lt;0.001) or epicardium (71.6 versus 228.0 mm\n                      3\n                      ;\n                      P\n                      &lt;0.001). In the endocardium, lesion volumes increased by \u224823.4% per 10-gram increase in average CF (exp [10\u03b2], 1.234 [95% CI, 1.105\u20131.377]). The model slope in the AoS was significantly less positive than in the endocardium (\u03b2=\u22120.026 [95% CI, \u22120.042 to \u22120.011];\n                      P\n                      =0.001), demonstrating no significant positive association between increased average CF and lesion volume. In contrast, impedance fall demonstrated a positive association with lesion volume at the AoS, endocardium and epicardium.\n                    \n                  \n                  \n                    CONCLUSIONS:\n                    The relationship between average CF and radiofrequency ablation lesion volume differs between the AoS and ventricular myocardium, with no significant positive association detected between CF and lesion volume in the AoS. In contrast, impedance fall demonstrated a positive association with lesion formation. Left sinus of Valsalva ablation produces lesions directed toward the aortic-mitral continuity, and right sinus of Valsalva ablation produces lesions in the basal septum."
   },
   {
     "title": "Ventricular Tachycardia Substrate in FLNC Cardiomyopathy",
@@ -2855,6 +2992,19 @@
     ],
     "hot": false,
     "abstract": "ABSTRACT\n                  \n                    Background\n                    Pulsed field ablation (PFA) has emerged as a promising therapeutic modality for atrial fibrillation (AF) ablation, owing to its favorable safety profile and inherent tissue selectivity. Nevertheless, the cough reflex\u2014a phenomenon rarely encountered during conventional thermal ablation\u2014has been increasingly recognized as a distinctive procedural occurrence in the context of PFA. The incidence, underlying determinants, and device\u2010specific variability of this response remain insufficiently characterized in the existing literature.\n                  \n                  \n                    Methods\n                    \n                      A total of 105 consecutive patients undergoing pulmonary vein isolation were enrolled across three PFA systems (FARAPULSE,\n                      n\n                      \u2009=\u200930; PulseSelect,\n                      n\n                      \u2009=\u200950; VARIPULSE,\n                      n\n                      \u2009=\u200925). All procedures were performed under deep sedation utilizing propofol, with flunitrazepam administered as clinically indicated. The cough reflex was systematically graded using a 3\u2010point scale (0\u2009=\u2009absence of cough, 1\u2009=\u2009mild cough without appreciable body movement, 2\u2009=\u2009strong cough with significant body movement). Clinical characteristics, procedural parameters, and outcomes were subsequently compared across groups.\n                    \n                  \n                  \n                    Results\n                    \n                      PulseSelect was significantly associated with a more pronounced cough reflex relative to FARAPULSE (\n                      p\n                      \u2009=\u20090.006), with mean cough scores of 1.0 and 0.6, respectively. The incidence of strong cough was 64% with PulseSelect, 33% with FARAPULSE, and 44% with VARIPULSE. Severe coughing was significantly associated with male sex (94% vs. 63%,\n                      p\n                      \u2009&lt;\u20090.001), younger age (58\u2009\u00b1\u200912 vs. 66\u2009\u00b1\u20099.5 years,\n                      p\n                      \u2009&lt;\u20090.001), and elevated body mass index (25\u2009\u00b1\u20093.5 vs. 23\u2009\u00b1\u20093.4\u2009kg/m\n                      2\n                      ,\n                      p\n                      \u2009=\u20090.005). No significant association was identified between severe coughing and AF recurrence or total procedural duration. The incidence of asymptomatic cerebral infarction did not differ significantly among the three groups.\n                    \n                  \n                  \n                    Conclusions\n                    The cough reflex observed during PFA is most pronounced in patients treated with PulseSelect. Patient\u2010specific characteristics, including male sex, younger age, and elevated body mass index, were found to be significantly associated with severe coughing. These findings may provide valuable guidance for device selection and the optimization of sedation strategies aimed at enhancing procedural stability."
+  },
+  {
+    "title": "Dual-Access Pulsed-Field Ablation for Atrial Fibrillation in Interrupted Inferior Vena Cava: The Azygos Continuation as a Conduit for Intracardiac Echocardiography to Guide Superior Transseptal Puncture",
+    "link": "https://doi.org/10.1016/j.hrcr.2026.12.027",
+    "doi": "10.1016/j.hrcr.2026.12.027",
+    "journal": "Heart Rhythm Case Rep",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "AFib",
+      "Imaging"
+    ],
+    "hot": false
   },
   {
     "title": "Rate-dependent induction of non\u2013pulmonary vein premature atrial contractions by constant atrial pacing",
@@ -6093,152 +6243,6 @@
     "date_ts": 1794107001.388602,
     "tags": [
       "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Directional Topology Analysis of the Subsurface of the Triangle of Koch and Atrioventricular Septum",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826006409?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm O2",
-    "date": "Nov 08, 2026",
-    "date_ts": 1794107001.388573,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "VASOPRESSOR-SUPPORTED MAPPING OF SCAR-RELATED VENTRICULAR TACHYCARDIA: EFFICACY AND SAFETY OF A PRE-LOADING ABLATION STRATEGY",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826006380?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm O2",
-    "date": "Nov 08, 2026",
-    "date_ts": 1794107001.388541,
-    "tags": [
-      "VT"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Routine Echocardiography After Pediatric and Congenital Arrhythmia Ablations: Clinical Utility and Cost Effectiveness",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826006367?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm O2",
-    "date": "Nov 08, 2026",
-    "date_ts": 1794107001.388464,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Ventricular Fibrillation During Pulsed Field Ablation With Dual-Energy Focal Catheters in Patients With Cardiac Implantable Electronic Devices",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126029760?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Nov 08, 2026",
-    "date_ts": 1794107001.307977,
-    "tags": [
-      "VT"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Centralized Remote Monitoring Enables Detection of Institutional Outliers in Cardiac Implantable Electronic Device Longevity: A Case for National Benchmarking",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126029747?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Nov 08, 2026",
-    "date_ts": 1794107001.307945,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Cardiac electrophysiology procedures must be performed exclusively by trained electrophysiologists: A statement from the Heart Rhythm Society and Heart Rhythm Advocates",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126028213?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Nov 08, 2026",
-    "date_ts": 1794107001.307911,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Metabolic Dysfunction-Associated Steatotic Liver Disease and Sudden Cardiac Death: Epidemiology, Mechanisms, Risk Stratification, and Prevention",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126029759?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Nov 08, 2026",
-    "date_ts": 1794107001.307874,
-    "tags": [
-      "SCD"
-    ],
-    "hot": false
-  },
-  {
-    "title": "From Rotational Activation to Reentry Initiation in Scar-Related Ventricular Tachycardia: Unidirectional Block at a Conducting Gap Along a Fixed Line of Block",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126029735?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Nov 08, 2026",
-    "date_ts": 1794107001.307705,
-    "tags": [
-      "VT"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Air Embolism During Cryoballoon Ablation for Atrial Fibrillation Under Different Respiratory Management Strategies",
-    "link": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/pace.70498?af=R",
-    "doi": "10.1111/pace.70498",
-    "journal": "PACE",
-    "date": "Nov 08, 2026",
-    "date_ts": 1794102852.0,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Background\n                    Coronary air embolism is a rare but potentially fatal complication during catheter ablation for atrial fibrillation (AF). Use of large\u2010bore sheaths, such as those required for balloon\u2010based catheter ablation, in the setting of unstable respiratory control may increase the risk.\n                  \n                  \n                    Methods\n                    \n                      We retrospectively evaluated consecutive patients who underwent first\u2010time cryoballoon ablation (CBA) for AF from January 2017 to December 2024. Patients were divided into two groups according to respiratory management strategy: adaptive servo\u2010ventilation (ASV,\n                      n\n                      = 266) and laryngeal mask with mechanical ventilation (LM,\n                      n\n                      = 225). The incidence of complications was compared, with a primary focus on air embolism.\n                    \n                  \n                  \n                    Results\n                    \n                      A total of 491 patients (median age 68 years, 71.3% male) were included. Coronary air embolism occurred in 5 patients (1.9%) in the ASV group and in none of the patients in the LM group (absolute risk difference, 1.9%; 95% CI, \u22120.1% to 4.3%;\n                      p\n                      = 0.066). In one patient with coronary air embolism, brain MRI performed on the day of the procedure incidentally revealed an asymptomatic acute cerebral embolic lesion. Other complications included two cases of cardiac tamponade in the ASV group and two cases of transient phrenic nerve palsy in the LM group.\n                    \n                  \n                  \n                    Conclusions\n                    Coronary air embolism was numerically less frequent in patients undergoing cryoballoon ablation with laryngeal mask ventilation than in those managed with ASV, although the difference did not reach statistical significance. Further prospective studies are warranted to clarify the potential role of respiratory management in procedural safety."
-  },
-  {
-    "title": "Air Embolism During Cryoballoon Ablation for Atrial Fibrillation Under Different Respiratory Management Strategies",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1111/pace.70498?af=R",
-    "doi": "10.1111/pace.70498",
-    "journal": "PACE",
-    "date": "Nov 08, 2026",
-    "date_ts": 1794102852.0,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false,
-    "abstract": "ABSTRACT\n                  \n                    Background\n                    Coronary air embolism is a rare but potentially fatal complication during catheter ablation for atrial fibrillation (AF). Use of large\u2010bore sheaths, such as those required for balloon\u2010based catheter ablation, in the setting of unstable respiratory control may increase the risk.\n                  \n                  \n                    Methods\n                    \n                      We retrospectively evaluated consecutive patients who underwent first\u2010time cryoballoon ablation (CBA) for AF from January 2017 to December 2024. Patients were divided into two groups according to respiratory management strategy: adaptive servo\u2010ventilation (ASV,\n                      n\n                      = 266) and laryngeal mask with mechanical ventilation (LM,\n                      n\n                      = 225). The incidence of complications was compared, with a primary focus on air embolism.\n                    \n                  \n                  \n                    Results\n                    \n                      A total of 491 patients (median age 68 years, 71.3% male) were included. Coronary air embolism occurred in 5 patients (1.9%) in the ASV group and in none of the patients in the LM group (absolute risk difference, 1.9%; 95% CI, \u22120.1% to 4.3%;\n                      p\n                      = 0.066). In one patient with coronary air embolism, brain MRI performed on the day of the procedure incidentally revealed an asymptomatic acute cerebral embolic lesion. Other complications included two cases of cardiac tamponade in the ASV group and two cases of transient phrenic nerve palsy in the LM group.\n                    \n                  \n                  \n                    Conclusions\n                    Coronary air embolism was numerically less frequent in patients undergoing cryoballoon ablation with laryngeal mask ventilation than in those managed with ASV, although the difference did not reach statistical significance. Further prospective studies are warranted to clarify the potential role of respiratory management in procedural safety."
-  },
-  {
-    "title": "AI-ECG Atrial Fibrillation Detection: Unlocking Secrets in Sinus Rhythm?",
-    "link": "https://doi.org/10.1161/circulationaha.126.083868",
-    "doi": "10.1161/circulationaha.126.083868",
-    "journal": "Circulation",
-    "date": "Nov 07, 2026",
-    "date_ts": 1794009600.0,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "AI-ECG: Gatekeeper-in-Training for Population-level Atrial Fibrillation Screening",
-    "link": "https://doi.org/10.1161/circulationaha.126.083888",
-    "doi": "10.1161/circulationaha.126.083888",
-    "journal": "Circulation",
-    "date": "Nov 07, 2026",
-    "date_ts": 1794009600.0,
-    "tags": [
-      "AFib"
     ],
     "hot": false
   }
