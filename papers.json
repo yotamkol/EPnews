@@ -1,5 +1,30 @@
 [
   {
+    "title": "Anticoagulation for Atrial Fibrillation with Intermediate Stroke Risk",
+    "link": "https://www.nejm.org/doi/full/10.1056/NEJMc2613881?af=R&rss=currentIssue",
+    "doi": "10.1056/NEJMc2613881",
+    "journal": "NEJM",
+    "date": "Jan 01, 2027",
+    "date_ts": 1798777590.72454,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false
+  },
+  {
+    "title": "18F-FAPI PET/CT visualizes arrhythmogenic substrate beyond the scar in post-infarction ventricular arrhythmia",
+    "link": "https://doi.org/10.1093/eurheartj/ehag1020",
+    "doi": "10.1093/eurheartj/ehag1020",
+    "journal": "European Heart Journal",
+    "date": "Dec 31, 2026",
+    "date_ts": 1798675200.0,
+    "tags": [
+      "VT",
+      "Genetics"
+    ],
+    "hot": false
+  },
+  {
     "title": "Subcutaneous implantable cardioverter-defibrillator infection: critical role of post-extraction management",
     "link": "https://doi.org/10.1093/eurheartj/ehag1004",
     "doi": "10.1093/eurheartj/ehag1004",
@@ -3472,6 +3497,30 @@
     "abstract": "ABSTRACT\n                  \n                    Background\n                    Pulsed field ablation (PFA) has emerged as a promising therapeutic modality for atrial fibrillation (AF) ablation, owing to its favorable safety profile and inherent tissue selectivity. Nevertheless, the cough reflex\u2014a phenomenon rarely encountered during conventional thermal ablation\u2014has been increasingly recognized as a distinctive procedural occurrence in the context of PFA. The incidence, underlying determinants, and device\u2010specific variability of this response remain insufficiently characterized in the existing literature.\n                  \n                  \n                    Methods\n                    \n                      A total of 105 consecutive patients undergoing pulmonary vein isolation were enrolled across three PFA systems (FARAPULSE,\n                      n\n                      \u2009=\u200930; PulseSelect,\n                      n\n                      \u2009=\u200950; VARIPULSE,\n                      n\n                      \u2009=\u200925). All procedures were performed under deep sedation utilizing propofol, with flunitrazepam administered as clinically indicated. The cough reflex was systematically graded using a 3\u2010point scale (0\u2009=\u2009absence of cough, 1\u2009=\u2009mild cough without appreciable body movement, 2\u2009=\u2009strong cough with significant body movement). Clinical characteristics, procedural parameters, and outcomes were subsequently compared across groups.\n                    \n                  \n                  \n                    Results\n                    \n                      PulseSelect was significantly associated with a more pronounced cough reflex relative to FARAPULSE (\n                      p\n                      \u2009=\u20090.006), with mean cough scores of 1.0 and 0.6, respectively. The incidence of strong cough was 64% with PulseSelect, 33% with FARAPULSE, and 44% with VARIPULSE. Severe coughing was significantly associated with male sex (94% vs. 63%,\n                      p\n                      \u2009&lt;\u20090.001), younger age (58\u2009\u00b1\u200912 vs. 66\u2009\u00b1\u20099.5 years,\n                      p\n                      \u2009&lt;\u20090.001), and elevated body mass index (25\u2009\u00b1\u20093.5 vs. 23\u2009\u00b1\u20093.4\u2009kg/m\n                      2\n                      ,\n                      p\n                      \u2009=\u20090.005). No significant association was identified between severe coughing and AF recurrence or total procedural duration. The incidence of asymptomatic cerebral infarction did not differ significantly among the three groups.\n                    \n                  \n                  \n                    Conclusions\n                    The cough reflex observed during PFA is most pronounced in patients treated with PulseSelect. Patient\u2010specific characteristics, including male sex, younger age, and elevated body mass index, were found to be significantly associated with severe coughing. These findings may provide valuable guidance for device selection and the optimization of sedation strategies aimed at enhancing procedural stability."
   },
   {
+    "title": "Retroaortic Crossing of Transcatheter Aortic Valve Replacement for Left Ventricular Arrhythmia Ablation",
+    "link": "https://doi.org/10.1016/j.hrcr.2026.12.029",
+    "doi": "10.1016/j.hrcr.2026.12.029",
+    "journal": "Heart Rhythm Case Rep",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "VT"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Adjunctive persistent left superior vena cava isolation using a variable-loop circular pulsed field ablation catheter with impedance-based proximity assessment: three cases",
+    "link": "https://doi.org/10.1016/j.hrcr.2026.12.031",
+    "doi": "10.1016/j.hrcr.2026.12.031",
+    "journal": "Heart Rhythm Case Rep",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
     "title": "Utility of Sequential Radiofrequency and Pulse Field Ablation from a Dual Energy Focal Tip Ablation Catheter for Ventricular Tachycardia Ablation in a Patient with an LVAD",
     "link": "https://doi.org/10.1016/j.hrcr.2026.12.028",
     "doi": "10.1016/j.hrcr.2026.12.028",
@@ -6186,54 +6235,6 @@
     "tags": [
       "SCD",
       "Imaging"
-    ],
-    "hot": false
-  },
-  {
-    "title": "High-frequency JET versus conventional ventilation for pulmonary veins isolation: A prospective, randomised, single blind study The JET-AF study",
-    "link": "https://www.sciencedirect.com/science/article/pii/S266650182600646X?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm O2",
-    "date": "Nov 13, 2026",
-    "date_ts": 1794542086.949754,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Zero or Minimal Fluoroscopy Versus Conventional Fluoroscopy for Atrial Fibrillation Ablation: A Systematic Review and Meta-analysis with Trial Sequential and Certainty-of-Evidence Analyses",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2666501826006495?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm O2",
-    "date": "Nov 13, 2026",
-    "date_ts": 1794542086.949688,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Comparative Clinical and Procedural Outcomes Among Three Pulsed Field Ablation Systems for Atrial Fibrillation: A Prospective Real-World Study",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126029838?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Nov 13, 2026",
-    "date_ts": 1794542086.805633,
-    "tags": [
-      "AFib"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Balloon perforation of a balloon-in-basket pulsed field ablation catheter during pulmonary vein isolation",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126029863?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Nov 13, 2026",
-    "date_ts": 1794542086.805599,
-    "tags": [
-      "AFib"
     ],
     "hot": false
   }
