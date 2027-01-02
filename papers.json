@@ -37,6 +37,71 @@
     "hot": false
   },
   {
+    "title": "Alpha Versus J Loop Configuration for Bachmann Bundle Area Pacing: Electrophysiologic Insights",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/pace.70495?af=R",
+    "doi": "10.1111/pace.70495",
+    "journal": "PACE",
+    "date": "Dec 31, 2026",
+    "date_ts": 1798712033.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false,
+    "abstract": "ABSTRACT\n                  \n                    Background\n                    Bachmann bundle area pacing (BBAP) is a physiologic atrial pacing strategy that preserves interatrial synchrony. The influence of atrial lead loop configuration on pacing performance has not been systematically studied.\n                  \n                  \n                    Objective\n                    To compare electrophysiologic outcomes of alpha versus J loop configurations during BBAP, with a focus on anodal capture thresholds as a marker of electrode\u2010septal contact.\n                  \n                  \n                    Methods\n                    \n                      In this retrospective, single\u2010center study, 95 consecutive patients with interatrial block who underwent BBAP were evaluated (January 2023\u2010June 2025). Patients were grouped by confirmed loop orientation: alpha loop (Group 1,\n                      n\n                      = 29) and J loop (Group 2,\n                      n\n                      = 59). Twenty patients underwent sequential intraoperative testing of both configurations, enabling direct within\u2010patient comparison of unipolar cathodal, unipolar anodal, and bipolar capture thresholds.\n                    \n                  \n                  \n                    Results\n                    \n                      BBAP was successful in 88 patients (92.6%). Compared with Group 1, Group 2 had higher bipolar P\u2010wave sensing (2.5 \u00b1 0.6\u00a0vs. 1.6 \u00b1 0.6\u00a0mV,\n                      p\n                      = 0.001), lower bipolar capture thresholds (1.5 \u00b1 0.4\u00a0vs. 2.0 \u00b1 0.5\u00a0V,\n                      p\n                      = 0.002), and shorter paced P\u2010wave duration (113.7 \u00b1 19.6\u00a0vs. 125.5 \u00b1 21.3\u00a0ms,\n                      p\n                      = 0.021); findings confirmed in within\u2010patient analyses. Unipolar anodal capture thresholds were significantly higher in alpha loops (3.8 \u00b1 0.6\u00a0vs. 2.1 \u00b1 0.4\u00a0V,\n                      p\n                      \u00a0&lt;\u00a00.001). Lead dislodgement was numerically higher in Group 1 (10.3%\u00a0vs. 1.7%,\n                      p\n                      = 0.063). AF burden was comparable at follow\u2010up (8.3 \u00b1 4.1%\u00a0vs. 7.9 \u00b1 3.8%,\n                      p\n                      = 0.62).\n                    \n                  \n                  \n                    Conclusion\n                    J loop configuration during BBAP is associated with superior bipolar sensing, lower bipolar and anodal capture thresholds, and shorter paced P\u2010wave duration, consistent across intergroup and intra\u2010individual analyses. Operators should target J loop formation as the preferred implant endpoint."
+  },
+  {
+    "title": "Left Bundle Branch Pacing and Pacing\u2010Induced Cardiomyopathy Prevention: A Meta\u2010Analysis With Trial Sequential Analysis",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/pace.70539?af=R",
+    "doi": "10.1111/pace.70539",
+    "journal": "PACE",
+    "date": "Dec 31, 2026",
+    "date_ts": 1798711905.0,
+    "tags": [
+      "Devices",
+      "Genetics"
+    ],
+    "hot": false,
+    "abstract": "ABSTRACT\n                  \n                    Background\n                    Right ventricular pacing (RVP) produces electrical dyssynchrony that may cause pacing\u2010induced cardiomyopathy (PICM) and heart failure. Left bundle branch area pacing (LBBAP) preserves physiological activation, yet randomized evidence on clinical outcomes, including LEAP\u2010Block and OptimPacing, remains unsynthesized.\n                  \n                  \n                    Methods\n                    We searched PubMed, Embase and ClinicalTrials.gov to December 6, 2026 for randomized controlled trials (RCTs) comparing LBBAP with RVP in adults requiring bradycardia pacing. Random\u2010effects models pooled risk ratios (RRs) and mean differences (MDs), and mixed conduction system pacing (CSP) trials were analysed separately. Risk of bias was assessed per result with RoB 2, and certainty with GRADE.\n                  \n                  \n                    Results\n                    \n                      Twelve RCTs (2337 patients; nine pure\u2010LBBAP, three mixed\u2010CSP) were included. In pure\u2010LBBAP trials, LBBAP reduced heart failure hospitalization by 72% (RR 0.28, 95% CI 0.16\u20130.49;\n                      I\n                      2\n                      = 0%) and PICM by 73% (RR 0.27, 95% CI 0.11\u20130.65), while all\u2010cause mortality did not differ significantly (RR 0.92, 95% CI 0.52\u20131.64). LBBAP improved LVEF (MD 4.05%, 95% CI 1.98\u20136.12) and shortened paced QRS duration (MD \u221229.8\u00a0ms, 95% CI \u221235.4 to \u221224.1). Complications and thresholds were comparable, although implant success was slightly lower (RR 0.97, 95% CI 0.95\u20130.99) and procedures took longer. Mixed\u2010CSP trials were consistent, and trial sequential analysis confirmed the hospitalization benefit. GRADE certainty was moderate for hospitalization and PICM.\n                    \n                  \n                  \n                    Conclusions\n                    Compared with RVP, LBBAP reduces heart failure hospitalization by nearly three\u2010quarters, lowers PICM and preserves left ventricular function without increasing complications, supporting LBBAP as first\u2010line therapy for patients requiring ventricular pacing. Mortality effects need larger trials.\n                  \n                  \n                    Registration\n                    Open Science Framework, DOI: 10.17605/OSF.IO/ZWA8E (https://osf.io/zwa8e)."
+  },
+  {
+    "title": "Ultrasound\u2010Guided Continuous Left Stellate Ganglion Block as a Bridging Strategy for Refractory Electrical Storm",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/pace.70531?af=R",
+    "doi": "10.1111/pace.70531",
+    "journal": "PACE",
+    "date": "Dec 31, 2026",
+    "date_ts": 1798711623.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false,
+    "abstract": "ABSTRACT\n                  \n                    Background\n                    Patients with refractory electrical storm (ES) may need rhythm stabilization when ventricular tachycardia (VT) recurs after ablation or procedural risk is high. We evaluated a modified continuous stellate ganglion block (C\u2010SGB) technique as a bridging strategy, using direct ultrasound visualization to guide periganglionic catheter placement.\n                  \n                  \n                    Methods\n                    This single\u2010center observational study included five consecutive patients treated between February 2021 and September 2025. We compared the burden of ventricular arrhythmia (VA) requiring intervention in the 30 days before and after catheter placement. Burden was the percentage of calendar days with at least one VA episode treated with intravenous antiarrhythmics, appropriate antitachycardia pacing (ATP), an appropriate implantable cardioverter\u2010defibrillator (ICD) shock, or external cardioversion or defibrillation.\n                  \n                  \n                    Results\n                    All five patients were men (mean age, 64.6 \u00b1 7.4 years). Four had recurrent VT after ablation, and one awaited ablation because poor cardiac function increased procedural risk. All received lidocaine (5\u201310\u00a0mg/h) through a catheter adjacent to the left stellate ganglion (LSG). Median catheter dwell time was 9 days (range, 6 to 12), with no procedural or catheter\u2010related complications. Median VA burden was 10.0% (range, 6.7% to 20.0%) before placement and 0% in every patient afterward. Three of four ICD recipients collectively received 103 ATP therapies and 33 appropriate shocks before placement. None received either therapy afterward. No VT recurrence was documented within one month after discharge. Two patients died during long\u2010term follow\u2010up.\n                  \n                  \n                    Conclusions\n                    Ultrasound\u2010guided periganglionic catheter placement enabled prolonged, low\u2010dose C\u2010SGB and may help stabilize rhythm after postablation VT recurrence or while patients await definitive therapy."
+  },
+  {
+    "title": "Response Letter Regarding \u201cPulsed Field Ablation for Atrial Fibrillation in Patients With Obesity: Procedural and Clinical Outcomes.\u201d",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/pace.70540?af=R",
+    "doi": "10.1111/pace.70540",
+    "journal": "PACE",
+    "date": "Dec 31, 2026",
+    "date_ts": 1798711379.0,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false,
+    "abstract": "E.K. reports serving on the medical advisory boards for Medtronic, Boston-Scientific, and Biotronik. Other authors do not have relevant disclosures. The data that support the findings of this study are available from the corresponding author upon reasonable request."
+  },
+  {
+    "title": "Correction to \u201cImpact of Expandable Cryoballoon on Pulmonary Vein Morphology and Treatment Selection in Atrial Fibrillation Ablation\u201d",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/pace.70538?af=R",
+    "doi": "10.1111/pace.70538",
+    "journal": "PACE",
+    "date": "Dec 31, 2026",
+    "date_ts": 1798711259.0,
+    "tags": [
+      "AFib"
+    ],
+    "hot": false
+  },
+  {
     "title": "Editorial Board",
     "link": "https://www.sciencedirect.com/science/article/pii/S1547527126030432?dgcid=rss_sd_all",
     "doi": null,
@@ -6173,68 +6238,6 @@
     "date_ts": 1794639493.0,
     "tags": [
       "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Issue Information",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1111/jce.70562?af=R",
-    "doi": "10.1111/jce.70562",
-    "journal": "J Cardiovasc EP",
-    "date": "Nov 14, 2026",
-    "date_ts": 1794639493.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Anatomy-Guided Energy Selection With the Sphere-9 Catheter: Implications for Procedural Safety",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126029802?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Nov 14, 2026",
-    "date_ts": 1794628395.391992,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Intracardiac Echocardiography and Selective Pulsed-Field Energy Delivery: A Practical Strategy to Mitigate Steam-Pop Risk with the Sphere-9 Lattice-Tip Catheter",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1547527126029796?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "Heart Rhythm",
-    "date": "Nov 14, 2026",
-    "date_ts": 1794628395.391802,
-    "tags": [
-      "Imaging"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Association of Left Ventricular Epicardial Adipose Tissue and Lipomatous Metaplasia With Ventricular Tachycardia Circuitry and Recurrence Following Ablation in Patients With Non-Ischemic Cardiomyopathy",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26009485?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Clinical EP",
-    "date": "Nov 13, 2026",
-    "date_ts": 1794542087.069385,
-    "tags": [
-      "VT",
-      "Genetics"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Long-Term Prognostic Value of Scar Characteristics in Cardiac Magnetic Resonance to Predict Appropriate Therapies in Primary Prevention",
-    "link": "https://www.sciencedirect.com/science/article/pii/S2405500X26009473?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Clinical EP",
-    "date": "Nov 13, 2026",
-    "date_ts": 1794542087.069316,
-    "tags": [
-      "SCD",
-      "Imaging"
     ],
     "hot": false
   }
